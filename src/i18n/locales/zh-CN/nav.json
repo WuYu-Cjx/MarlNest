@@ -1,0 +1,18 @@
+{
+  "appName": "Marl Nest",
+  "sectionMain": "主导航",
+  "sectionFooter": "系统",
+  "dashboard": "工作台",
+  "chat": "私信与成员",
+  "team": "团队群组",
+  "tasks": "任务",
+  "members": "成员与岗位",
+  "providers": "模型接入",
+  "skills": "技能",
+  "floating": "悬浮窗",
+  "settings": "设置",
+  "about": "关于",
+  "collapseSidebar": "折叠侧栏 (Ctrl+B)",
+  "expandSidebar": "展开侧栏 (Ctrl+B)",
+  "memory": "记忆"
+}

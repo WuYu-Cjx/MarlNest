@@ -1,0 +1,184 @@
+{
+  "title": "設定",
+  "description": "一般設定。變更會立即生效，並自動儲存。",
+  "section": {
+    "appearance": "外觀",
+    "link": "連結",
+    "startup": "啟動",
+    "window": "視窗",
+    "cost": "成本",
+    "attachments": "附件",
+    "data": "資料",
+    "memory": "員工記憶體"
+  },
+  "appearance": {
+    "theme": {
+      "label": "主題",
+      "description": "白天是純白色，夜晚是純黑色，或遵循系統設定。夜間為預設值。"
+    },
+    "fontScale": {
+      "label": "文字大小",
+      "description": "調整整個介面的文字大小；程式碼和圖表刻度也會跟著調整。"
+    },
+    "language": {
+      "label": "介面語言",
+      "description": "立即將整個介面切換為所選語言。"
+    }
+  },
+  "link": {
+    "browser": {
+      "label": "使用以下方式開啟外部連結：",
+      "description": "哪個瀏覽器會開啟連結。只會列出安裝在此電腦上的瀏覽器；保留預設值即可使用您的系統瀏覽器。"
+    },
+    "system": "系統預設瀏覽器",
+    "missing": "在此電腦上不再偵測到先前選取的瀏覽器。連結目前會改用系統預設瀏覽器開啟。",
+    "none": "未偵測到其他已安裝的瀏覽器。只有系統預設瀏覽器可用。",
+    "refresh": "再次偵測",
+    "refreshed": "再次偵測到已安裝的瀏覽器",
+    "loadFailed": "無法偵測到已安裝的瀏覽器。僅可使用系統預設瀏覽器。"
+  },
+  "startup": {
+    "autoStart": {
+      "label": "開機時啟動",
+      "description": "登入時自動啟動 Marl Nest。預設為關閉。"
+    },
+    "onToast": "已開啟「啟動時執行」",
+    "offToast": "已關閉「啟動時執行」"
+  },
+  "window": {
+    "closeBehavior": {
+      "label": "當點擊「關閉」按鈕時",
+      "description": "預設會結束應用程式。當隱藏至系統匣時，關閉按鈕只會隱藏主視窗；請從系統匣選單中結束程式。"
+    },
+    "quit": "退出應用程式",
+    "tray": "隱藏至系統匣"
+  },
+  "cost": {
+    "currency": {
+      "label": "顯示貨幣",
+      "description": "儀表板和使用情況檢視中的金額以此貨幣顯示；原始美元值保留在資料中。"
+    },
+    "fxRate": {
+      "label": "匯率（1 美元等於）",
+      "description": "當顯示的貨幣不是美元時，用於轉換金額。"
+    },
+    "dailyBudget": {
+      "label": "每日預算",
+      "description": "當今日的成本超過此數值時，在儀表板上發出警告。0 表示沒有限制。"
+    },
+    "concurrency": {
+      "label": "並行限制",
+      "description": "在一個房間內同時執行的模型請求，1 至 10，預設為 3。"
+    },
+    "timeout": {
+      "label": "成員逾時（秒）",
+      "description": "若成員在此期間內未產生任何輸出，則會逾時，時間範圍為 10 至 600 秒，預設值為 120 秒。"
+    },
+    "limit": {
+      "label": "使用限制",
+      "description": "限制總權杖使用量。預設為關閉（無限制）。開啟時，達到 90% 會發出警告，並在新任務開始前要求確認；達到 95% 會停止，並需要手動確認才能繼續。",
+      "value": "限制（權杖）",
+      "valuePlaceholder": "例如：1000000",
+      "period": "週期",
+      "periodDay": "每日",
+      "periodMonth": "每月",
+      "periodTotal": "總計",
+      "quick": "快速填寫",
+      "enabledToast": "使用限制已開啟",
+      "disabledToast": "使用限制已關閉；現在無限制"
+    },
+    "invalid": "請輸入介於 {{min}} 和 {{max}} 之間的數字。"
+  },
+  "attachments": {
+    "desc": "每個檔案的大小和每則訊息的數量限制。超過限制的檔案會被拒絕，並附上通知。",
+    "imageMaxMb": {
+      "label": "圖片大小限制 (MB)",
+      "description": "\\n超過此大小的圖片無法傳送。預設值為 20。"
+    },
+    "videoMaxMb": {
+      "label": "影片大小限制 (MB)",
+      "description": "無法傳送大於此大小的影片。預設值為 200。"
+    },
+    "fileMaxMb": {
+      "label": "文件大小限制 (MB)",
+      "description": "\\npdf、docx、xlsx、pptx 和其他檔案的大小限制。預設值為 100。"
+    },
+    "maxImages": {
+      "label": "每則訊息的圖片數量",
+      "description": "一則訊息中的最多圖片數量。預設值為 10。"
+    },
+    "maxVideos": {
+      "label": "每則訊息的影片數量",
+      "description": "一則訊息中的最多影片數量。預設值為 3。"
+    },
+    "maxFiles": {
+      "label": "每則訊息的文件數量",
+      "description": "一則訊息中最多可包含的文件數量。預設值為 10。"
+    },
+    "maxChars": {
+      "label": "擷取文字限制（字元數）",
+      "description": "從每個文件中為模型擷取的最多字元數；較長的文字會被截斷並標示。預設值為 30000。"
+    }
+  },
+  "data": {
+    "openDir": {
+      "label": "開啟資料夾",
+      "description": "所有對話、設定和使用資料都儲存在這台電腦上的此資料夾中。",
+      "button": "開啟資料夾",
+      "failed": "無法開啟資料夾"
+    },
+    "export": {
+      "label": "匯出備份",
+      "description": "將資料庫和附件匯出為備份檔案。"
+    },
+    "clearChats": {
+      "label": "清除聊天紀錄",
+      "description": "依範圍清除聊天紀錄：全部、依團隊聊天室或依模型。"
+    },
+    "resetAll": {
+      "label": "重設所有應用程式資料",
+      "description": "重設所有資料、設定和金鑰。"
+    },
+    "comingSoon": "即將推出",
+    "cleanup": {
+      "title": "清除聊天紀錄",
+      "warning": "主動訊息會呼叫模型並消耗權杖。刪除操作無法復原；請先匯出備份。",
+      "exportFirst": "先匯出備份",
+      "exportDone": "已匯出備份",
+      "exportCancelled": "已取消匯出",
+      "exportFailed": "無法匯出備份",
+      "scopeLabel": "清除範圍",
+      "scopeAll": "所有聊天室",
+      "scopeRoom": "團隊：{{name}}",
+      "scopeModel": "模型：{{name}}",
+      "rooms": "{{count}} 個聊天室",
+      "messages": "{{count}} 則訊息",
+      "attachments": "{{size}} 個附件",
+      "active": "使用中，無法清除",
+      "clearUsage": "也清除使用統計資料",
+      "clearMemory": "也清除相關成員的記憶體",
+      "acknowledge": "我瞭解此操作無法復原",
+      "confirm": "確認清除",
+      "confirmTitle": "要清除所選的聊天記錄嗎？",
+      "done": "已清除 {{rooms}} 個聊天室和 {{messages}} 則訊息",
+      "skipped": "已略過 {{count}} 個使用中的聊天室",
+      "failed": "無法清除歷史紀錄",
+      "loadFailed": "無法載入清除預覽",
+      "empty": "沒有要清除的聊天室。"
+    }
+  },
+  "memory": {
+    "autoExtract": {
+      "label": "自動擷取員工記憶",
+      "description": "每次回覆後，成員的模型都會擷取最多 3 個值得記住的事實（會使用幾個額外的權杖）。關閉時，只會儲存手動輸入的內容和明確的「記住」指令。"
+    },
+    "topK": {
+      "label": "每個請求注入的最大記憶體數量",
+      "description": "建構提示時包含的記憶體項目數量（先釘選，然後依關鍵字相關性和最近使用情況）。預設為 20。"
+    },
+    "maxPerMember": {
+      "label": "每個成員的記憶容量",
+      "description": "每個成員保留的條目上限；超過此上限時，系統會移除最近最少使用的未釘選條目。預設為 200。"
+    }
+  }
+}

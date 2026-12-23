@@ -1,0 +1,59 @@
+{
+  "title": "關於",
+  "subtitle": "版本、執行階段、鍵盤捷徑和授權。",
+  "version": "版本 {{version}}",
+  "runtime": {
+    "title": "執行階段",
+    "electron": "Electron",
+    "chromium": "Chromium",
+    "node": "Node.js",
+    "platform": "平台",
+    "dataDir": "資料夾",
+    "openDataDir": "開啟資料夾",
+    "openLogsDir": "開啟記錄檔資料夾"
+  },
+  "shortcuts": {
+    "title": "鍵盤快速鍵",
+    "description": "所有快速鍵皆列於下方。標記為「即將推出」的項目將在較新版本中生效。",
+    "openSheet": "開啟捷徑速查表 (Ctrl + /)",
+    "scopes": {
+      "global": "全域",
+      "chat": "聊天",
+      "team": "團隊",
+      "hint": "幫助"
+    },
+    "status": {
+      "unimplemented": "即將推出"
+    },
+    "actions": {
+      "nav": "切換至儀表板／單人聊天／團隊聊天室／任務／成員與角色／模型供應商／技能／浮動視窗／設定",
+      "settings": "開啟設定",
+      "about": "開啟關於（捷徑表）",
+      "toggleSidebar": "摺疊／展開側邊欄",
+      "toggleFloating": "顯示／隱藏浮動視窗",
+      "toggleTheme": "快速切換日間與夜間主題",
+      "quickSwitch": "快速切換對話",
+      "send": "傳送訊息",
+      "newline": "插入換行符號",
+      "pauseResume": "暫停／恢復目前任務",
+      "cancelRun": "取消目前任務",
+      "newChat": "新的單人聊天",
+      "newTeam": "新的團隊聊天室",
+      "newTask": "新任務",
+      "summarizeNow": "立即結束本回合，並讓秘書進行總結",
+      "shortcutSheet": "開啟／關閉捷徑速查表"
+    }
+  },
+  "shortcutSheet": {
+    "open": "捷徑速查表",
+    "title": "鍵盤捷徑",
+    "description": "再次按下 Esc 或 Ctrl + / 以關閉。"
+  },
+  "license": {
+    "title": "授權與第三方元件",
+    "body": "Marl Nest 社群版以 AGPL-3.0-only 授權開放原始碼，企業版採用獨立的商業授權。介面與功能使用 Electron、React、better-sqlite3、i18next、lucide-react、Tailwind CSS 等開放原始碼元件，各自依其原始授權使用。",
+    "electron": "造訪 Electron 網站"
+  },
+  "openFailed": "無法開啟連結",
+  "openDirFailed": "無法開啟資料夾"
+}

@@ -1,0 +1,184 @@
+{
+  "title": "设置",
+  "description": "通用设置。修改后立即生效并自动保存，无需手动保存。",
+  "section": {
+    "appearance": "外观",
+    "link": "链接",
+    "startup": "启动",
+    "window": "窗口",
+    "cost": "成本",
+    "attachments": "附件",
+    "data": "数据",
+    "memory": "员工记忆"
+  },
+  "appearance": {
+    "theme": {
+      "label": "主题",
+      "description": "白天为纯白，夜晚为纯黑，也可跟随系统。默认夜晚。"
+    },
+    "fontScale": {
+      "label": "字号",
+      "description": "调整整个界面的文字大小，代码与图表刻度同步缩放。"
+    },
+    "language": {
+      "label": "界面语言",
+      "description": "切换后整个界面立即换成所选语言。"
+    }
+  },
+  "link": {
+    "browser": {
+      "label": "外部链接打开方式",
+      "description": "链接在哪个浏览器中打开。只列出本机已安装的浏览器；保持默认则使用系统默认浏览器。"
+    },
+    "system": "系统默认浏览器",
+    "missing": "之前选择的浏览器未在本机检测到，当前已回落到系统默认浏览器。",
+    "none": "未检测到其他已安装的浏览器，仅可使用系统默认浏览器。",
+    "refresh": "重新检测",
+    "refreshed": "已重新检测本机浏览器",
+    "loadFailed": "检测本机浏览器失败，仅可使用系统默认浏览器。"
+  },
+  "startup": {
+    "autoStart": {
+      "label": "开机自启动",
+      "description": "开机后自动启动 Marl Nest。默认关闭。"
+    },
+    "onToast": "已开启开机自启动",
+    "offToast": "已关闭开机自启动"
+  },
+  "window": {
+    "closeBehavior": {
+      "label": "点击关闭按钮时",
+      "description": "默认直接退出程序；选择隐藏到托盘后，关闭按钮只隐藏主窗口，需从托盘菜单退出。"
+    },
+    "quit": "退出程序",
+    "tray": "隐藏到托盘"
+  },
+  "cost": {
+    "currency": {
+      "label": "显示货币",
+      "description": "工作台与用量中的金额按此货币显示，原始美元值仍保留在数据中。"
+    },
+    "fxRate": {
+      "label": "汇率（1 USD 可兑换）",
+      "description": "显示货币不是美元时用于金额换算。"
+    },
+    "dailyBudget": {
+      "label": "每日预算",
+      "description": "今日费用超过该值后在工作台提示。填 0 表示不限制。"
+    },
+    "concurrency": {
+      "label": "并发上限",
+      "description": "同一群组内同时进行的模型请求数，1 到 10，默认 3。"
+    },
+    "timeout": {
+      "label": "单成员超时（秒）",
+      "description": "成员一次回答超过该时间没有输出即判超时，10 到 600 秒，默认 120。"
+    },
+    "limit": {
+      "label": "用量限额",
+      "description": "限制 tokens 总用量，默认关闭即无限制。开启后用到 90% 会预警并在新任务前要求人工确认；用到 95% 直接停止，必须人工确认才能继续。",
+      "value": "限额（tokens）",
+      "valuePlaceholder": "例如 1000000",
+      "period": "统计周期",
+      "periodDay": "每日",
+      "periodMonth": "每月",
+      "periodTotal": "累计总量",
+      "quick": "快速填入",
+      "enabledToast": "已开启用量限额",
+      "disabledToast": "已关闭用量限额，切换为无限制"
+    },
+    "invalid": "请输入 {{min}} 到 {{max}} 之间的数字。"
+  },
+  "attachments": {
+    "desc": "单个文件大小与单条消息的附件数量上限；超出的文件会被拒绝并提示。",
+    "imageMaxMb": {
+      "label": "单张图片上限（MB）",
+      "description": "超过该大小的图片不能发送，默认 20。"
+    },
+    "videoMaxMb": {
+      "label": "单个视频上限（MB）",
+      "description": "超过该大小的视频不能发送，默认 200。"
+    },
+    "fileMaxMb": {
+      "label": "单个文档上限（MB）",
+      "description": "pdf、docx、xlsx、pptx 及其他文件的大小上限，默认 100。"
+    },
+    "maxImages": {
+      "label": "单条消息图片数上限",
+      "description": "一次发送最多可带的图片数量，默认 10。"
+    },
+    "maxVideos": {
+      "label": "单条消息视频数上限",
+      "description": "一次发送最多可带的视频数量，默认 3。"
+    },
+    "maxFiles": {
+      "label": "单条消息文档数上限",
+      "description": "一次发送最多可带的文档数量，默认 10。"
+    },
+    "maxChars": {
+      "label": "附件提取文本上限（字符）",
+      "description": "每个文档最多提取给模型的字符数，超出会截断并标注，默认 30000。"
+    }
+  },
+  "data": {
+    "openDir": {
+      "label": "打开数据目录",
+      "description": "所有会话、配置与用量数据都保存在本机该目录中。",
+      "button": "打开目录",
+      "failed": "无法打开数据目录"
+    },
+    "export": {
+      "label": "导出备份",
+      "description": "把数据库与附件导出为备份文件。"
+    },
+    "clearChats": {
+      "label": "清空聊天记录",
+      "description": "按全部、按群组或按模型选择要清空的聊天记录。"
+    },
+    "resetAll": {
+      "label": "清空软件数据",
+      "description": "重置全部数据、设置与密钥。"
+    },
+    "comingSoon": "即将开放",
+    "cleanup": {
+      "title": "清空聊天记录",
+      "warning": "主动发消息会调用模型并消耗 tokens；清空后无法恢复，请先导出备份。",
+      "exportFirst": "先导出备份",
+      "exportDone": "备份已导出",
+      "exportCancelled": "已取消导出",
+      "exportFailed": "导出备份失败",
+      "scopeLabel": "清空范围",
+      "scopeAll": "全部会话",
+      "scopeRoom": "群组：{{name}}",
+      "scopeModel": "模型：{{name}}",
+      "rooms": "{{count}} 个会话",
+      "messages": "{{count}} 条消息",
+      "attachments": "附件 {{size}}",
+      "active": "进行中，不可清空",
+      "clearUsage": "同时清除用量统计",
+      "clearMemory": "同时清空相关成员记忆",
+      "acknowledge": "我知道删除后无法恢复",
+      "confirm": "确认清空",
+      "confirmTitle": "确认清空所选聊天记录？",
+      "done": "已清空 {{rooms}} 个会话、{{messages}} 条消息",
+      "skipped": "跳过 {{count}} 个进行中的会话",
+      "failed": "清空失败",
+      "loadFailed": "加载清空预览失败",
+      "empty": "没有可清空的会话。"
+    }
+  },
+  "memory": {
+    "autoExtract": {
+      "label": "自动抽取员工记忆",
+      "description": "每轮回答后由该成员的模型抽取至多 3 条值得长期记住的信息（会额外消耗少量 tokens）；关闭后只保留手动添加与「记住…」显式指令。"
+    },
+    "topK": {
+      "label": "每次注入的记忆条数上限",
+      "description": "拼装提示词时最多带入多少条记忆（置顶优先，其次关键词相关与最近使用），默认 20。"
+    },
+    "maxPerMember": {
+      "label": "单成员记忆容量上限",
+      "description": "每位成员最多保留多少条记忆，超出时淘汰最久未用且未置顶的条目，默认 200。"
+    }
+  }
+}

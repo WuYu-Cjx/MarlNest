@@ -1,0 +1,144 @@
+{
+  "subtitle": "S07 组件全状态预览，仅用于开发验收。",
+  "typography": {
+    "section": "Typography 排版",
+    "sample": "多个模型，一个团队，一个答案。",
+    "largeTitle": "大标题",
+    "title1": "标题 1",
+    "title2": "标题 2",
+    "title3": "标题 3",
+    "headline": "标题",
+    "body": "正文",
+    "callout": "标注",
+    "subheadline": "副标题",
+    "footnote": "脚注",
+    "caption": "说明文字"
+  },
+  "button": {
+    "section": "Button 按钮",
+    "prominent": "强调按钮",
+    "glass": "玻璃按钮",
+    "plain": "无边框按钮",
+    "destructive": "危险按钮",
+    "loading": "加载中",
+    "disabled": "禁用",
+    "icon": "图标按钮",
+    "small": "小号",
+    "medium": "中号",
+    "large": "大号"
+  },
+  "input": {
+    "section": "Input 输入框",
+    "label": "模型名称",
+    "placeholder": "例如 gpt-4o-mini",
+    "disabledPlaceholder": "禁用状态",
+    "invalidLabel": "错误示例",
+    "invalidPlaceholder": "deepseek-v3",
+    "hint": "输入有误，请检查后重试。"
+  },
+  "textarea": {
+    "section": "Textarea 文本域",
+    "label": "系统提示词",
+    "placeholder": "输入提示词内容",
+    "disabledPlaceholder": "禁用状态"
+  },
+  "select": {
+    "section": "Select 下拉选择",
+    "label": "岗位",
+    "placeholder": "请选择岗位",
+    "frontend": "前端工程师",
+    "backend": "后端工程师",
+    "designer": "UI 设计师",
+    "disabled": "禁用下拉",
+    "disabledOption": "已停用选项"
+  },
+  "switch": {
+    "section": "Switch 开关",
+    "label": "跟随系统主题",
+    "disabled": "禁用开关"
+  },
+  "checkbox": {
+    "section": "Checkbox 复选框",
+    "label": "我已了解上述风险，仍要导入",
+    "checked": "默认选中",
+    "disabled": "禁用",
+    "indeterminate": "半选状态"
+  },
+  "dialog": {
+    "section": "Dialog 对话框",
+    "open": "打开对话框",
+    "title": "编辑成员",
+    "description": "修改成员信息后点击保存生效。按 Esc 或点击遮罩可关闭。",
+    "nameLabel": "成员名称",
+    "namePlaceholder": "例如 小林",
+    "cancel": "取消",
+    "confirm": "保存更改"
+  },
+  "confirm": {
+    "section": "ConfirmDialog 确认对话框",
+    "open": "打开确认框",
+    "title": "删除该成员？",
+    "description": "删除后该成员不再出现在成员列表中，历史消息仍会保留。",
+    "cancel": "取消",
+    "confirm": "确认删除"
+  },
+  "toast": {
+    "section": "Toast 轻提示",
+    "default": "普通提示",
+    "success": "保存成功",
+    "error": "操作失败",
+    "warning": "用量即将超限",
+    "body": "这是一条示例提示内容。"
+  },
+  "tooltip": {
+    "section": "Tooltip 文字提示",
+    "trigger": "悬停查看提示",
+    "content": "这里是补充说明"
+  },
+  "popover": {
+    "section": "Popover 浮层",
+    "trigger": "打开浮层",
+    "title": "浮层标题",
+    "body": "浮层内可以放置任意内容，按 Esc 或点击外部关闭。"
+  },
+  "dropdown": {
+    "section": "Dropdown 下拉菜单",
+    "trigger": "更多操作",
+    "label": "操作",
+    "edit": "编辑",
+    "duplicate": "复制",
+    "disabled": "不可用项",
+    "delete": "删除"
+  },
+  "tabs": {
+    "section": "Tabs 标签页",
+    "overview": "概览",
+    "members": "成员",
+    "usage": "用量",
+    "overviewContent": "概览面板内容。",
+    "membersContent": "成员面板内容。",
+    "usageContent": "用量面板内容。"
+  },
+  "badge": {
+    "section": "Badge 徽标",
+    "default": "默认",
+    "secondary": "次要",
+    "outline": "描边",
+    "success": "成功",
+    "warning": "预警",
+    "destructive": "危险"
+  },
+  "avatar": {
+    "section": "Avatar 头像",
+    "note": "中文取首字、拉丁取首字母，颜色取自固定调色板。"
+  },
+  "empty": {
+    "section": "EmptyState 空状态",
+    "title": "还没有会话",
+    "description": "接入模型后即可开始与 AI 员工对话。",
+    "action": "新建对话"
+  },
+  "skeleton": {
+    "section": "Skeleton 骨架屏"
+  }
+}

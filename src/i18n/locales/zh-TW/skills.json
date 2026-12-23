@@ -1,0 +1,52 @@
+{
+  "title": "技能",
+  "subtitle": "內建技能已可使用；匯入的技能需要確認風險並手動啟用。",
+  "import": "匯入技能",
+  "importHint": "接受 .zip、.skill 或資料夾。匯入的技能仍處於停用狀態。",
+  "builtin": "內建",
+  "imported": "已匯入",
+  "unreviewed": "已匯入技能 · 內容未經審核",
+  "enabled": "已啟用",
+  "disabled": "已停用",
+  "attachedCount": "已附加至 {{count}} 位成員",
+  "files": "{{count}} 個檔案",
+  "openDetail": "檢視詳細資訊",
+  "risk": {
+    "title": "匯入風險確認",
+    "intro": "此套件來自 Marl Nest 外部。在繼續之前，請確認以下事項。",
+    "points": [
+      "技能內容不會執行，但模型可能會將其視為參考文字來讀取。",
+      "技能可能包含不正確、過時或有偏見的指示。",
+      "指令碼檔案僅供顯示，Marl Nest 絕不會執行。",
+      "匯入的技能會保持停用狀態，直到您將其附加至成員並啟用為止。",
+      "請勿匯入來自未知來源或包含敏感資訊的套件。"
+    ],
+    "checkbox": "我了解並接受這些風險",
+    "continue": "繼續匯入",
+    "cancel": "取消"
+  },
+  "importDone": "技能已匯入，目前已停用。",
+  "detail": {
+    "title": "技能詳細資訊",
+    "body": "SKILL.md 主體",
+    "files": "檔案",
+    "scriptsNotRun": "未執行",
+    "members": "附加成員",
+    "enable": "啟用技能",
+    "disable": "停用技能",
+    "delete": "刪除技能",
+    "deleteConfirmTitle": "刪除技能",
+    "deleteConfirmBody": "附加成員將立即失去此技能。此操作無法復原。",
+    "confirm": "刪除"
+  },
+  "conflict": {
+    "title": "重複的技能名稱",
+    "body": "已存在同名的技能。選擇如何繼續。",
+    "rename": "保留兩者",
+    "overwrite": "覆寫現有項目"
+  },
+  "errors": {
+    "importFailed": "匯入失敗：{{message}}",
+    "missingPath": "未選取技能套件"
+  }
+}

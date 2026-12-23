@@ -1,0 +1,833 @@
+@import 'tailwindcss';
+
+/* ---------------------------------------------------------------------------
+ * Design tokens
+ *
+ * One role per token; components never write a colour, size or curve directly.
+ * Type, spacing and radius are expressed in `--px` units: 1 unit is one CSS
+ * pixel at the default 14px root size and scales with the font-scale setting,
+ * so the whole interface grows and shrinks with the reader's choice.
+ * ------------------------------------------------------------------------- */
+:root {
+  --px: calc(1rem / 14);
+  /* One curve for every window corner; scales with the font-scale setting. */
+  --window-radius: calc(12 * var(--px));
+  --font-sans-family:
+    'Segoe UI Variable Text', 'Segoe UI', 'Microsoft YaHei UI', 'Microsoft YaHei', 'PingFang SC',
+    'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  font-family: var(--font-sans-family);
+  font-size: 14px;
+  line-height: calc(20 * var(--px));
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@theme inline {
+  /* Colour roles */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-solid: var(--primary-solid);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-placeholder: var(--placeholder);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-destructive-solid: var(--destructive-solid);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-overlay: var(--overlay);
+  --color-switch-off: var(--switch-off);
+  --color-control-fill: var(--control-fill);
+  --color-selection: var(--selection);
+  --color-segmented-track: var(--segmented-track);
+  --color-segmented-thumb: var(--segmented-thumb);
+
+  --font-sans: var(--font-sans-family);
+
+  /* Type scale: macOS text styles scaled to the 14px base. */
+  --text-large-title: calc(28 * var(--px));
+  --text-large-title--line-height: calc(34 * var(--px));
+  --text-large-title--letter-spacing: -0.006em;
+  --text-title-1: calc(24 * var(--px));
+  --text-title-1--line-height: calc(28 * var(--px));
+  --text-title-1--letter-spacing: -0.008em;
+  --text-title-2: calc(18 * var(--px));
+  --text-title-2--line-height: calc(22 * var(--px));
+  --text-title-2--letter-spacing: -0.012em;
+  --text-title-3: calc(16 * var(--px));
+  --text-title-3--line-height: calc(20 * var(--px));
+  --text-title-3--letter-spacing: -0.01em;
+  --text-headline: calc(14 * var(--px));
+  --text-headline--line-height: calc(18 * var(--px));
+  --text-headline--letter-spacing: -0.006em;
+  --text-body: calc(14 * var(--px));
+  --text-body--line-height: calc(20 * var(--px));
+  --text-body--letter-spacing: -0.006em;
+  --text-callout: calc(13 * var(--px));
+  --text-callout--line-height: calc(18 * var(--px));
+  --text-callout--letter-spacing: -0.003em;
+  --text-subheadline: calc(12 * var(--px));
+  --text-subheadline--line-height: calc(16 * var(--px));
+  --text-subheadline--letter-spacing: 0em;
+  --text-footnote: calc(11 * var(--px));
+  --text-footnote--line-height: calc(14 * var(--px));
+  --text-footnote--letter-spacing: 0em;
+  --text-caption: calc(11 * var(--px));
+  --text-caption--line-height: calc(14 * var(--px));
+  --text-caption--letter-spacing: 0.006em;
+
+  /* Layout metrics: desktop control sizes, sidebar and toolbar heights. */
+  --spacing-toolbar: calc(48 * var(--px));
+  --spacing-sidebar: calc(240 * var(--px));
+  --spacing-sidebar-collapsed: calc(64 * var(--px));
+  --spacing-row: calc(32 * var(--px));
+  --spacing-control-sm: calc(24 * var(--px));
+  --spacing-control-md: calc(28 * var(--px));
+  --spacing-control-lg: calc(32 * var(--px));
+
+  /* Radii: concentric pairs (outer = inner + padding). */
+  --radius-xs: calc(4 * var(--px));
+  --radius-sm: calc(6 * var(--px));
+  --radius-md: calc(8 * var(--px));
+  --radius-lg: calc(10 * var(--px));
+  --radius-xl: calc(14 * var(--px));
+  --radius-2xl: calc(20 * var(--px));
+
+  /* Motion: brief, decelerating entrances, quick exits. */
+  --ease-entrance: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-exit: cubic-bezier(0.5, 0, 0.75, 0);
+  --ease-move: cubic-bezier(0.65, 0, 0.35, 1);
+  --animate-fade-in: marl-fade-in 150ms var(--ease-entrance) both;
+  --animate-fade-out: marl-fade-out 120ms var(--ease-exit) both;
+  /* Menus and popovers: a near-full-scale settle plus a short travel, brief
+     enough that it reads as the surface "dropping into place" rather than
+     growing. Apple's menu material expands from 98% rather than 96%. */
+  --animate-menu-in: marl-menu-in 150ms var(--ease-entrance) both;
+  --animate-menu-out: marl-menu-out 110ms var(--ease-exit) both;
+  --animate-pop-in: marl-pop-in 150ms var(--ease-entrance) both;
+  --animate-pop-out: marl-pop-out 110ms var(--ease-exit) both;
+  --animate-sheet-in: marl-sheet-in 220ms var(--ease-entrance) both;
+  --animate-sheet-out: marl-sheet-out 150ms var(--ease-exit) both;
+  --animate-toast-in: marl-toast-in 240ms var(--ease-entrance) both;
+  --animate-toast-out: marl-toast-out 160ms var(--ease-exit) both;
+}
+
+/* ---------------------------------------------------------------------------
+ * Appearance
+ * Night: pure black content layer, #0B0B0B cards layered with a hairline.
+ * Day:   pure white content layer and cards.
+ * Liquid Glass belongs to the functional layer only (sidebar, toolbar, menus,
+ * popovers, sheets, toasts); the content layer stays opaque.
+ * ------------------------------------------------------------------------- */
+:root,
+:root[data-resolved-theme='dark'] {
+  color-scheme: dark;
+
+  --background: #000000;
+  --foreground: #f5f5f7;
+  --muted-foreground: #a1a1a6;
+  --placeholder: #8e8e93;
+
+  --card: #0b0b0b;
+  --card-foreground: #f5f5f7;
+  --popover: #1c1c1e;
+  --popover-foreground: #f5f5f7;
+
+  --primary: #0a84ff;
+  --primary-foreground: #ffffff;
+  --primary-solid: #0a6cff;
+  --secondary: rgba(255, 255, 255, 0.08);
+  --secondary-foreground: #f5f5f7;
+  --muted: #0b0b0b;
+  --accent: rgba(255, 255, 255, 0.1);
+  --accent-foreground: #f5f5f7;
+  --destructive: #ff6961;
+  --destructive-foreground: #ffffff;
+  --destructive-solid: #d70015;
+  --success: #30d158;
+  --success-foreground: #052e16;
+  --warning: #ffd60a;
+  --warning-foreground: #1c1917;
+
+  --border: rgba(255, 255, 255, 0.12);
+  --input: rgba(255, 255, 255, 0.2);
+  --ring: #0a84ff;
+  --overlay: rgba(0, 0, 0, 0.6);
+  --switch-off: #39393d;
+  --control-fill: rgba(255, 255, 255, 0.06);
+  --selection: color-mix(in srgb, var(--primary) 24%, transparent);
+  --segmented-track: rgba(255, 255, 255, 0.1);
+  --segmented-thumb: rgba(255, 255, 255, 0.22);
+
+  /* Liquid Glass, regular variant */
+  --glass-blur: 24px;
+  --glass-saturate: 1.4;
+  --glass-highlight: rgba(255, 255, 255, 0.12);
+  --glass-border: rgba(255, 255, 255, 0.16);
+  --glass-bar-fill: rgba(30, 30, 32, 0.74);
+  --glass-popover-fill: rgba(44, 44, 47, 0.74);
+  --glass-sheet-fill: rgba(38, 38, 41, 0.8);
+  --glass-control-fill: rgba(255, 255, 255, 0.1);
+  --glass-control-fill-hover: rgba(255, 255, 255, 0.16);
+  --glass-control-fill-active: rgba(255, 255, 255, 0.24);
+  --glass-control-border: rgba(255, 255, 255, 0.14);
+  --glass-control-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --glass-popover-shadow: 0 20px 48px -12px rgba(0, 0, 0, 0.7), 0 4px 12px rgba(0, 0, 0, 0.45);
+  --glass-sheet-shadow: 0 32px 80px -16px rgba(0, 0, 0, 0.8), 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+:root[data-resolved-theme='light'] {
+  color-scheme: light;
+
+  --background: #ffffff;
+  --foreground: #1d1d1f;
+  --muted-foreground: #6e6e73;
+  --placeholder: #8e8e93;
+
+  --card: #ffffff;
+  --card-foreground: #1d1d1f;
+  --popover: #ffffff;
+  --popover-foreground: #1d1d1f;
+
+  --primary: #0066cc;
+  --primary-foreground: #ffffff;
+  --primary-solid: #0066cc;
+  --secondary: rgba(0, 0, 0, 0.05);
+  --secondary-foreground: #1d1d1f;
+  --muted: #f5f5f7;
+  --accent: rgba(0, 0, 0, 0.06);
+  --accent-foreground: #1d1d1f;
+  --destructive: #d70015;
+  --destructive-foreground: #ffffff;
+  --destructive-solid: #d70015;
+  --success: #166534;
+  --success-foreground: #ffffff;
+  --warning: #92400e;
+  --warning-foreground: #ffffff;
+
+  --border: rgba(0, 0, 0, 0.1);
+  --input: rgba(0, 0, 0, 0.22);
+  --ring: #0066cc;
+  --overlay: rgba(0, 0, 0, 0.32);
+  --switch-off: #d1d1d6;
+  --control-fill: rgba(0, 0, 0, 0.04);
+  --selection: color-mix(in srgb, var(--primary) 14%, transparent);
+  --segmented-track: rgba(0, 0, 0, 0.06);
+  --segmented-thumb: #ffffff;
+
+  /* Liquid Glass, regular variant */
+  --glass-blur: 24px;
+  --glass-saturate: 1.4;
+  --glass-highlight: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(0, 0, 0, 0.08);
+  --glass-bar-fill: rgba(246, 246, 248, 0.74);
+  --glass-popover-fill: rgba(250, 250, 252, 0.76);
+  --glass-sheet-fill: rgba(250, 250, 252, 0.82);
+  --glass-control-fill: rgba(255, 255, 255, 0.62);
+  --glass-control-fill-hover: rgba(255, 255, 255, 0.88);
+  --glass-control-fill-active: rgba(232, 232, 236, 0.92);
+  --glass-control-border: rgba(0, 0, 0, 0.08);
+  --glass-control-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  --glass-popover-shadow: 0 20px 48px -12px rgba(0, 0, 0, 0.22), 0 4px 12px rgba(0, 0, 0, 0.08);
+  --glass-sheet-shadow: 0 32px 80px -16px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Increase Contrast: stronger separation, no translucency to read through. */
+@media (prefers-contrast: more) {
+  :root,
+  :root[data-resolved-theme='dark'] {
+    --muted-foreground: #d1d1d6;
+    --border: rgba(255, 255, 255, 0.34);
+    --input: rgba(255, 255, 255, 0.5);
+    --accent: rgba(255, 255, 255, 0.2);
+    --glass-border: rgba(255, 255, 255, 0.4);
+    --glass-control-border: rgba(255, 255, 255, 0.42);
+    --glass-control-fill: rgba(255, 255, 255, 0.16);
+  }
+
+  :root[data-resolved-theme='light'] {
+    --muted-foreground: #3a3a3c;
+    --border: rgba(0, 0, 0, 0.36);
+    --input: rgba(0, 0, 0, 0.55);
+    --accent: rgba(0, 0, 0, 0.12);
+    --glass-border: rgba(0, 0, 0, 0.34);
+    --glass-control-border: rgba(0, 0, 0, 0.36);
+    --glass-control-fill: rgba(255, 255, 255, 0.95);
+  }
+}
+
+/* Reduce Transparency: the material falls back to opaque surfaces. */
+@media (prefers-reduced-transparency: reduce) {
+  :root,
+  :root[data-resolved-theme='dark'] {
+    --glass-blur: 0px;
+    --glass-saturate: 1;
+    --glass-highlight: transparent;
+    --glass-bar-fill: #181819;
+    --glass-popover-fill: #1c1c1e;
+    --glass-sheet-fill: #1c1c1e;
+    --glass-control-fill: #2c2c2e;
+    --glass-control-fill-hover: #3a3a3c;
+    --glass-control-fill-active: #48484a;
+  }
+
+  :root[data-resolved-theme='light'] {
+    --glass-blur: 0px;
+    --glass-saturate: 1;
+    --glass-highlight: transparent;
+    --glass-bar-fill: #f5f5f7;
+    --glass-popover-fill: #ffffff;
+    --glass-sheet-fill: #ffffff;
+    --glass-control-fill: #ffffff;
+    --glass-control-fill-hover: #f5f5f7;
+    --glass-control-fill-active: #e8e8ed;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Base
+ * ------------------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+  border-color: var(--border);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: var(--background);
+  color: var(--foreground);
+  font-size: var(--text-body);
+  line-height: var(--text-body--line-height);
+  letter-spacing: var(--text-body--letter-spacing);
+}
+
+/* ---------------------------------------------------------------------------
+ * Frameless window chrome (S70) and the mini window (S52–S55).
+ * Both windows are transparent; one shell fills each and rounds all four
+ * corners identically, so the desktop shows through at each corner. The same
+ * --window-radius token keeps every corner equal across windows and resizes.
+ * No drop shadow and no OS chrome: the title bar and content are one surface.
+ * The curve is a project token, not a replica of any platform's window frame;
+ * controls use generic symbols (minus / square / X) and the mark is original
+ * artwork — no third-party or platform-specific assets.
+ * ------------------------------------------------------------------------- */
+html[data-window='main'] body,
+html[data-window='mini'] body {
+  background: transparent;
+}
+
+html[data-window='main'] [data-app-shell],
+html[data-window='mini'] [data-mini-window] {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border-radius: var(--window-radius);
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+
+/* Maximized windows keep the same four corners; only the hairline is dropped
+ * so the edge sits flush with the display. */
+html[data-window='main'][data-maximized='true'] [data-app-shell] {
+  border-color: transparent;
+}
+
+.window-drag {
+  -webkit-app-region: drag;
+  app-region: drag;
+}
+
+.window-no-drag,
+.window-drag button,
+.window-drag a,
+.window-drag input {
+  -webkit-app-region: no-drag;
+  app-region: no-drag;
+}
+
+/* Font scale changes the html root font-size; every layout dimension is in rem. */
+html[data-font-scale='sm'] {
+  font-size: 13px;
+}
+
+html[data-font-scale='md'] {
+  font-size: 14px;
+}
+
+html[data-font-scale='lg'] {
+  font-size: 16px;
+}
+
+html[data-font-scale='xl'] {
+  font-size: 18px;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--primary) 32%, transparent);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+/* ---------------------------------------------------------------------------
+ * Liquid Glass
+ * One material, three thicknesses. Bars and sidebars sit over the content
+ * layer; popovers, menus and sheets float above it; controls are the smallest
+ * glass surface and the only one allowed inside content.
+ * ------------------------------------------------------------------------- */
+@utility glass-bar {
+  background-color: var(--glass-bar-fill);
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+}
+
+@utility glass-popover {
+  background-color: var(--glass-popover-fill);
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    inset 0 1px 0 0 var(--glass-highlight),
+    var(--glass-popover-shadow);
+}
+
+@utility glass-sheet {
+  background-color: var(--glass-sheet-fill);
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    inset 0 1px 0 0 var(--glass-highlight),
+    var(--glass-sheet-shadow);
+}
+
+@utility glass-tooltip {
+  background-color: var(--glass-popover-fill);
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.35);
+}
+
+@utility glass-control {
+  background-color: var(--glass-control-fill);
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  border: 1px solid var(--glass-control-border);
+  box-shadow:
+    inset 0 1px 0 0 var(--glass-highlight),
+    var(--glass-control-shadow);
+
+  &:hover {
+    background-color: var(--glass-control-fill-hover);
+  }
+
+  &:active {
+    background-color: var(--glass-control-fill-active);
+  }
+}
+
+/* Prominent: the accent colours the background, never the label. */
+@utility glass-prominent {
+  background-color: color-mix(in srgb, var(--primary-solid) 90%, transparent);
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  border: 1px solid color-mix(in srgb, var(--primary-solid) 70%, white 12%);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.26),
+    0 1px 2px rgba(0, 0, 0, 0.2),
+    0 8px 20px -10px color-mix(in srgb, var(--primary-solid) 70%, transparent);
+  color: var(--primary-foreground);
+
+  &:hover {
+    background-color: var(--primary-solid);
+  }
+
+  &:active {
+    background-color: color-mix(in srgb, var(--primary-solid) 86%, black);
+  }
+}
+
+@utility glass-destructive {
+  background-color: color-mix(in srgb, var(--destructive-solid) 90%, transparent);
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  border: 1px solid color-mix(in srgb, var(--destructive-solid) 70%, white 12%);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.24),
+    0 1px 2px rgba(0, 0, 0, 0.2),
+    0 8px 20px -10px color-mix(in srgb, var(--destructive-solid) 70%, transparent);
+  color: var(--destructive-foreground);
+
+  &:hover {
+    background-color: var(--destructive-solid);
+  }
+
+  &:active {
+    background-color: color-mix(in srgb, var(--destructive-solid) 86%, black);
+  }
+}
+
+/* Scroll edge effect: content fades where it meets the glass toolbar. */
+@utility scroll-edge-top {
+  background: linear-gradient(to bottom, var(--background), transparent);
+}
+
+/* Keyboard focus: one ring for every control, drawn outside the control. */
+@utility focus-ring {
+  &:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Motion
+ * ------------------------------------------------------------------------- */
+@keyframes marl-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes marl-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes marl-menu-in {
+  from {
+    opacity: 0;
+    transform: scale(0.98) translateY(-2px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes marl-menu-out {
+  from {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.985) translateY(-2px);
+  }
+}
+
+@keyframes marl-pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes marl-pop-out {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+}
+
+@keyframes marl-sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes marl-sheet-out {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(6px) scale(0.985);
+  }
+}
+
+@keyframes marl-toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(16px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes marl-toast-out {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+  to {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+}
+
+/* Reduce Motion: keep state changes, drop the travel. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Markdown rendered inside chat messages (S23). Scoped to `.markdown-body`
+ * so code blocks, tables and lists look the same in every conversation view.
+ * ------------------------------------------------------------------------- */
+.markdown-body {
+  color: var(--foreground);
+  font-size: calc(14 * var(--px));
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.markdown-body > :first-child {
+  margin-top: 0;
+}
+
+.markdown-body > :last-child {
+  margin-bottom: 0;
+}
+
+.markdown-body p {
+  margin: 0.55em 0;
+  white-space: pre-wrap;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  margin: 1em 0 0.45em;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.markdown-body h1 {
+  font-size: 1.4em;
+}
+
+.markdown-body h2 {
+  font-size: 1.25em;
+}
+
+.markdown-body h3 {
+  font-size: 1.1em;
+}
+
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  font-size: 1em;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  margin: 0.5em 0;
+  padding-inline-start: 1.5em;
+}
+
+.markdown-body ul {
+  list-style: disc;
+}
+
+.markdown-body ol {
+  list-style: decimal;
+}
+
+.markdown-body li {
+  margin: 0.2em 0;
+}
+
+.markdown-body li > p {
+  margin: 0.2em 0;
+}
+
+.markdown-body li > ul,
+.markdown-body li > ol {
+  margin: 0.15em 0;
+}
+
+.markdown-body blockquote {
+  margin: 0.6em 0;
+  padding-inline-start: 0.85em;
+  border-inline-start: 3px solid var(--border);
+  color: var(--muted-foreground);
+}
+
+.markdown-body a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.markdown-body hr {
+  margin: 0.9em 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+}
+
+.markdown-body code {
+  font-family:
+    ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', monospace;
+}
+
+.markdown-body :not(pre) > code {
+  padding: 0.12em 0.38em;
+  border-radius: 4px;
+  background: var(--muted);
+  font-size: 0.9em;
+}
+
+.markdown-body table {
+  display: block;
+  max-width: 100%;
+  margin: 0.65em 0;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+
+.markdown-body th,
+.markdown-body td {
+  padding: 0.35em 0.65em;
+  border: 1px solid var(--border);
+  text-align: start;
+}
+
+.markdown-body th {
+  background: var(--muted);
+  font-weight: 600;
+}
+
+.markdown-body img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.markdown-body input[type='checkbox'] {
+  margin-inline-end: 0.35em;
+  vertical-align: middle;
+}
+
+/* Shiki output: let the wrapper own the frame, keep the token colours. */
+.markdown-code .shiki {
+  margin: 0;
+  padding: calc(12 * var(--px));
+  overflow-x: auto;
+  background: transparent !important;
+  font-size: calc(12.5 * var(--px));
+  line-height: 1.6;
+}
+
+.markdown-code .shiki code {
+  font-family:
+    ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', monospace;
+}
+
+/* Thinking-strength slider: native range input with token-based track/thumb. */
+.thinking-slider {
+  width: 100%;
+  height: calc(20 * var(--px));
+  margin: 0;
+  cursor: pointer;
+  appearance: none;
+  background: transparent;
+}
+
+.thinking-slider:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
+  border-radius: 999px;
+}
+
+.thinking-slider::-webkit-slider-runnable-track {
+  height: calc(4 * var(--px));
+  border-radius: 999px;
+  background: var(--segmented-track);
+}
+
+.thinking-slider::-webkit-slider-thumb {
+  width: calc(16 * var(--px));
+  height: calc(16 * var(--px));
+  margin-top: calc(-6 * var(--px));
+  border: 0;
+  border-radius: 999px;
+  background: var(--primary-solid);
+  appearance: none;
+  box-shadow: var(--glass-control-shadow);
+  transition: transform 120ms var(--ease-entrance);
+}
+
+.thinking-slider:active::-webkit-slider-thumb {
+  transform: scale(1.08);
+}
+
+.thinking-slider::-moz-range-track {
+  height: calc(4 * var(--px));
+  border-radius: 999px;
+  background: var(--segmented-track);
+}
+
+.thinking-slider::-moz-range-thumb {
+  width: calc(16 * var(--px));
+  height: calc(16 * var(--px));
+  border: 0;
+  border-radius: 999px;
+  background: var(--primary-solid);
+  box-shadow: var(--glass-control-shadow);
+}

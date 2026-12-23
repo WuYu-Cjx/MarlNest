@@ -1,0 +1,18 @@
+{
+  "appName": "Marl Nest",
+  "sectionMain": "Main navigation",
+  "sectionFooter": "System",
+  "dashboard": "Dashboard",
+  "chat": "Chats & Members",
+  "team": "Team Rooms",
+  "tasks": "Tasks",
+  "members": "Members & Roles",
+  "providers": "Model Providers",
+  "skills": "Skills",
+  "floating": "Floating Window",
+  "settings": "Settings",
+  "about": "About",
+  "collapseSidebar": "Collapse sidebar (Ctrl+B)",
+  "expandSidebar": "Expand sidebar (Ctrl+B)",
+  "memory": "Memoria"
+}

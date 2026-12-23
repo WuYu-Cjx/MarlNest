@@ -1,0 +1,43 @@
+{
+  "appName": "Marl Nest",
+  "actions": {
+    "close": "關閉",
+    "cancel": "取消",
+    "confirm": "確認",
+    "save": "儲存"
+  },
+  "page": {
+    "placeholderTitle": "模組進行中",
+    "placeholderDescription": "「{{module}}」將在稍後階段提供。這是預留位置頁面。"
+  },
+  "appearance": {
+    "title": "外觀",
+    "themeTitle": "主題",
+    "fontTitle": "文字大小",
+    "theme": {
+      "light": "淺色",
+      "dark": "深色",
+      "system": "系統"
+    },
+    "font": {
+      "sm": "小",
+      "md": "預設",
+      "lg": "大",
+      "xl": "超大"
+    }
+  },
+  "errors": {
+    "requestFailed": "請求失敗"
+  },
+  "devPreview": "元件預覽",
+  "window": {
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "restore": "Restore",
+    "close": "Close"
+  },
+  "firstRun": {
+    "title": "選擇介面語言",
+    "hint": "選擇後立即生效，之後可在設定中隨時更改。"
+  }
+}

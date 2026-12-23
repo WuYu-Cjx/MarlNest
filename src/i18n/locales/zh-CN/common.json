@@ -1,0 +1,43 @@
+{
+  "appName": "Marl Nest",
+  "actions": {
+    "close": "关闭",
+    "cancel": "取消",
+    "confirm": "确认",
+    "save": "保存"
+  },
+  "page": {
+    "placeholderTitle": "模块建设中",
+    "placeholderDescription": "「{{module}}」将在后续阶段开放，当前为占位页面。"
+  },
+  "appearance": {
+    "title": "外观",
+    "themeTitle": "主题",
+    "fontTitle": "字号",
+    "theme": {
+      "light": "白天",
+      "dark": "夜晚",
+      "system": "跟随系统"
+    },
+    "font": {
+      "sm": "小",
+      "md": "标准",
+      "lg": "大",
+      "xl": "特大"
+    }
+  },
+  "errors": {
+    "requestFailed": "操作失败"
+  },
+  "devPreview": "组件预览",
+  "window": {
+    "minimize": "最小化",
+    "maximize": "最大化",
+    "restore": "还原",
+    "close": "关闭"
+  },
+  "firstRun": {
+    "title": "选择界面语言",
+    "hint": "选择后立即生效，之后可在设置中随时更改。"
+  }
+}

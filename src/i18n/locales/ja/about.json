@@ -1,0 +1,59 @@
+{
+  "title": "バージョン情報",
+  "subtitle": "バージョン、ランタイム、キーボードショートカット、およびライセンス。",
+  "version": "バージョン{{version}}",
+  "runtime": {
+    "title": "ランタイム",
+    "electron": "Electron",
+    "chromium": "Chromium",
+    "node": "Node.js",
+    "platform": "プラットフォーム",
+    "dataDir": "データフォルダ",
+    "openDataDir": "データフォルダを開く",
+    "openLogsDir": "ログフォルダを開く"
+  },
+  "shortcuts": {
+    "title": "キーボードショートカット",
+    "description": "すべてのショートカットを以下に示します。「近日公開」とマークされた項目は、今後のバージョンで有効になります。",
+    "openSheet": "ショートカット早見表を開く（Ctrl + /）",
+    "scopes": {
+      "global": "グローバル",
+      "chat": "チャット",
+      "team": "チーム",
+      "hint": "ヘルプ"
+    },
+    "status": {
+      "unimplemented": "近日公開"
+    },
+    "actions": {
+      "nav": "ダッシュボード/ソロチャット/チームルーム/タスク/メンバーと役割/モデルプロバイダー/スキル/フローティングウィンドウ/設定に切り替え",
+      "settings": "設定を開く",
+      "about": "「バージョン情報」を開く（ショートカット表）",
+      "toggleSidebar": "サイドバーを折りたたむ/展開する",
+      "toggleFloating": "フローティングウィンドウを表示/非表示にする",
+      "toggleTheme": "昼間モードと夜間モードを素早く切り替える",
+      "quickSwitch": "会話を素早く切り替える",
+      "send": "メッセージを送信する",
+      "newline": "改行を挿入する",
+      "pauseResume": "現在のタスクを一時停止/再開する",
+      "cancelRun": "現在のタスクをキャンセルする",
+      "newChat": "新しいソロチャット",
+      "newTeam": "新しいチームルーム",
+      "newTask": "新しいタスク",
+      "summarizeNow": "今すぐこのラウンドを終了し、書記に要約してもらう",
+      "shortcutSheet": "ショートカット早見表を開く/閉じる"
+    }
+  },
+  "shortcutSheet": {
+    "open": "ショートカット早見表",
+    "title": "キーボードショートカット",
+    "description": "EscキーまたはCtrl + /をもう一度押して閉じます。"
+  },
+  "license": {
+    "title": "ライセンスとサードパーティコンポーネント",
+    "body": "Marl Nest コミュニティ版は AGPL-3.0-only でオープンソース化されています。エンタープライズ版は別途の商用ライセンスで提供されます。インターフェースと機能は Electron、React、better-sqlite3、i18next、lucide-react、Tailwind CSS などのオープンソースコンポーネントを使用しており、それぞれ元のライセンスに従います。",
+    "electron": "Electronのウェブサイトにアクセスする"
+  },
+  "openFailed": "リンクを開けませんでした",
+  "openDirFailed": "フォルダを開けませんでした"
+}

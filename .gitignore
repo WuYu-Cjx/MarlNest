@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output and packaged artifacts
+out/
+dist/
+dist-msix/
+release/
+.vite/
+*.tsbuildinfo
+installer/dist/
+installer/build/payload.zip
+
+# Local caches, logs, tooling state
+.locale-cache/
+.marl-test-tmp/
+.tmp/
+.workbuddy/
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets: MSIX signing key and certificate (never commit)
+build/msix-signing.*
+*.pfx

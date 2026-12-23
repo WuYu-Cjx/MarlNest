@@ -1,0 +1,76 @@
+{
+  "title": "員工記憶體",
+  "dialogTitle": "{{name}} · 員工記憶體",
+  "description": "記憶屬於此成員，會在直接對話和所有群組中分享，且只會記錄使用者說過的話，以及衍生的事實、偏好和指示。",
+  "irreversibleHint": "記憶會保留在此裝置上；刪除或清除記憶的動作無法復原，且記憶不會與聊天紀錄一併移除。",
+  "count": "{{count}} 筆記憶",
+  "loading": "載入中……",
+  "empty": "尚無記憶。在下方新增一項記憶，或在群組聊天中對成員說「記住……」。",
+  "add": {
+    "title": "手動新增記憶",
+    "contentLabel": "記憶內容",
+    "contentPlaceholder": "例如：使用者偏好簡潔的中文答案",
+    "kindLabel": "友善",
+    "submit": "新增記憶",
+    "submitting": "正在新增……",
+    "emptyError": "輸入記憶內容。",
+    "tooLongError": "記憶內容最多只能有 200 個字元。"
+  },
+  "kind": {
+    "fact": "事實",
+    "preference": "偏好",
+    "instruction": "指示"
+  },
+  "item": {
+    "pinned": "已釘選",
+    "superseded": "已取代",
+    "usedTimes": "已使用 {{count}} 次",
+    "updatedAt": "已更新 {{time}}",
+    "source": "來源訊息",
+    "noSource": "已手動新增",
+    "sourceMissing": "已刪除來源訊息",
+    "pin": "釘選",
+    "unpin": "取消釘選",
+    "edit": "編輯",
+    "delete": "刪除",
+    "save": "儲存",
+    "cancel": "取消"
+  },
+  "actions": {
+    "close": "關閉",
+    "clearAll": "清除所有記憶"
+  },
+  "clear": {
+    "title": "要清除「{{name}}」的所有記憶嗎？",
+    "description": "此操作會刪除此成員的所有員工記憶（包括已釘選和已取代的項目），且無法復原；聊天紀錄仍保持不變。",
+    "confirm": "清除所有記憶",
+    "cleared": "已清除此成員的所有記憶"
+  },
+  "toasts": {
+    "updated": "記憶已更新",
+    "removed": "記憶已刪除",
+    "pinned": "已釘選",
+    "unpinned": "已取消釘選",
+    "added": "已新增記憶"
+  },
+  "errors": {
+    "loadFailed": "載入記憶失敗",
+    "notFound": "找不到記憶或成員。",
+    "empty": "記憶內容不能為空。",
+    "tooLong": "記憶內容最多不得超過 200 個字元。",
+    "control": "記憶體內容包含不允許的控制字元。",
+    "invalidKind": "無效的記憶體類型。",
+    "failed": "操作失敗：{{message}}"
+  },
+  "page": {
+    "subtitle": "Review and manage memories per member — edit, pin or delete them directly.",
+    "memberLabel": "Member",
+    "searchPlaceholder": "Search memory content…",
+    "filterKind": "Kind filter",
+    "allKinds": "All kinds",
+    "showSuperseded": "Show superseded",
+    "noMembers": "No members yet. Add one under Members & Roles first.",
+    "filteredEmpty": "No memories match these filters.",
+    "addPinned": "Pin after adding"
+  }
+}

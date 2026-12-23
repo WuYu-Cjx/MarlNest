@@ -1,0 +1,144 @@
+{
+  "subtitle": "各コンポーネントの状態のS07プレビュー（開発承認専用）。",
+  "typography": {
+    "section": "タイポグラフィ",
+    "sample": "複数のAIモデル。1つのチーム。1つの答え。",
+    "largeTitle": "大見出し",
+    "title1": "見出し1",
+    "title2": "見出し2",
+    "title3": "見出し3",
+    "headline": "ヘッドライン",
+    "body": "本文",
+    "callout": "吹き出し",
+    "subheadline": "小見出し",
+    "footnote": "脚注",
+    "caption": "キャプション"
+  },
+  "button": {
+    "section": "ボタン",
+    "prominent": "目立つ",
+    "glass": "ガラス",
+    "plain": "プレーン",
+    "destructive": "破壊的",
+    "loading": "読み込み中",
+    "disabled": "無効",
+    "icon": "アイコンボタン",
+    "small": "小",
+    "medium": "中",
+    "large": "大"
+  },
+  "input": {
+    "section": "入力",
+    "label": "モデル名",
+    "placeholder": "例：gpt-4o-mini",
+    "disabledPlaceholder": "無効",
+    "invalidLabel": "無効な例",
+    "invalidPlaceholder": "deepseek-v3",
+    "hint": "無効な値です。確認してもう一度お試しください。"
+  },
+  "textarea": {
+    "section": "テキストエリア",
+    "label": "システムプロンプト",
+    "placeholder": "プロンプトの内容を入力",
+    "disabledPlaceholder": "無効"
+  },
+  "select": {
+    "section": "選択",
+    "label": "ロール",
+    "placeholder": "ロールを選択",
+    "frontend": "フロントエンドエンジニア",
+    "backend": "バックエンドエンジニア",
+    "designer": "UIデザイナー",
+    "disabled": "選択が無効",
+    "disabledOption": "オプションが無効"
+  },
+  "switch": {
+    "section": "スイッチ",
+    "label": "システムテーマに従う",
+    "disabled": "スイッチが無効"
+  },
+  "checkbox": {
+    "section": "チェックボックス",
+    "label": "リスクを理解した上で、引き続きインポートを希望します",
+    "checked": "デフォルトでチェックされています",
+    "disabled": "無効",
+    "indeterminate": "未確定"
+  },
+  "dialog": {
+    "section": "ダイアログ",
+    "open": "ダイアログを開く",
+    "title": "メンバーを編集",
+    "description": "変更は保存後に有効になります。Escキーを押すか、オーバーレイをクリックして閉じます。",
+    "nameLabel": "メンバー名",
+    "namePlaceholder": "例：Lin",
+    "cancel": "キャンセル",
+    "confirm": "変更を保存"
+  },
+  "confirm": {
+    "section": "確認ダイアログ",
+    "open": "確認ダイアログを開く",
+    "title": "このメンバーを削除しますか？",
+    "description": "メンバーは名簿から削除されます。過去のメッセージは保持されます。",
+    "cancel": "キャンセル",
+    "confirm": "削除"
+  },
+  "toast": {
+    "section": "トースト",
+    "default": "お知らせ",
+    "success": "正常に保存されました",
+    "error": "操作に失敗しました",
+    "warning": "使用制限に近づいています",
+    "body": "これは通知のサンプルです。"
+  },
+  "tooltip": {
+    "section": "ツールチップ",
+    "trigger": "ツールチップを表示するにはカーソルを合わせます",
+    "content": "追加情報はここに表示されます"
+  },
+  "popover": {
+    "section": "ポップオーバー",
+    "trigger": "ポップオーバーを開く",
+    "title": "ポップオーバーのタイトル",
+    "body": "ここに任意のコンテンツを入力します。Escキーを押すか、外側をクリックして閉じてください。"
+  },
+  "dropdown": {
+    "section": "ドロップダウン",
+    "trigger": "その他のアクション",
+    "label": "アクション",
+    "edit": "編集",
+    "duplicate": "複製",
+    "disabled": "利用不可",
+    "delete": "削除"
+  },
+  "tabs": {
+    "section": "タブ",
+    "overview": "概要",
+    "members": "メンバー",
+    "usage": "使用状況",
+    "overviewContent": "概要パネルのコンテンツ。",
+    "membersContent": "メンバーパネルのコンテンツ。",
+    "usageContent": "使用状況パネルのコンテンツ。"
+  },
+  "badge": {
+    "section": "バッジ",
+    "default": "デフォルト",
+    "secondary": "セカンダリ",
+    "outline": "アウトライン",
+    "success": "成功",
+    "warning": "警告",
+    "destructive": "危険"
+  },
+  "avatar": {
+    "section": "アバター",
+    "note": "CJKの言語圏の言語の名前は最初の文字を、ラテン文字の名前は最初のアルファベットを使用し、色は固定パレットから選択されます。"
+  },
+  "empty": {
+    "section": "空の状態",
+    "title": "まだ会話がありません",
+    "description": "モデルを接続して、AI従業員とのチャットを開始します。",
+    "action": "新しいチャット"
+  },
+  "skeleton": {
+    "section": "スケルトン"
+  }
+}

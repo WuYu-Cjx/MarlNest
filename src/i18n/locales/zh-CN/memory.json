@@ -1,0 +1,76 @@
+{
+  "title": "员工记忆",
+  "dialogTitle": "{{name}} 的员工记忆",
+  "description": "记忆挂在该成员身上，跨单人对话与所有群共享；只记用户说过的话及由此提炼的事实、偏好与指令。",
+  "irreversibleHint": "记忆仅保存在本机；删除或清空后不可恢复，也不会随聊天记录一起清理。",
+  "count": "共 {{count}} 条记忆",
+  "loading": "加载中…",
+  "empty": "还没有记忆。可以在下方手动添加，或在群聊中直接对成员说「记住…」。",
+  "add": {
+    "title": "手动添加一条记忆",
+    "contentLabel": "记忆内容",
+    "contentPlaceholder": "例如：用户偏好简洁的中文回答",
+    "kindLabel": "类型",
+    "submit": "添加记忆",
+    "submitting": "添加中…",
+    "emptyError": "请填写记忆内容。",
+    "tooLongError": "记忆内容不能超过 200 个字符。"
+  },
+  "kind": {
+    "fact": "事实",
+    "preference": "偏好",
+    "instruction": "指令"
+  },
+  "item": {
+    "pinned": "已置顶",
+    "superseded": "已过期",
+    "usedTimes": "已使用 {{count}} 次",
+    "updatedAt": "更新于 {{time}}",
+    "source": "来源消息",
+    "noSource": "手动添加",
+    "sourceMissing": "来源消息已删除",
+    "pin": "置顶",
+    "unpin": "取消置顶",
+    "edit": "编辑",
+    "delete": "删除",
+    "save": "保存",
+    "cancel": "取消"
+  },
+  "actions": {
+    "close": "关闭",
+    "clearAll": "清空全部记忆"
+  },
+  "clear": {
+    "title": "清空「{{name}}」的全部记忆？",
+    "description": "将删除该成员的全部员工记忆（含置顶与已过期条目），且不可恢复；不会删除聊天记录。",
+    "confirm": "清空全部记忆",
+    "cleared": "已清空该成员的记忆"
+  },
+  "toasts": {
+    "updated": "记忆已更新",
+    "removed": "记忆已删除",
+    "pinned": "已置顶",
+    "unpinned": "已取消置顶",
+    "added": "记忆已添加"
+  },
+  "errors": {
+    "loadFailed": "加载记忆失败",
+    "notFound": "记忆或成员不存在。",
+    "empty": "记忆内容不能为空。",
+    "tooLong": "记忆内容不能超过 200 个字符。",
+    "control": "记忆内容包含不允许的控制字符。",
+    "invalidKind": "记忆类型无效。",
+    "failed": "操作失败：{{message}}"
+  },
+  "page": {
+    "subtitle": "按成员查看与管理记忆，直接编辑、置顶或删除。",
+    "memberLabel": "成员",
+    "searchPlaceholder": "搜索记忆内容…",
+    "filterKind": "类型筛选",
+    "allKinds": "全部类型",
+    "showSuperseded": "显示已过期",
+    "noMembers": "还没有成员。先在「成员与岗位」里添加成员。",
+    "filteredEmpty": "没有符合条件的记忆。",
+    "addPinned": "添加后置顶"
+  }
+}

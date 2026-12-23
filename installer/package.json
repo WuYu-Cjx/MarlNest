@@ -1,0 +1,13 @@
+{
+  "name": "marl-nest-installer",
+  "productName": "Marl Nest Setup",
+  "version": "1.0.0",
+  "description": "Marl Nest setup wizard",
+  "main": "src/main.cjs",
+  "author": "Marl Nest",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "build": "electron-builder --win --config electron-builder.yml"
+  }
+}

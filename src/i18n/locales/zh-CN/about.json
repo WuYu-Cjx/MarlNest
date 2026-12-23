@@ -1,0 +1,59 @@
+{
+  "title": "关于",
+  "subtitle": "版本信息、运行环境、快捷键与许可。",
+  "version": "版本 {{version}}",
+  "runtime": {
+    "title": "运行环境",
+    "electron": "Electron",
+    "chromium": "Chromium",
+    "node": "Node.js",
+    "platform": "平台",
+    "dataDir": "数据目录",
+    "openDataDir": "打开数据目录",
+    "openLogsDir": "打开日志目录"
+  },
+  "shortcuts": {
+    "title": "快捷键",
+    "description": "全部快捷键如下。标有“即将开放”的会在后续版本生效。",
+    "openSheet": "打开快捷键速查 (Ctrl + /)",
+    "scopes": {
+      "global": "全局",
+      "chat": "对话",
+      "team": "团队",
+      "hint": "提示"
+    },
+    "status": {
+      "unimplemented": "即将开放"
+    },
+    "actions": {
+      "nav": "依次切换到 工作台 / 单人对话 / 团队群组 / 任务 / 成员与岗位 / 模型接入 / 技能 / 悬浮窗 / 设置",
+      "settings": "打开设置",
+      "about": "打开关于（快捷键表）",
+      "toggleSidebar": "折叠 / 展开侧栏",
+      "toggleFloating": "显示 / 隐藏悬浮窗",
+      "toggleTheme": "白天 / 夜晚主题快速切换",
+      "quickSwitch": "会话快速切换",
+      "send": "发送消息",
+      "newline": "输入换行",
+      "pauseResume": "暂停 / 继续当前任务",
+      "cancelRun": "取消当前任务",
+      "newChat": "新建单人对话",
+      "newTeam": "新建团队群组",
+      "newTask": "新建任务",
+      "summarizeNow": "立即结束本轮讨论并让秘书汇总",
+      "shortcutSheet": "打开 / 关闭快捷键速查"
+    }
+  },
+  "shortcutSheet": {
+    "open": "快捷键速查",
+    "title": "快捷键",
+    "description": "按 Esc 或再次按 Ctrl + / 关闭。"
+  },
+  "license": {
+    "title": "许可与第三方组件",
+    "body": "Marl Nest 社区版以 AGPL-3.0-only 许可开源，企业版采用独立的商业授权。界面与功能使用了 Electron、React、better-sqlite3、i18next、lucide-react、Tailwind CSS 等开源组件，各自遵循其原始许可。",
+    "electron": "访问 Electron 官网"
+  },
+  "openFailed": "无法打开链接",
+  "openDirFailed": "无法打开目录"
+}

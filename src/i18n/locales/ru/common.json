@@ -1,0 +1,43 @@
+{
+  "appName": "Marl Nest",
+  "actions": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save"
+  },
+  "page": {
+    "placeholderTitle": "Module in progress",
+    "placeholderDescription": "\"{{module}}\" will be available in a later phase. This is a placeholder page."
+  },
+  "appearance": {
+    "title": "Appearance",
+    "themeTitle": "Theme",
+    "fontTitle": "Text Size",
+    "theme": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "font": {
+      "sm": "Small",
+      "md": "Default",
+      "lg": "Large",
+      "xl": "Extra Large"
+    }
+  },
+  "errors": {
+    "requestFailed": "Request failed"
+  },
+  "devPreview": "Component preview",
+  "window": {
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "restore": "Restore",
+    "close": "Close"
+  },
+  "firstRun": {
+    "title": "Выберите язык",
+    "hint": "Применяется сразу. Изменить можно в настройках в любой момент."
+  }
+}

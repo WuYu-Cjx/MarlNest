@@ -1,0 +1,43 @@
+{
+  "appName": "Marl Nest",
+  "actions": {
+    "close": "閉じる",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "save": "保存"
+  },
+  "page": {
+    "placeholderTitle": "モジュールが進行中です",
+    "placeholderDescription": "「{{module}}」は後の段階で利用可能になります。これはプレースホルダーページです。"
+  },
+  "appearance": {
+    "title": "外観",
+    "themeTitle": "テーマ",
+    "fontTitle": "テキストサイズ",
+    "theme": {
+      "light": "ライト",
+      "dark": "ダーク",
+      "system": "システム"
+    },
+    "font": {
+      "sm": "小",
+      "md": "デフォルト",
+      "lg": "大",
+      "xl": "特大"
+    }
+  },
+  "errors": {
+    "requestFailed": "リクエストに失敗しました"
+  },
+  "devPreview": "コンポーネントのプレビュー",
+  "window": {
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "restore": "Restore",
+    "close": "Close"
+  },
+  "firstRun": {
+    "title": "表示言語を選択",
+    "hint": "選ぶとすぐに反映されます。あとから設定で変更できます。"
+  }
+}

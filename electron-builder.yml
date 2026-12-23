@@ -1,0 +1,53 @@
+appId: com.marl.nest
+productName: Marl Nest
+directories:
+  output: dist
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+asar: true
+electronDist: node_modules/electron/dist
+icon: build/icon.png
+win:
+  icon: build/icon.ico
+  target:
+    - nsis
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  artifactName: Marl-Nest-Setup-${version}.${ext}
+  installerIcon: icon.ico
+  uninstallerIcon: icon.ico
+  # Step 1: language picker before the wizard pages.
+  displayLanguageSelector: true
+  installerLanguages:
+    - zh_CN
+    - zh_TW
+    - en_US
+    - ja_JP
+    - ko_KR
+    - de_DE
+    - fr_FR
+    - es_ES
+    - ru_RU
+    - pt_BR
+    - it_IT
+    - nl_NL
+    - pl_PL
+    - ar_SA
+    - tr_TR
+    - th_TH
+    - vi_VN
+    - id_ID
+  # Step 2: bilingual privacy policy with a mandatory agreement checkbox.
+  license: license.html
+  # Three-step flow, page copy and installation-mode tweak.
+  include: installer.nsh
+  # Brand artwork sampled from the app icon (deep navy + cyan network nodes).
+  installerHeader: installerHeader.bmp
+  installerSidebar: installerSidebar.bmp
+protocols:
+  - name: Marl Nest
+    schemes:
+      - marl

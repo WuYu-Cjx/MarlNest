@@ -1,0 +1,144 @@
+{
+  "subtitle": "每個元件狀態的 S07 預覽，僅供開發驗收使用。",
+  "typography": {
+    "section": "字體排印",
+    "sample": "多個 AI 模型。一個團隊。一個答案。",
+    "largeTitle": "大標題",
+    "title1": "標題 1",
+    "title2": "標題 2",
+    "title3": "標題 3",
+    "headline": "標題",
+    "body": "內文",
+    "callout": "註解框",
+    "subheadline": "副標題",
+    "footnote": "註腳",
+    "caption": "說明文字"
+  },
+  "button": {
+    "section": "按鈕",
+    "prominent": "醒目",
+    "glass": "玻璃材質",
+    "plain": "純色",
+    "destructive": "破壞性",
+    "loading": "載入中",
+    "disabled": "已停用",
+    "icon": "圖示按鈕",
+    "small": "小",
+    "medium": "中",
+    "large": "大"
+  },
+  "input": {
+    "section": "輸入",
+    "label": "模型名稱",
+    "placeholder": "例如：gpt-4o-mini",
+    "disabledPlaceholder": "已停用",
+    "invalidLabel": "無效範例",
+    "invalidPlaceholder": "deepseek-v3",
+    "hint": "無效的值，請檢查並再試一次。"
+  },
+  "textarea": {
+    "section": "文字區域",
+    "label": "系統提示",
+    "placeholder": "輸入提示內容",
+    "disabledPlaceholder": "已停用"
+  },
+  "select": {
+    "section": "選擇",
+    "label": "角色",
+    "placeholder": "選擇角色",
+    "frontend": "前端工程師",
+    "backend": "後端工程師",
+    "designer": "UI 設計師",
+    "disabled": "已停用選擇",
+    "disabledOption": "已停用選項"
+  },
+  "switch": {
+    "section": "切換",
+    "label": "遵循系統主題",
+    "disabled": "已停用切換"
+  },
+  "checkbox": {
+    "section": "核取方塊",
+    "label": "我了解風險，仍想匯入",
+    "checked": "預設為勾選",
+    "disabled": "已停用",
+    "indeterminate": "不確定"
+  },
+  "dialog": {
+    "section": "對話方塊",
+    "open": "開啟對話方塊",
+    "title": "編輯成員",
+    "description": "變更會在儲存後生效。按 Esc 鍵或點擊覆蓋層以關閉。",
+    "nameLabel": "成員名稱",
+    "namePlaceholder": "例如：林",
+    "cancel": "取消",
+    "confirm": "儲存變更"
+  },
+  "confirm": {
+    "section": "確認對話方塊",
+    "open": "開啟確認對話方塊",
+    "title": "要刪除此成員嗎？",
+    "description": "該成員將從名冊中移除。歷史訊息會被保留。",
+    "cancel": "取消",
+    "confirm": "刪除"
+  },
+  "toast": {
+    "section": "快顯訊息",
+    "default": "通知",
+    "success": "已成功儲存",
+    "error": "操作失敗",
+    "warning": "即將達到使用上限",
+    "body": "這是範例通知。"
+  },
+  "tooltip": {
+    "section": "工具提示",
+    "trigger": "懸停以顯示工具提示",
+    "content": "其他資訊在此處顯示"
+  },
+  "popover": {
+    "section": "快顯視窗",
+    "trigger": "開啟快顯視窗",
+    "title": "快顯視窗標題",
+    "body": "在其中放入任何內容。按 Esc 鍵或點擊外部以關閉。"
+  },
+  "dropdown": {
+    "section": "下拉式選單",
+    "trigger": "更多動作",
+    "label": "動作",
+    "edit": "編輯",
+    "duplicate": "複製",
+    "disabled": "無法使用",
+    "delete": "刪除"
+  },
+  "tabs": {
+    "section": "分頁",
+    "overview": "概覽",
+    "members": "成員",
+    "usage": "使用情況",
+    "overviewContent": "概覽面板內容。",
+    "membersContent": "成員面板內容。",
+    "usageContent": "使用情況面板內容。"
+  },
+  "badge": {
+    "section": "徽章",
+    "default": "預設",
+    "secondary": "次要",
+    "outline": "外框",
+    "success": "成功",
+    "warning": "警告",
+    "destructive": "危險"
+  },
+  "avatar": {
+    "section": "大頭貼",
+    "note": "中日韓名字使用第一個字元，拉丁名字使用第一個字母，顏色來自固定的調色盤。"
+  },
+  "empty": {
+    "section": "空白狀態",
+    "title": "尚無對話",
+    "description": "連結模型，即可開始與 AI 員工對話。",
+    "action": "新對話"
+  },
+  "skeleton": {
+    "section": "骨架"
+  }
+}

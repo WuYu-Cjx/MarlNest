@@ -1,0 +1,36 @@
+# MSIX (Microsoft Store identity) configuration — separate from the NSIS installer config.
+# Build: npx electron-builder --win appx --x64 --config electron-builder.msix.yml
+appId: com.marl.nest
+productName: Marl Nest
+copyright: Copyright (c) 2026 Marl Nest
+directories:
+  output: dist-msix
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+asar: true
+electronDist: node_modules/electron/dist
+protocols:
+  - name: Marl Nest
+    schemes:
+      - marl
+win:
+  icon: build/icon.ico
+  target:
+    - appx
+appx:
+  # Placeholder: fill in your own Microsoft Store publisher identity before building MSIX
+  # (values come from Partner Center; signing certificate is never committed).
+  identityName: YourPublisher.MarlNest
+  publisher: "CN=00000000-0000-0000-0000-000000000000"
+  publisherDisplayName: Your Name
+  applicationId: MarlNest
+  displayName: Marl Nest
+  backgroundColor: "#0B1220"
+  minVersion: "10.0.17763.0"
+  maxVersionTested: "10.0.26100.0"
+  languages:
+    - zh-CN
+    - en-US
+  artifactName: Marl-Nest-${version}.appx

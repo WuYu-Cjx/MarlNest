@@ -1,0 +1,76 @@
+{
+  "title": "Employee memory",
+  "dialogTitle": "{{name}} · Employee memory",
+  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
+  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
+  "count": "{{count}} memories",
+  "loading": "Loading…",
+  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "add": {
+    "title": "Add a memory manually",
+    "contentLabel": "Memory content",
+    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
+    "kindLabel": "Kind",
+    "submit": "Add memory",
+    "submitting": "Adding…",
+    "emptyError": "Enter memory content.",
+    "tooLongError": "Memory content must be at most 200 characters."
+  },
+  "kind": {
+    "fact": "Fact",
+    "preference": "Preference",
+    "instruction": "Instruction"
+  },
+  "item": {
+    "pinned": "Pinned",
+    "superseded": "Superseded",
+    "usedTimes": "Used {{count}} times",
+    "updatedAt": "Updated {{time}}",
+    "source": "Source message",
+    "noSource": "Added manually",
+    "sourceMissing": "Source message deleted",
+    "pin": "Pin",
+    "unpin": "Unpin",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "actions": {
+    "close": "Close",
+    "clearAll": "Clear all memories"
+  },
+  "clear": {
+    "title": "Clear all memories of \"{{name}}\"?",
+    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
+    "confirm": "Clear all memories",
+    "cleared": "Cleared all memories of this member"
+  },
+  "toasts": {
+    "updated": "Memory updated",
+    "removed": "Memory deleted",
+    "pinned": "Pinned",
+    "unpinned": "Unpinned",
+    "added": "Memory added"
+  },
+  "errors": {
+    "loadFailed": "Failed to load memories",
+    "notFound": "Memory or member not found.",
+    "empty": "Memory content cannot be empty.",
+    "tooLong": "Memory content must be at most 200 characters.",
+    "control": "Memory content contains disallowed control characters.",
+    "invalidKind": "Invalid memory kind.",
+    "failed": "Action failed: {{message}}"
+  },
+  "page": {
+    "subtitle": "Revisa y gestiona los recuerdos por miembro: edita, fija o elimínalos directamente.",
+    "memberLabel": "Miembro",
+    "searchPlaceholder": "Buscar recuerdos…",
+    "filterKind": "Filtrar por tipo",
+    "allKinds": "Todos los tipos",
+    "showSuperseded": "Mostrar reemplazados",
+    "noMembers": "Aún no hay miembros. Añade uno en Miembros y roles.",
+    "filteredEmpty": "Ningún recuerdo coincide con los filtros.",
+    "addPinned": "Fijar al añadir"
+  }
+}

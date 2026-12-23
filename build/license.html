@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>隐私协议 / Privacy Policy</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 22px 26px 26px;
+    background: #ffffff;
+    color: #1b2738;
+    font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+  .eyebrow {
+    display: inline-block;
+    padding: 3px 9px;
+    border: 1px solid #b9d9ea;
+    border-radius: 10px;
+    color: #0e6f9c;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    margin-bottom: 10px;
+  }
+  h1 { margin: 0 0 2px; font-size: 19px; font-weight: 600; color: #0b2540; }
+  .sub { margin: 0 0 16px; color: #5c6f86; font-size: 12px; }
+  .rule { height: 1px; background: #dce6ef; margin: 0 0 16px; }
+  h2 { margin: 15px 0 4px; font-size: 13px; font-weight: 600; color: #0b2540; }
+  p { margin: 0 0 7px; }
+  ul { margin: 2px 0 8px; padding-left: 18px; }
+  li { margin-bottom: 3px; }
+  .muted { color: #5c6f86; }
+  a { color: #0e6f9c; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .repo {
+    display: block;
+    margin: 6px 0 10px;
+    padding: 9px 12px;
+    background: #f2f8fc;
+    border-left: 3px solid #2fb6d9;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 12px;
+    word-break: break-all;
+  }
+  .foot {
+    margin-top: 17px;
+    padding-top: 11px;
+    border-top: 1px solid #dce6ef;
+    color: #5c6f86;
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+  <span class="eyebrow">隐私协议 · PRIVACY POLICY</span>
+  <h1>Marl Nest 隐私协议</h1>
+  <p class="sub">版本 v1.0.0 · 生效日期：2026 年 12 月 22 日</p>
+  <div class="rule"></div>
+
+  <p>Marl Nest 是一款在本机运行的桌面应用。我们秉持一条原则：<strong>数据留在你的电脑，选择权在你手里</strong>。请花一分钟阅读以下内容。</p>
+
+  <h2>1. 本地存储的数据</h2>
+  <p>成员资料、岗位、提示词、会话记录、记忆、用量统计与设置保存在应用数据目录的 SQLite 数据库中，不上传到任何由本项目运营的服务器。</p>
+  <ul>
+    <li>数据库：<span class="muted">%APPDATA%/Marl Nest/marl.db</span></li>
+    <li>附件、技能、日志文件同样只写入本机应用数据目录。</li>
+  </ul>
+
+  <h2>2. 模型服务与 API 密钥</h2>
+  <p>应用只在向你配置的模型服务商发起请求时，发送该次对话所需的提示词与消息内容。请求直接发往你填写的接口地址，不经过本项目的中转服务。</p>
+  <ul>
+    <li>API 密钥使用 Windows 系统加密（DPAPI）封装后保存在本地数据库，明文不写入数据库、日志或界面通信。</li>
+    <li>你可以随时删除供应商或密钥；删除后应用不再持有该凭据。</li>
+  </ul>
+
+  <h2>3. 本地文件访问</h2>
+  <p>当会话设置中指定工作目录时，文件读写被限制在该目录内；设置为“全电脑”时，文件操作由你通过权限模式逐项批准。应用不会在后台扫描或上传你的文件。</p>
+
+  <h2>4. 系统通知与诊断</h2>
+  <p>应用不向 Windows 通知中心发送通知。日志仅写入本地日志目录，不包含 API 密钥明文。本项目不含任何统计、埋点或遥测上报。</p>
+
+  <h2>5. 开源与源码</h2>
+  <p>本项目以开源方式发布，源代码与问题反馈均在公开仓库：</p>
+  <a class="repo" href="https://github.com/WuYu-Cjx/MarlNest" target="_blank">https://github.com/WuYu-Cjx/MarlNest</a>
+
+  <div class="foot">继续安装即表示你已阅读并同意本隐私协议。若不同意，请取消安装。</div>
+</body>
+</html>

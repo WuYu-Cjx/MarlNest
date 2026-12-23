@@ -1,0 +1,52 @@
+{
+  "title": "技能",
+  "subtitle": "内置技能可直接使用；外来技能需要确认风险并手动启用。",
+  "import": "导入技能",
+  "importHint": "支持 .zip、.skill 或文件夹；导入后不会自动生效。",
+  "builtin": "内置",
+  "imported": "外来技能",
+  "unreviewed": "外来技能 · 内容未审核",
+  "enabled": "已启用",
+  "disabled": "未启用",
+  "attachedCount": "已绑定 {{count}} 名成员",
+  "files": "{{count}} 个文件",
+  "openDetail": "查看详情",
+  "risk": {
+    "title": "导入风险确认",
+    "intro": "技能包来自外部，请确认以下风险后再继续。",
+    "points": [
+      "技能内容不会被自动执行，但会被模型当作参考文本读取。",
+      "技能可能包含错误、过时或带有倾向性的指令。",
+      "脚本文件仅展示，不会被 Marl Nest 执行。",
+      "导入后默认停用，必须手动绑定成员并启用。",
+      "请不要导入来源不明或包含敏感信息的技能包。"
+    ],
+    "checkbox": "我已了解并接受上述风险",
+    "continue": "继续导入",
+    "cancel": "取消"
+  },
+  "importDone": "技能已导入，当前处于停用状态。",
+  "detail": {
+    "title": "技能详情",
+    "body": "SKILL.md 正文",
+    "files": "文件清单",
+    "scriptsNotRun": "不会执行",
+    "members": "绑定成员",
+    "enable": "启用技能",
+    "disable": "停用技能",
+    "delete": "删除技能",
+    "deleteConfirmTitle": "删除技能",
+    "deleteConfirmBody": "删除后已绑定成员将立即失去该技能。此操作不可恢复。",
+    "confirm": "删除"
+  },
+  "conflict": {
+    "title": "同名技能",
+    "body": "已存在同名技能，请选择处理方式。",
+    "rename": "保留两者",
+    "overwrite": "覆盖已有技能"
+  },
+  "errors": {
+    "importFailed": "导入失败：{{message}}",
+    "missingPath": "未选择技能包"
+  }
+}

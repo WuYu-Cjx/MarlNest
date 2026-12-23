@@ -1,0 +1,20 @@
+appId: com.marl.nest.setup
+productName: Marl Nest Setup
+copyright: Copyright © 2026 Marl Nest
+electronVersion: 33.4.11
+electronDist: ../node_modules/electron/dist
+artifactName: Marl-Nest-Setup-v${version}.${ext}
+directories:
+  output: dist
+  buildResources: build
+files:
+  - src/**/*
+asar: true
+win:
+  icon: build/icon.ico
+  target:
+    - portable
+extraResources:
+  - from: build/payload.zip
+    to: payload/payload.zip
+compression: maximum

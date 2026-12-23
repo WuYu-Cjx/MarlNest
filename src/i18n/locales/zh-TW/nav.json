@@ -1,0 +1,18 @@
+{
+  "appName": "Marl Nest",
+  "sectionMain": "主導覽列",
+  "sectionFooter": "系統",
+  "dashboard": "儀表板",
+  "chat": "私訊與成員",
+  "team": "團隊聊天室",
+  "tasks": "任務",
+  "members": "成員與角色",
+  "providers": "模型供應商",
+  "skills": "技能",
+  "floating": "浮動視窗",
+  "settings": "設定",
+  "about": "關於",
+  "collapseSidebar": "摺疊側邊欄（Ctrl+B）",
+  "expandSidebar": "展開側邊欄（Ctrl+B）",
+  "memory": "記憶"
+}
