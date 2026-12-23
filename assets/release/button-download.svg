@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="48" viewBox="0 0 236 48" role="img" aria-label="Download Installer">
+  <defs>
+    <linearGradient id="btn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#78E3FA"/>
+      <stop offset="1" stop-color="#45C6E6"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="236" height="48" rx="12" fill="url(#btn)"/>
+  <rect x="1" y="1" width="234" height="46" rx="11" fill="none" stroke="#A9EEFC" stroke-opacity="0.55"/>
+  <rect x="14" y="1.5" width="208" height="1" rx="0.5" fill="#FFFFFF" opacity="0.35"/>
+  <g transform="translate(20.64 14.64) scale(0.78)" fill="none" stroke="#04202E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 19.5h15"/></g>
+  <text x="136" y="28.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="15.5" font-weight="600" fill="#04202E">Download Installer</text>
+</svg>

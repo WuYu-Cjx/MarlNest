@@ -6,6 +6,7 @@ out/
 dist/
 dist-msix/
 release/
+!assets/release/
 .vite/
 *.tsbuildinfo
 installer/dist/

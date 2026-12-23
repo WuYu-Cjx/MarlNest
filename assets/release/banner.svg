@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" role="img" aria-label="Marl Nest 1.0.0 release">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F273D"/>
+      <stop offset="1" stop-color="#06111D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5AD7F2" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#5AD7F2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7BE4FA"/>
+      <stop offset="1" stop-color="#48C7E8"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5AD7F2" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#5AD7F2" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#5AD7F2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="880" height="250" rx="18" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="879" height="249" rx="17.5" fill="none" stroke="#1D4159"/>
+  <rect x="24" y="1" width="832" height="1" fill="#FFFFFF" opacity="0.06"/>
+
+  <circle cx="122" cy="125" r="170" fill="url(#glow)"/>
+  <circle cx="840" cy="10" r="190" fill="none" stroke="#1D4159" opacity="0.5"/>
+  <circle cx="840" cy="10" r="132" fill="none" stroke="#1D4159" opacity="0.32"/>
+
+  <g transform="rotate(-24 122 125)">
+    <ellipse cx="122" cy="125" rx="72" ry="26" fill="none" stroke="#2C7C99" stroke-width="1" opacity="0.85"/>
+  </g>
+  <g transform="rotate(28 122 125)">
+    <ellipse cx="122" cy="125" rx="72" ry="26" fill="none" stroke="#245F78" stroke-width="1" opacity="0.75"/>
+  </g>
+  <circle cx="122" cy="125" r="40" fill="none" stroke="#1D4159" stroke-width="1" opacity="0.55"/>
+  <circle cx="122" cy="125" r="20" fill="#5AD7F2" opacity="0.1"/>
+  <circle cx="122" cy="125" r="10" fill="#5AD7F2" opacity="0.24"/>
+  <circle cx="122" cy="125" r="4.2" fill="#D6F7FE"/>
+  <circle cx="184" cy="96" r="10" fill="#5AD7F2" opacity="0.12"/><circle cx="184" cy="96" r="4.6" fill="#0A1C2D" stroke="#5AD7F2" stroke-width="1.8"/><circle cx="184" cy="96" r="1.5" fill="#B9F1FD"/><circle cx="58" cy="154" r="10" fill="#5AD7F2" opacity="0.12"/><circle cx="58" cy="154" r="4.4" fill="#0A1C2D" stroke="#5AD7F2" stroke-width="1.8"/><circle cx="58" cy="154" r="1.5" fill="#B9F1FD"/><circle cx="183" cy="158" r="10" fill="#5AD7F2" opacity="0.12"/><circle cx="183" cy="158" r="4.2" fill="#0A1C2D" stroke="#5AD7F2" stroke-width="1.8"/><circle cx="183" cy="158" r="1.5" fill="#B9F1FD"/>
+  <path d="M203 62h6M206 59v6" stroke="#5AD7F2" stroke-width="1.2" opacity="0.55"/><path d="M37 194h6M40 191v6" stroke="#5AD7F2" stroke-width="1.2" opacity="0.55"/><path d="M71 66h6M74 63v6" stroke="#5AD7F2" stroke-width="1.2" opacity="0.55"/>
+
+  <line x1="244" y1="56" x2="244" y2="194" stroke="#1D4159"/>
+
+  <text x="276" y="86" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#5AD7F2">RELEASE NOTES</text>
+  <text x="276" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.6" fill="#ECF5FC">Marl Nest</text>
+
+  <rect x="276" y="164" width="80" height="30" rx="15" fill="url(#pill)"/>
+  <text x="316" y="184" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#04202E">1.0.0</text>
+
+  <rect x="368" y="164.5" width="186" height="29" rx="14.5" fill="#0A1B2B" stroke="#1D4159"/>
+  <text x="461" y="184" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="12" font-weight="600" fill="#86A9C0">Windows 10 / 11 · x64</text>
+
+  <rect x="566" y="164.5" width="132" height="29" rx="14.5" fill="#0A1B2B" stroke="#1D4159"/>
+  <text x="632" y="184" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="12" font-weight="600" fill="#86A9C0">19 LANGUAGES</text>
+
+  <rect x="276" y="230" width="320" height="1" fill="url(#edge)" opacity="0.6"/>
+</svg>
