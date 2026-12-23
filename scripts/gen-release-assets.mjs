@@ -408,10 +408,10 @@ function esc(s) {
 }
 
 function buildReleaseNotes() {
-  // GitHub prefixes explicit HTML ids with "user-content-" when sanitising
-  // Markdown, so the nav links must target that prefixed id.
+  // GitHub sanitises explicit HTML ids with a "user-content-" prefix and maps
+  // plain #lang-... links to them, so keep the plain fragment in the nav.
   const nav = COPY.map((c, i) =>
-    `${i === 0 ? '<strong>' : `<a href="#user-content-lang-${c.code}">`}${esc(c.name)}${i === 0 ? '</strong>' : '</a>'}`
+    `${i === 0 ? '<strong>' : `<a href="#lang-${c.code}">`}${esc(c.name)}${i === 0 ? '</strong>' : '</a>'}`
   ).join(' · ')
 
   const badges = BADGES.map((b) =>
