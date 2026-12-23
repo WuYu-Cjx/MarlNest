@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/WuYu-Cjx/MarlNest/main/assets/release/banner.svg" width="880" alt="Marl Nest 1.0.0" />
+<img src="https://raw.githubusercontent.com/WuYu-Cjx/MarlNest/main/assets/readme/icon.png" width="128" alt="Marl Nest 应用图标" />
+
+<h1>Marl Nest 1.0.0</h1>
+
+<p><strong>多个 AI 模型，一个团队，一份答案。</strong></p>
 
 <p>
   <img src="https://raw.githubusercontent.com/WuYu-Cjx/MarlNest/main/assets/release/badge-version.svg" height="26" alt="VERSION: 1.0.0" />

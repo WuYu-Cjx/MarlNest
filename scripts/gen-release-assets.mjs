@@ -2,10 +2,12 @@
 /**
  * gen-release-assets
  * Builds the GitHub Release artwork and the 19-language release notes body.
- *   - assets/release/banner.svg          orbit hero banner (880x250)
  *   - assets/release/badge-*.svg         VERSION / SIZE / LICENSE / LANGUAGES pills
- *   - assets/release/button-download.svg single download CTA
+ *   - assets/release/button-download.svg single text-only download CTA
  *   - docs/release-notes.md              GitHub Release body, all 19 UI locales
+ *
+ * The only artwork in the release notes is the application icon itself and the
+ * thin divider from assets/readme; no other icons or drawn emblems are used.
  *
  * There is exactly one installer; localisation applies to the notes only.
  * Widths are estimated from the label text so pills hug their labels without a
@@ -76,13 +78,11 @@ function buildBadge({ file, label, value }) {
   const VALUE_SIZE = 10.5
   const LABEL_TRACK = 1.1
   const PAD_L = 12
-  const DOT_R = 2.5
-  const GAP_DOT_TEXT = 7
-  const GAP_LABEL_VALUE = 9
+  const GAP_LABEL_VALUE = 10
   const PAD_R = 14
   const labelW = estimate(label, LABEL_SIZE, 600, LABEL_TRACK)
   const valueW = estimate(value, VALUE_SIZE, 600, 0)
-  const labelX = PAD_L + DOT_R * 2 + GAP_DOT_TEXT
+  const labelX = PAD_L
   const dividerX = labelX + labelW + GAP_LABEL_VALUE / 2
   const valueX = dividerX + GAP_LABEL_VALUE / 2
   const width = Math.ceil(valueX + valueW + PAD_R)
@@ -96,8 +96,6 @@ function buildBadge({ file, label, value }) {
   </defs>
   <rect x="0.5" y="0.5" width="${width - 1}" height="${H - 1}" rx="7" fill="url(#bg)" stroke="#1D4159" stroke-width="1"/>
   <rect x="8" y="1" width="${width - 16}" height="1" rx="0.5" fill="#FFFFFF" opacity="0.06"/>
-  <circle cx="${PAD_L + DOT_R}" cy="${H / 2}" r="${DOT_R}" fill="#5AD7F2"/>
-  <circle cx="${PAD_L + DOT_R}" cy="${H / 2}" r="5.5" fill="#5AD7F2" opacity="0.14"/>
   <text x="${labelX}" y="${baseline}" font-family="${FONT}" font-size="${LABEL_SIZE}" font-weight="600" letter-spacing="${LABEL_TRACK}" fill="#86A9C0">${label}</text>
   <line x1="${dividerX}" y1="8" x2="${dividerX}" y2="${H - 8}" stroke="#1D4159" stroke-width="1"/>
   <text x="${valueX}" y="${baseline}" font-family="${FONT}" font-size="${VALUE_SIZE}" font-weight="600" fill="#ECF5FC">${value}</text>
@@ -107,90 +105,12 @@ function buildBadge({ file, label, value }) {
   return { file, width }
 }
 
-/** App icon's three-member constellation, redrawn flat. */
-function buildBanner() {
-  const W = 880
-  const H = 250
-  const cx = 122
-  const cy = 125
-  const node = (x, y, r = 4.4) =>
-    `<circle cx="${x}" cy="${y}" r="10" fill="#5AD7F2" opacity="0.12"/>` +
-    `<circle cx="${x}" cy="${y}" r="${r}" fill="#0A1C2D" stroke="#5AD7F2" stroke-width="1.8"/>` +
-    `<circle cx="${x}" cy="${y}" r="1.5" fill="#B9F1FD"/>`
-  const chevron = (x, y) =>
-    `<path d="M${x - 3} ${y}h6M${x} ${y - 3}v6" stroke="#5AD7F2" stroke-width="1.2" opacity="0.55"/>`
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Marl Nest ${VERSION} release">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0F273D"/>
-      <stop offset="1" stop-color="#06111D"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#5AD7F2" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#5AD7F2" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#7BE4FA"/>
-      <stop offset="1" stop-color="#48C7E8"/>
-    </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#5AD7F2" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#5AD7F2" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#5AD7F2" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-
-  <rect x="0" y="0" width="${W}" height="${H}" rx="18" fill="url(#bg)"/>
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="17.5" fill="none" stroke="#1D4159"/>
-  <rect x="24" y="1" width="${W - 48}" height="1" fill="#FFFFFF" opacity="0.06"/>
-
-  <circle cx="${cx}" cy="${cy}" r="170" fill="url(#glow)"/>
-  <circle cx="${W - 40}" cy="10" r="190" fill="none" stroke="#1D4159" opacity="0.5"/>
-  <circle cx="${W - 40}" cy="10" r="132" fill="none" stroke="#1D4159" opacity="0.32"/>
-
-  <g transform="rotate(-24 ${cx} ${cy})">
-    <ellipse cx="${cx}" cy="${cy}" rx="72" ry="26" fill="none" stroke="#2C7C99" stroke-width="1" opacity="0.85"/>
-  </g>
-  <g transform="rotate(28 ${cx} ${cy})">
-    <ellipse cx="${cx}" cy="${cy}" rx="72" ry="26" fill="none" stroke="#245F78" stroke-width="1" opacity="0.75"/>
-  </g>
-  <circle cx="${cx}" cy="${cy}" r="40" fill="none" stroke="#1D4159" stroke-width="1" opacity="0.55"/>
-  <circle cx="${cx}" cy="${cy}" r="20" fill="#5AD7F2" opacity="0.1"/>
-  <circle cx="${cx}" cy="${cy}" r="10" fill="#5AD7F2" opacity="0.24"/>
-  <circle cx="${cx}" cy="${cy}" r="4.2" fill="#D6F7FE"/>
-  ${node(184, 96, 4.6)}${node(58, 154, 4.4)}${node(183, 158, 4.2)}
-  ${chevron(206, 62)}${chevron(40, 194)}${chevron(74, 66)}
-
-  <line x1="244" y1="56" x2="244" y2="194" stroke="#1D4159"/>
-
-  <text x="276" y="86" font-family="${FONT}" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#5AD7F2">RELEASE NOTES</text>
-  <text x="276" y="142" font-family="${FONT}" font-size="48" font-weight="700" letter-spacing="-0.6" fill="#ECF5FC">Marl Nest</text>
-
-  <rect x="276" y="164" width="80" height="30" rx="15" fill="url(#pill)"/>
-  <text x="316" y="184" text-anchor="middle" font-family="${FONT}" font-size="13.5" font-weight="700" fill="#04202E">${VERSION}</text>
-
-  <rect x="368" y="164.5" width="186" height="29" rx="14.5" fill="#0A1B2B" stroke="#1D4159"/>
-  <text x="461" y="184" text-anchor="middle" font-family="${FONT}" font-size="12" font-weight="600" fill="#86A9C0">Windows 10 / 11 · x64</text>
-
-  <rect x="566" y="164.5" width="132" height="29" rx="14.5" fill="#0A1B2B" stroke="#1D4159"/>
-  <text x="632" y="184" text-anchor="middle" font-family="${FONT}" font-size="12" font-weight="600" fill="#86A9C0">19 LANGUAGES</text>
-
-  <rect x="276" y="230" width="320" height="1" fill="url(#edge)" opacity="0.6"/>
-</svg>
-`
-  writeFileSync(join(OUT, 'banner.svg'), svg, 'utf8')
-}
-
 function buildButton() {
   const label = 'Download Installer'
   const H = 48
   const SIZE = 15.5
   const textW = estimate(label, SIZE, 600, 0)
-  const W = Math.max(236, Math.ceil(62 + textW * 1.04 + 28))
-  const ICON = 0.78
-  const arrow = (x, y) =>
-    `<g transform="translate(${x - 12 * ICON} ${y - 12 * ICON}) scale(${ICON})" fill="none" stroke="#04202E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">` +
-    `<path d="M12 4v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 19.5h15"/></g>`
+  const W = Math.max(200, Math.ceil(48 + textW * 1.04 + 24))
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}">
   <defs>
     <linearGradient id="btn" x1="0" y1="0" x2="0" y2="1">
@@ -201,8 +121,7 @@ function buildButton() {
   <rect x="0" y="0" width="${W}" height="${H}" rx="12" fill="url(#btn)"/>
   <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="11" fill="none" stroke="#A9EEFC" stroke-opacity="0.55"/>
   <rect x="14" y="1.5" width="${W - 28}" height="1" rx="0.5" fill="#FFFFFF" opacity="0.35"/>
-  ${arrow(30, H / 2)}
-  <text x="${(W + 36) / 2}" y="28.4" text-anchor="middle" font-family="${FONT}" font-size="${SIZE}" font-weight="600" fill="#04202E">${label}</text>
+  <text x="${W / 2}" y="28.4" text-anchor="middle" font-family="${FONT}" font-size="${SIZE}" font-weight="600" fill="#04202E">${label}</text>
 </svg>
 `
   writeFileSync(join(OUT, 'button-download.svg'), svg, 'utf8')
@@ -453,7 +372,11 @@ ${esc(c.intro)}
 
   const body = `<div align="center">
 
-<img src="${RAW}/banner.svg" width="880" alt="Marl Nest ${VERSION}" />
+<img src="${README_RAW}/icon.png" width="128" alt="Marl Nest 应用图标" />
+
+<h1>Marl Nest ${VERSION}</h1>
+
+<p><strong>多个 AI 模型，一个团队，一份答案。</strong></p>
 
 <p>
 ${badges}
@@ -483,7 +406,6 @@ ${sections}
 
 function main() {
   mkdirSync(OUT, { recursive: true })
-  buildBanner()
   for (const badge of BADGES) {
     const { file, width } = buildBadge(badge)
     console.log(`${file.padEnd(24)} ${width}px`)

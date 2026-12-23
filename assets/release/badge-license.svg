@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="166" height="26" viewBox="0 0 166 26" role="img" aria-label="LICENSE: AGPL-3.0-only">
+<svg xmlns="http://www.w3.org/2000/svg" width="155" height="26" viewBox="0 0 155 26" role="img" aria-label="LICENSE: AGPL-3.0-only">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0E2438"/>
       <stop offset="1" stop-color="#081524"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="165" height="25" rx="7" fill="url(#bg)" stroke="#1D4159" stroke-width="1"/>
-  <rect x="8" y="1" width="150" height="1" rx="0.5" fill="#FFFFFF" opacity="0.06"/>
-  <circle cx="14.5" cy="13" r="2.5" fill="#5AD7F2"/>
-  <circle cx="14.5" cy="13" r="5.5" fill="#5AD7F2" opacity="0.14"/>
-  <text x="24" y="16.9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="1.1" fill="#86A9C0">LICENSE</text>
-  <line x1="74.57780000000001" y1="8" x2="74.57780000000001" y2="18" stroke="#1D4159" stroke-width="1"/>
-  <text x="79.07780000000001" y="16.9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#ECF5FC">AGPL-3.0-only</text>
+  <rect x="0.5" y="0.5" width="154" height="25" rx="7" fill="url(#bg)" stroke="#1D4159" stroke-width="1"/>
+  <rect x="8" y="1" width="139" height="1" rx="0.5" fill="#FFFFFF" opacity="0.06"/>
+  <text x="12" y="16.9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="1.1" fill="#86A9C0">LICENSE</text>
+  <line x1="63.07780000000001" y1="8" x2="63.07780000000001" y2="18" stroke="#1D4159" stroke-width="1"/>
+  <text x="68.07780000000001" y="16.9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#ECF5FC">AGPL-3.0-only</text>
 </svg>

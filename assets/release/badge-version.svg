@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="119" height="26" viewBox="0 0 119 26" role="img" aria-label="VERSION: 1.0.0">
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="26" viewBox="0 0 108 26" role="img" aria-label="VERSION: 1.0.0">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0E2438"/>
       <stop offset="1" stop-color="#081524"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="118" height="25" rx="7" fill="url(#bg)" stroke="#1D4159" stroke-width="1"/>
-  <rect x="8" y="1" width="103" height="1" rx="0.5" fill="#FFFFFF" opacity="0.06"/>
-  <circle cx="14.5" cy="13" r="2.5" fill="#5AD7F2"/>
-  <circle cx="14.5" cy="13" r="5.5" fill="#5AD7F2" opacity="0.14"/>
-  <text x="24" y="16.9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="1.1" fill="#86A9C0">VERSION</text>
-  <line x1="74.5778" y1="8" x2="74.5778" y2="18" stroke="#1D4159" stroke-width="1"/>
-  <text x="79.0778" y="16.9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#ECF5FC">1.0.0</text>
+  <rect x="0.5" y="0.5" width="107" height="25" rx="7" fill="url(#bg)" stroke="#1D4159" stroke-width="1"/>
+  <rect x="8" y="1" width="92" height="1" rx="0.5" fill="#FFFFFF" opacity="0.06"/>
+  <text x="12" y="16.9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="1.1" fill="#86A9C0">VERSION</text>
+  <line x1="63.0778" y1="8" x2="63.0778" y2="18" stroke="#1D4159" stroke-width="1"/>
+  <text x="68.0778" y="16.9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#ECF5FC">1.0.0</text>
 </svg>
