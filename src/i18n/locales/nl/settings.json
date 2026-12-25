@@ -1,184 +1,184 @@
 {
-  "title": "Settings",
-  "description": "General settings. Changes take effect immediately and are saved automatically.",
+  "title": "Instellingen",
+  "description": "Algemene instellingen. Wijzigingen zijn onmiddellijk van kracht en worden automatisch opgeslagen.",
   "section": {
-    "appearance": "Appearance",
-    "link": "Links",
-    "startup": "Startup",
-    "window": "Window",
-    "cost": "Cost",
-    "attachments": "Attachments",
-    "data": "Data",
-    "memory": "Employee memory"
+    "appearance": "Uiterlijk",
+    "link": "Koppelingen",
+    "startup": "Opstarten",
+    "window": "Venster",
+    "cost": "Kosten",
+    "attachments": "Bijlagen",
+    "data": "Gegevens",
+    "memory": "Geheugen van de werknemer"
   },
   "appearance": {
     "theme": {
-      "label": "Theme",
-      "description": "Day is pure white, night is pure black, or follow the system. Night is the default."
+      "label": "Thema",
+      "description": "De dag is puur wit, de nacht is puur zwart, of volg het systeem. Nacht is de standaardinstelling."
     },
     "fontScale": {
-      "label": "Text size",
-      "description": "Scales text across the whole interface; code and chart ticks follow."
+      "label": "Tekstgrootte",
+      "description": "Schaalt tekst over de hele interface; code- en kaartmarkeringen volgen."
     },
     "language": {
-      "label": "Interface language",
-      "description": "Switches the entire interface to the selected language immediately."
+      "label": "Interfacetaal",
+      "description": "Schakelt de gehele interface onmiddellijk over naar de geselecteerde taal."
     }
   },
   "link": {
     "browser": {
-      "label": "Open external links with",
-      "description": "Which browser opens links. Only browsers installed on this computer are listed; keep the default to use your system browser."
+      "label": "Open externe links met",
+      "description": "Welke browser opent links. Alleen browsers die op deze computer zijn geïnstalleerd, worden vermeld; behoud de standaardinstelling om uw systeembrowser te gebruiken."
     },
-    "system": "System default browser",
-    "missing": "The previously selected browser is no longer detected on this computer. Links currently fall back to the system default browser.",
-    "none": "No other installed browsers were detected. Only the system default browser is available.",
-    "refresh": "Detect again",
-    "refreshed": "Installed browsers detected again",
-    "loadFailed": "Could not detect installed browsers. Only the system default browser is available."
+    "system": "Standaardsysteembrowser",
+    "missing": "De eerder geselecteerde browser wordt niet langer gedetecteerd op deze computer. Links vallen momenteel terug naar de standaardbrowser van het systeem.",
+    "none": "Er zijn geen andere geïnstalleerde browsers gedetecteerd. Alleen de standaardbrowser van het systeem is beschikbaar.",
+    "refresh": "Opnieuw detecteren",
+    "refreshed": "Geïnstalleerde browsers opnieuw gedetecteerd",
+    "loadFailed": "Kan geïnstalleerde browsers niet detecteren. Alleen de standaardbrowser van het systeem is beschikbaar."
   },
   "startup": {
     "autoStart": {
-      "label": "Launch at startup",
-      "description": "Start Marl Nest automatically when you sign in. Off by default."
+      "label": "Start bij het opstarten",
+      "description": "Start automatisch Marl Nest wanneer u zich aanmeldt. Standaard uitgeschakeld."
     },
-    "onToast": "Launch at startup turned on",
-    "offToast": "Launch at startup turned off"
+    "onToast": "Starten bij opstarten is ingeschakeld",
+    "offToast": "Starten bij opstarten uitgeschakeld"
   },
   "window": {
     "closeBehavior": {
-      "label": "When the close button is clicked",
-      "description": "Default quits the app. When hiding to the tray, the close button only hides the main window; quit from the tray menu."
+      "label": "Wanneer op de knop Sluiten wordt geklikt",
+      "description": "Standaard wordt de app afgesloten. Wanneer je je in de lade verbergt, verbergt de knop Sluiten alleen het hoofdvenster; verlaat het lademenu."
     },
-    "quit": "Quit the app",
-    "tray": "Hide to tray"
+    "quit": "Sluit de app",
+    "tray": "Verbergen in lade"
   },
   "cost": {
     "currency": {
-      "label": "Display currency",
-      "description": "Amounts on the dashboard and usage views are shown in this currency; raw USD values are kept in the data."
+      "label": "Valuta weergeven",
+      "description": "Bedragen op het dashboard en gebruiksweergaven worden in deze valuta weergegeven; onbewerkte USD-waarden worden in de gegevens bewaard."
     },
     "fxRate": {
-      "label": "Exchange rate (1 USD equals)",
-      "description": "Used to convert amounts when the display currency is not USD."
+      "label": "Wisselkoers (1 USD is gelijk aan)",
+      "description": "Wordt gebruikt om bedragen om te rekenen als de weergavevaluta niet USD is."
     },
     "dailyBudget": {
-      "label": "Daily budget",
-      "description": "Warn on the dashboard when today's cost exceeds this value. 0 means no limit."
+      "label": "Dagbudget",
+      "description": "Waarschuw op het dashboard wanneer de huidige kosten deze waarde overschrijden. 0 betekent geen limiet."
     },
     "concurrency": {
-      "label": "Concurrency limit",
-      "description": "Model requests running at the same time within one room, 1 to 10, default 3."
+      "label": "Gelijktijdigheidslimiet",
+      "description": "Modelaanvragen die tegelijkertijd binnen één ruimte worden uitgevoerd, 1 tot 10, standaard 3."
     },
     "timeout": {
-      "label": "Member timeout (seconds)",
-      "description": "A member that produces no output for this long is timed out, 10 to 600 seconds, default 120."
+      "label": "Time-out van lid (seconden)",
+      "description": "Een lid dat zo lang geen uitvoer produceert, krijgt een time-out, 10 tot 600 seconden, standaard 120."
     },
     "limit": {
-      "label": "Usage limit",
-      "description": "Caps total token usage. Off by default (unlimited). When on, reaching 90% warns and asks for confirmation before a new task; reaching 95% stops and requires manual confirmation to continue.",
-      "value": "Limit (tokens)",
-      "valuePlaceholder": "e.g. 1000000",
-      "period": "Period",
-      "periodDay": "Daily",
-      "periodMonth": "Monthly",
-      "periodTotal": "Total",
-      "quick": "Quick fill",
-      "enabledToast": "Usage limit turned on",
-      "disabledToast": "Usage limit turned off; now unlimited"
+      "label": "Gebruikslimiet",
+      "description": "Beperkt het totale tokengebruik. Standaard uitgeschakeld (onbeperkt). Wanneer ingeschakeld, wordt bij het bereiken van 90% gewaarschuwd en om bevestiging gevraagd vóór een nieuwe taak; het bereiken van 95% stopt en vereist handmatige bevestiging om door te gaan.",
+      "value": "Limiet (tokens)",
+      "valuePlaceholder": "bijv. 1000000",
+      "period": "Periode",
+      "periodDay": "Dagelijks",
+      "periodMonth": "Maandelijks",
+      "periodTotal": "Totaal",
+      "quick": "Snel vullen",
+      "enabledToast": "Gebruikslimiet ingeschakeld",
+      "disabledToast": "Gebruikslimiet uitgeschakeld; nu onbeperkt"
     },
-    "invalid": "Enter a number between {{min}} and {{max}}."
+    "invalid": "Voer een getal tussen {{min}} en {{max}} in."
   },
   "attachments": {
-    "desc": "Per-file size and per-message count limits. Files over a limit are rejected with a notice.",
+    "desc": "Limieten per bestandsgrootte en aantal berichten per bericht. Bestanden die de limiet overschrijden, worden met een kennisgeving afgewezen.",
     "imageMaxMb": {
-      "label": "Image size limit (MB)",
-      "description": "Images larger than this cannot be sent. Default 20."
+      "label": "Limiet afbeeldingsgrootte (MB)",
+      "description": "Afbeeldingen die groter zijn dan dit kunnen niet worden verzonden. Standaard 20."
     },
     "videoMaxMb": {
-      "label": "Video size limit (MB)",
-      "description": "Videos larger than this cannot be sent. Default 200."
+      "label": "Limiet voor videogrootte (MB)",
+      "description": "Video's die groter zijn dan dit kunnen niet worden verzonden. Standaard 200."
     },
     "fileMaxMb": {
-      "label": "Document size limit (MB)",
-      "description": "Size limit for pdf, docx, xlsx, pptx and other files. Default 100."
+      "label": "Limiet documentgrootte (MB)",
+      "description": "Groottelimiet voor pdf, docx, xlsx, pptx en andere bestanden. Standaard 100."
     },
     "maxImages": {
-      "label": "Images per message",
-      "description": "Maximum images in one message. Default 10."
+      "label": "Afbeeldingen per bericht",
+      "description": "Maximaal aantal afbeeldingen in één bericht. Standaard 10."
     },
     "maxVideos": {
-      "label": "Videos per message",
-      "description": "Maximum videos in one message. Default 3."
+      "label": "Video's per bericht",
+      "description": "Maximaal aantal video's in één bericht. Standaard 3."
     },
     "maxFiles": {
-      "label": "Documents per message",
-      "description": "Maximum documents in one message. Default 10."
+      "label": "Documenten per bericht",
+      "description": "Maximaal aantal documenten in één bericht. Standaard 10."
     },
     "maxChars": {
-      "label": "Extracted text limit (characters)",
-      "description": "Maximum characters extracted from each document for the model; longer text is truncated and noted. Default 30000."
+      "label": "Limiet voor geëxtraheerde tekst (tekens)",
+      "description": "Maximaal aantal tekens dat uit elk document voor het model wordt geëxtraheerd; langere tekst wordt afgekapt en genoteerd. Standaard 30000."
     }
   },
   "data": {
     "openDir": {
-      "label": "Open data folder",
-      "description": "All conversations, configuration and usage data are stored in this folder on this computer.",
-      "button": "Open folder",
-      "failed": "Could not open the data folder"
+      "label": "Gegevensmap openen",
+      "description": "In deze map op deze computer worden alle gesprekken, configuratie- en gebruiksgegevens opgeslagen.",
+      "button": "Map openen",
+      "failed": "Kan de gegevensmap niet openen"
     },
     "export": {
-      "label": "Export backup",
-      "description": "Export the database and attachments as a backup file."
+      "label": "Back-up exporteren",
+      "description": "Exporteer de database en bijlagen als back-upbestand."
     },
     "clearChats": {
-      "label": "Clear chat history",
-      "description": "Clear chats by scope: all, by team room, or by model."
+      "label": "Chatgeschiedenis wissen",
+      "description": "Overzichtelijke chats per bereik: alles, per teamruimte of per model."
     },
     "resetAll": {
-      "label": "Reset all app data",
-      "description": "Reset all data, settings and keys."
+      "label": "Reset alle app-gegevens",
+      "description": "Reset alle gegevens, instellingen en sleutels."
     },
-    "comingSoon": "Coming soon",
+    "comingSoon": "Binnenkort beschikbaar",
     "cleanup": {
-      "title": "Clear chat history",
-      "warning": "Proactive messages call the model and consume tokens. Deletion cannot be undone; export a backup first.",
-      "exportFirst": "Export backup first",
-      "exportDone": "Backup exported",
-      "exportCancelled": "Export cancelled",
-      "exportFailed": "Could not export backup",
-      "scopeLabel": "Clear scope",
-      "scopeAll": "All rooms",
+      "title": "Chatgeschiedenis wissen",
+      "warning": "Proactieve berichten roepen het model aan en verbruiken tokens. Verwijdering kan niet ongedaan worden gemaakt; exporteer eerst een back-up.",
+      "exportFirst": "Exporteer eerst de back-up",
+      "exportDone": "Back-up geëxporteerd",
+      "exportCancelled": "Exporteren geannuleerd",
+      "exportFailed": "Kan back-up niet exporteren",
+      "scopeLabel": "Duidelijke reikwijdte",
+      "scopeAll": "Alle kamers",
       "scopeRoom": "Team: {{name}}",
       "scopeModel": "Model: {{name}}",
-      "rooms": "{{count}} rooms",
-      "messages": "{{count}} messages",
-      "attachments": "Attachments {{size}}",
-      "active": "Active, cannot clear",
-      "clearUsage": "Also clear usage statistics",
-      "clearMemory": "Also clear related member memories",
-      "acknowledge": "I understand this cannot be undone",
-      "confirm": "Confirm clear",
-      "confirmTitle": "Clear the selected chat history?",
-      "done": "Cleared {{rooms}} rooms and {{messages}} messages",
-      "skipped": "Skipped {{count}} active rooms",
-      "failed": "Could not clear history",
-      "loadFailed": "Could not load the cleanup preview",
-      "empty": "No rooms to clear."
+      "rooms": "{{count}} kamers",
+      "messages": "{{count}} berichten",
+      "attachments": "Bijlagen {{size}}",
+      "active": "Actief, kan niet wissen",
+      "clearUsage": "Ook duidelijke gebruiksstatistieken",
+      "clearMemory": "Wis ook gerelateerde ledenherinneringen",
+      "acknowledge": "Ik begrijp dat dit niet ongedaan kan worden gemaakt",
+      "confirm": "Bevestig wissen",
+      "confirmTitle": "De geselecteerde chatgeschiedenis wissen?",
+      "done": "{{rooms}} kamers en {{messages}} berichten gewist",
+      "skipped": "{{count}} actieve kamers overgeslagen",
+      "failed": "Kan de geschiedenis niet wissen",
+      "loadFailed": "Kan het opschoonvoorbeeld niet laden",
+      "empty": "Geen kamers om leeg te maken."
     }
   },
   "memory": {
     "autoExtract": {
-      "label": "Automatically extract employee memories",
-      "description": "After each reply the member's model extracts up to 3 facts worth remembering (uses a few extra tokens). When off, only manual entries and explicit \"remember\" instructions are stored."
+      "label": "Haal automatisch herinneringen van medewerkers op",
+      "description": "Na elk antwoord haalt het ledenmodel maximaal 3 feiten eruit die de moeite waard zijn om te onthouden (gebruikt een paar extra tokens). Indien uitgeschakeld worden alleen handmatige invoer en expliciete \"onthoud\"-instructies opgeslagen."
     },
     "topK": {
-      "label": "Max memories injected per request",
-      "description": "How many memory entries are included when building the prompt (pinned first, then keyword relevance and recent use). Default 20."
+      "label": "Max. aantal geïnjecteerde herinneringen per verzoek",
+      "description": "Hoeveel geheugenitems zijn opgenomen bij het samenstellen van de prompt (eerst vastgezet, daarna de relevantie van het trefwoord en recent gebruik). Standaard 20."
     },
     "maxPerMember": {
-      "label": "Memory capacity per member",
-      "description": "Maximum entries kept per member; beyond this the least-recently-used unpinned entries are evicted. Default 200."
+      "label": "Geheugencapaciteit per lid",
+      "description": "Maximaal aantal inzendingen per lid; daarnaast worden de minst recent gebruikte, niet-vastgezette vermeldingen verwijderd. Standaard 200."
     }
   }
 }

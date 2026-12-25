@@ -1,59 +1,59 @@
 {
-  "title": "About",
-  "subtitle": "Version, runtime, keyboard shortcuts and licenses.",
-  "version": "Version {{version}}",
+  "title": "เกี่ยวกับ",
+  "subtitle": "เวอร์ชัน, เวลาในการทำงาน, ทางลัดคีย์บอร์ด และใบอนุญาต",
+  "version": "เวอร์ชัน {{version}}",
   "runtime": {
-    "title": "Runtime",
+    "title": "เวลาในการทำงาน",
     "electron": "Electron",
     "chromium": "Chromium",
     "node": "Node.js",
-    "platform": "Platform",
-    "dataDir": "Data folder",
-    "openDataDir": "Open data folder",
-    "openLogsDir": "Open logs folder"
+    "platform": "แพลตฟอร์ม",
+    "dataDir": "โฟลเดอร์ข้อมูล",
+    "openDataDir": "เปิดโฟลเดอร์ข้อมูล",
+    "openLogsDir": "เปิดโฟลเดอร์บันทึก"
   },
   "shortcuts": {
-    "title": "Keyboard shortcuts",
-    "description": "Every shortcut is listed below. Entries marked Coming soon take effect in a later version.",
-    "openSheet": "Open shortcut cheat sheet (Ctrl + /)",
+    "title": "ทางลัดคีย์บอร์ด",
+    "description": "ทางลัดทั้งหมดจะแสดงด้านล่าง รายการที่ระบุว่า 'เร็ว ๆ นี้' จะมีผลในเวอร์ชันถัดไป",
+    "openSheet": "เปิดแผ่นโกงทางลัด (Ctrl   /)",
     "scopes": {
-      "global": "Global",
-      "chat": "Chat",
-      "team": "Team",
-      "hint": "Help"
+      "global": "ทั่วไป",
+      "chat": "แชท",
+      "team": "ทีม",
+      "hint": "ช่วยเหลือ"
     },
     "status": {
-      "unimplemented": "Coming soon"
+      "unimplemented": "เร็ว ๆ นี้"
     },
     "actions": {
-      "nav": "Switch to Dashboard / Solo Chat / Team Rooms / Tasks / Members & Roles / Model Providers / Skills / Floating Window / Settings",
-      "settings": "Open settings",
-      "about": "Open about (shortcut table)",
-      "toggleSidebar": "Collapse / expand sidebar",
-      "toggleFloating": "Show / hide floating window",
-      "toggleTheme": "Quick switch between day and night theme",
-      "quickSwitch": "Quick switch conversations",
-      "send": "Send message",
-      "newline": "Insert line break",
-      "pauseResume": "Pause / resume the current task",
-      "cancelRun": "Cancel the current task",
-      "newChat": "New solo chat",
-      "newTeam": "New team room",
-      "newTask": "New task",
-      "summarizeNow": "End this round now and let the secretary summarize",
-      "shortcutSheet": "Open / close shortcut cheat sheet"
+      "nav": "สลับไปยัง แดชบอร์ด / แชทเดี่ยว / ห้องทีม / งาน / สมาชิก & บทบาท / ผู้ให้บริการโมเดล / ทักษะ / หน้าต่างลอย / การตั้งค่า",
+      "settings": "เปิดการตั้งค่า",
+      "about": "เปิดเกี่ยวกับ (ตารางทางลัด)",
+      "toggleSidebar": "ย่อ / ขยาย แถบข้าง",
+      "toggleFloating": "แสดง / ซ่อน หน้าต่างลอย",
+      "toggleTheme": "สลับอย่างรวดเร็วระหว่างธีมกลางวันและกลางคืน",
+      "quickSwitch": "สลับการสนทนาทั้งหมดอย่างรวดเร็ว",
+      "send": "ส่งข้อความ",
+      "newline": "แทรกการขึ้นบรรทัดใหม่",
+      "pauseResume": "หยุดชั่วคราว / ดำเนินการต่อ งานปัจจุบัน",
+      "cancelRun": "ยกเลิกงานปัจจุบัน",
+      "newChat": "แชทเดี่ยวใหม่",
+      "newTeam": "ห้องทีมใหม่",
+      "newTask": "งานใหม่",
+      "summarizeNow": "จบรอบนี้ตอนนี้และให้เลขานุการสรุป",
+      "shortcutSheet": "เปิด / ปิด แผ่นทุจริตทางลัด"
     }
   },
   "shortcutSheet": {
-    "open": "Shortcut cheat sheet",
-    "title": "Keyboard shortcuts",
-    "description": "Press Esc or Ctrl + / again to close."
+    "open": "แผ่นทุจริตทางลัด",
+    "title": "แป้นพิมพ์ลัด",
+    "description": "กด Esc หรือ Ctrl / อีกครั้งเพื่อปิด"
   },
   "license": {
-    "title": "License and third-party components",
-    "body": "Marl Nest Community Edition is open source under AGPL-3.0-only; the Enterprise Edition is offered under a separate commercial license. The interface and features use open-source components such as Electron, React, better-sqlite3, i18next, lucide-react and Tailwind CSS, each under its original license.",
-    "electron": "Visit the Electron website"
+    "title": "ใบอนุญาตและส่วนประกอบของบุคคลที่สาม",
+    "body": "Marl Nest ส่วน Community Edition เป็นโอเพ่นซอร์สภายใต้ AGPL-3.0-only; ส่วน Enterprise Edition มีให้ภายใต้ใบอนุญาตเชิงพาณิชย์แยกต่างหาก อินเทอร์เฟซและคุณสมบัติใช้ส่วนประกอบโอเพ่นซอร์ส เช่น Electron, React, better-sqlite3, i18next, lucide-react และ Tailwind CSS แต่ละส่วนอยู่ภายใต้ใบอนุญาตเดิมของตน",
+    "electron": "เยี่ยมชมเว็บไซต์ Electron"
   },
-  "openFailed": "Could not open the link",
-  "openDirFailed": "Could not open the folder"
+  "openFailed": "ไม่สามารถเปิดลิงก์ได้",
+  "openDirFailed": "ไม่สามารถเปิดโฟลเดอร์ได้"
 }

@@ -1,144 +1,144 @@
 {
-  "subtitle": "S07 preview of every component state, for development acceptance only.",
+  "subtitle": "Yalnızca geliştirme kabulü için her bileşen durumunun S07 önizlemesi.",
   "typography": {
-    "section": "Typography",
-    "sample": "Multiple AI models. One team. One answer.",
-    "largeTitle": "Large Title",
-    "title1": "Title 1",
-    "title2": "Title 2",
-    "title3": "Title 3",
-    "headline": "Headline",
-    "body": "Body",
-    "callout": "Callout",
-    "subheadline": "Subheadline",
-    "footnote": "Footnote",
-    "caption": "Caption"
+    "section": "Tipografi",
+    "sample": "Çoklu yapay zeka modelleri. Bir takım. Tek cevap.",
+    "largeTitle": "Büyük Başlık",
+    "title1": "Başlık 1",
+    "title2": "Başlık 2",
+    "title3": "Başlık 3",
+    "headline": "Başlık",
+    "body": "Vücut",
+    "callout": "Belirtme çizgisi",
+    "subheadline": "Alt başlık",
+    "footnote": "Dipnot",
+    "caption": "Başlık"
   },
   "button": {
-    "section": "Button",
-    "prominent": "Prominent",
-    "glass": "Glass",
-    "plain": "Plain",
-    "destructive": "Destructive",
-    "loading": "Loading",
-    "disabled": "Disabled",
-    "icon": "Icon button",
-    "small": "Small",
-    "medium": "Medium",
-    "large": "Large"
+    "section": "Düğme",
+    "prominent": "Tanınmış",
+    "glass": "Cam",
+    "plain": "Düz",
+    "destructive": "Yıkıcı",
+    "loading": "Yükleniyor",
+    "disabled": "Devre dışı",
+    "icon": "Simge düğmesi",
+    "small": "Küçük",
+    "medium": "Orta",
+    "large": "Büyük"
   },
   "input": {
-    "section": "Input",
-    "label": "Model name",
-    "placeholder": "e.g. gpt-4o-mini",
-    "disabledPlaceholder": "Disabled",
-    "invalidLabel": "Invalid example",
-    "invalidPlaceholder": "deepseek-v3",
-    "hint": "Invalid value, please check and try again."
+    "section": "Giriş",
+    "label": "Model adı",
+    "placeholder": "örneğin gpt-4o-mini",
+    "disabledPlaceholder": "Devre dışı",
+    "invalidLabel": "Geçersiz örnek",
+    "invalidPlaceholder": "derin arama-v3",
+    "hint": "Geçersiz değer. Lütfen kontrol edip tekrar deneyin."
   },
   "textarea": {
-    "section": "Textarea",
-    "label": "System prompt",
-    "placeholder": "Enter prompt content",
-    "disabledPlaceholder": "Disabled"
+    "section": "Metin alanı",
+    "label": "Sistem istemi",
+    "placeholder": "Bilgi istemi içeriğini girin",
+    "disabledPlaceholder": "Devre dışı"
   },
   "select": {
-    "section": "Select",
-    "label": "Role",
-    "placeholder": "Select a role",
-    "frontend": "Frontend Engineer",
-    "backend": "Backend Engineer",
-    "designer": "UI Designer",
-    "disabled": "Disabled select",
-    "disabledOption": "Disabled option"
+    "section": "Seç",
+    "label": "Rol",
+    "placeholder": "Bir rol seçin",
+    "frontend": "Ön Uç Mühendisi",
+    "backend": "Arka Uç Mühendisi",
+    "designer": "Kullanıcı Arayüzü Tasarımcısı",
+    "disabled": "Devre dışı seçim",
+    "disabledOption": "Devre dışı seçeneği"
   },
   "switch": {
-    "section": "Switch",
-    "label": "Follow system theme",
-    "disabled": "Disabled switch"
+    "section": "Anahtar",
+    "label": "Sistem temasını takip edin",
+    "disabled": "Devre dışı bırakılmış anahtar"
   },
   "checkbox": {
-    "section": "Checkbox",
-    "label": "I understand the risk and still want to import",
-    "checked": "Checked by default",
-    "disabled": "Disabled",
-    "indeterminate": "Indeterminate"
+    "section": "Onay kutusu",
+    "label": "Riski anlıyorum ve yine de ithalat yapmak istiyorum",
+    "checked": "Varsayılan olarak işaretlendi",
+    "disabled": "Devre dışı",
+    "indeterminate": "belirsiz"
   },
   "dialog": {
-    "section": "Dialog",
-    "open": "Open dialog",
-    "title": "Edit member",
-    "description": "Changes take effect after saving. Press Esc or click the overlay to close.",
-    "nameLabel": "Member name",
-    "namePlaceholder": "e.g. Lin",
-    "cancel": "Cancel",
-    "confirm": "Save changes"
+    "section": "Diyalog",
+    "open": "İletişim kutusunu aç",
+    "title": "Üyeyi düzenle",
+    "description": "Değişiklikler kaydedildikten sonra geçerli olur. Kapatmak için Esc tuşuna basın veya kaplamayı tıklayın.",
+    "nameLabel": "Üye adı",
+    "namePlaceholder": "örneğin Lin",
+    "cancel": "İptal",
+    "confirm": "Değişiklikleri kaydet"
   },
   "confirm": {
-    "section": "ConfirmDialog",
-    "open": "Open confirm dialog",
-    "title": "Delete this member?",
-    "description": "The member will be removed from the roster. Historical messages are kept.",
-    "cancel": "Cancel",
-    "confirm": "Delete"
+    "section": "Onayla İletişim Kutusu",
+    "open": "Onaylama iletişim kutusunu aç",
+    "title": "Bu üye silinsin mi?",
+    "description": "Üye listeden çıkarılacaktır. Tarihsel mesajlar saklanıyor.",
+    "cancel": "İptal",
+    "confirm": "Sil"
   },
   "toast": {
-    "section": "Toast",
-    "default": "Notice",
-    "success": "Saved successfully",
-    "error": "Operation failed",
-    "warning": "Usage limit approaching",
-    "body": "This is a sample notification."
+    "section": "Tost",
+    "default": "Uyarı",
+    "success": "Başarıyla kaydedildi",
+    "error": "İşlem başarısız oldu",
+    "warning": "Kullanım sınırı yaklaşıyor",
+    "body": "Bu örnek bir bildirimdir."
   },
   "tooltip": {
-    "section": "Tooltip",
-    "trigger": "Hover for tooltip",
-    "content": "Additional information goes here"
+    "section": "İpucu",
+    "trigger": "Araç ipucu için fareyle üzerine gelin",
+    "content": "Ek bilgiler buraya gelecek"
   },
   "popover": {
     "section": "Popover",
-    "trigger": "Open popover",
-    "title": "Popover title",
-    "body": "Put any content inside. Press Esc or click outside to close."
+    "trigger": "Açılır pencereyi aç",
+    "title": "Açılan başlık",
+    "body": "İçine herhangi bir içerik koyun. Kapatmak için Esc tuşuna basın veya dışarıya tıklayın."
   },
   "dropdown": {
-    "section": "Dropdown",
-    "trigger": "More actions",
-    "label": "Actions",
-    "edit": "Edit",
-    "duplicate": "Duplicate",
-    "disabled": "Unavailable",
-    "delete": "Delete"
+    "section": "Açılır menü",
+    "trigger": "Daha fazla işlem",
+    "label": "Eylemler",
+    "edit": "Düzenle",
+    "duplicate": "Çoğalt",
+    "disabled": "Kullanılamıyor",
+    "delete": "Sil"
   },
   "tabs": {
-    "section": "Tabs",
-    "overview": "Overview",
-    "members": "Members",
-    "usage": "Usage",
-    "overviewContent": "Overview panel content.",
-    "membersContent": "Members panel content.",
-    "usageContent": "Usage panel content."
+    "section": "Sekmeler",
+    "overview": "Genel Bakış",
+    "members": "Üyeler",
+    "usage": "Kullanım",
+    "overviewContent": "Genel bakış paneli içeriği.",
+    "membersContent": "Üyeler paneli içeriği.",
+    "usageContent": "Kullanım paneli içeriği."
   },
   "badge": {
-    "section": "Badge",
-    "default": "Default",
-    "secondary": "Secondary",
-    "outline": "Outline",
-    "success": "Success",
-    "warning": "Warning",
-    "destructive": "Danger"
+    "section": "Rozet",
+    "default": "Varsayılan",
+    "secondary": "İkincil",
+    "outline": "Taslak",
+    "success": "Başarı",
+    "warning": "Uyarı",
+    "destructive": "Tehlike"
   },
   "avatar": {
-    "section": "Avatar",
-    "note": "CJK names use the first character, Latin names the first letter, with colours from a fixed palette."
+    "section": "avatar",
+    "note": "CJK adlarında sabit bir paletteki renklerle ilk karakter, Latince adlarda ilk harf kullanılır."
   },
   "empty": {
-    "section": "EmptyState",
-    "title": "No conversations yet",
-    "description": "Connect a model to start chatting with AI employees.",
-    "action": "New chat"
+    "section": "BoşDurum",
+    "title": "Henüz görüşme yok",
+    "description": "Yapay zeka çalışanlarıyla sohbet etmeye başlamak için bir model bağlayın.",
+    "action": "Yeni sohbet"
   },
   "skeleton": {
-    "section": "Skeleton"
+    "section": "İskelet"
   }
 }

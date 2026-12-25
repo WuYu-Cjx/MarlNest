@@ -1,144 +1,144 @@
 {
-  "subtitle": "S07 preview of every component state, for development acceptance only.",
+  "subtitle": "S07-preview van elke componentstatus, alleen voor ontwikkelingsacceptatie.",
   "typography": {
-    "section": "Typography",
-    "sample": "Multiple AI models. One team. One answer.",
-    "largeTitle": "Large Title",
-    "title1": "Title 1",
-    "title2": "Title 2",
-    "title3": "Title 3",
-    "headline": "Headline",
-    "body": "Body",
-    "callout": "Callout",
-    "subheadline": "Subheadline",
-    "footnote": "Footnote",
-    "caption": "Caption"
+    "section": "Typografie",
+    "sample": "Meerdere AI-modellen. Eén ploeg. Eén antwoord.",
+    "largeTitle": "Grote titel",
+    "title1": "Titel 1",
+    "title2": "Titel 2",
+    "title3": "Titel 3",
+    "headline": "Kop",
+    "body": "Lichaam",
+    "callout": "Bijschrift",
+    "subheadline": "Subkop",
+    "footnote": "Voetnoot",
+    "caption": "Onderschrift"
   },
   "button": {
-    "section": "Button",
+    "section": "Knop",
     "prominent": "Prominent",
-    "glass": "Glass",
-    "plain": "Plain",
-    "destructive": "Destructive",
-    "loading": "Loading",
-    "disabled": "Disabled",
-    "icon": "Icon button",
-    "small": "Small",
-    "medium": "Medium",
-    "large": "Large"
+    "glass": "Glas",
+    "plain": "Gewoon",
+    "destructive": "Destructief",
+    "loading": "Laden",
+    "disabled": "Uitgeschakeld",
+    "icon": "Pictogram knop",
+    "small": "Klein",
+    "medium": "Middelmatig",
+    "large": "Groot"
   },
   "input": {
-    "section": "Input",
-    "label": "Model name",
-    "placeholder": "e.g. gpt-4o-mini",
-    "disabledPlaceholder": "Disabled",
-    "invalidLabel": "Invalid example",
+    "section": "Invoer",
+    "label": "Modelnaam",
+    "placeholder": "bijv. gpt-4o-mini",
+    "disabledPlaceholder": "Uitgeschakeld",
+    "invalidLabel": "Ongeldig voorbeeld",
     "invalidPlaceholder": "deepseek-v3",
-    "hint": "Invalid value, please check and try again."
+    "hint": "Ongeldige waarde. Controleer dit en probeer het opnieuw."
   },
   "textarea": {
-    "section": "Textarea",
-    "label": "System prompt",
-    "placeholder": "Enter prompt content",
-    "disabledPlaceholder": "Disabled"
+    "section": "Tekstgebied",
+    "label": "Systeemprompt",
+    "placeholder": "Voer promptinhoud in",
+    "disabledPlaceholder": "Uitgeschakeld"
   },
   "select": {
-    "section": "Select",
-    "label": "Role",
-    "placeholder": "Select a role",
-    "frontend": "Frontend Engineer",
-    "backend": "Backend Engineer",
-    "designer": "UI Designer",
-    "disabled": "Disabled select",
-    "disabledOption": "Disabled option"
+    "section": "Selecteer",
+    "label": "Rol",
+    "placeholder": "Selecteer een rol",
+    "frontend": "Frontend-ingenieur",
+    "backend": "Backend-ingenieur",
+    "designer": "UI-ontwerper",
+    "disabled": "Uitgeschakeld selecteren",
+    "disabledOption": "Uitgeschakelde optie"
   },
   "switch": {
-    "section": "Switch",
-    "label": "Follow system theme",
-    "disabled": "Disabled switch"
+    "section": "Schakel",
+    "label": "Volg het systeemthema",
+    "disabled": "Uitgeschakelde schakelaar"
   },
   "checkbox": {
-    "section": "Checkbox",
-    "label": "I understand the risk and still want to import",
-    "checked": "Checked by default",
-    "disabled": "Disabled",
-    "indeterminate": "Indeterminate"
+    "section": "Selectievakje",
+    "label": "Ik begrijp het risico en wil toch importeren",
+    "checked": "Standaard aangevinkt",
+    "disabled": "Uitgeschakeld",
+    "indeterminate": "Onbepaald"
   },
   "dialog": {
-    "section": "Dialog",
-    "open": "Open dialog",
-    "title": "Edit member",
-    "description": "Changes take effect after saving. Press Esc or click the overlay to close.",
-    "nameLabel": "Member name",
-    "namePlaceholder": "e.g. Lin",
-    "cancel": "Cancel",
-    "confirm": "Save changes"
+    "section": "Dialoog",
+    "open": "Dialoogvenster openen",
+    "title": "Lid bewerken",
+    "description": "Wijzigingen worden van kracht na het opslaan. Druk op Esc of klik op de overlay om te sluiten.",
+    "nameLabel": "Naam lid",
+    "namePlaceholder": "bijv. Lin",
+    "cancel": "Annuleer",
+    "confirm": "Wijzigingen opslaan"
   },
   "confirm": {
-    "section": "ConfirmDialog",
-    "open": "Open confirm dialog",
-    "title": "Delete this member?",
-    "description": "The member will be removed from the roster. Historical messages are kept.",
-    "cancel": "Cancel",
-    "confirm": "Delete"
+    "section": "BevestigDialoog",
+    "open": "Bevestigingsdialoogvenster openen",
+    "title": "Dit lid verwijderen?",
+    "description": "Het lid wordt uit de lijst verwijderd. Historische berichten worden bewaard.",
+    "cancel": "Annuleer",
+    "confirm": "Verwijderen"
   },
   "toast": {
     "section": "Toast",
-    "default": "Notice",
-    "success": "Saved successfully",
-    "error": "Operation failed",
-    "warning": "Usage limit approaching",
-    "body": "This is a sample notification."
+    "default": "Let op",
+    "success": "Succesvol opgeslagen",
+    "error": "Operatie mislukt",
+    "warning": "Gebruikslimiet nadert",
+    "body": "Dit is een voorbeeldmelding."
   },
   "tooltip": {
     "section": "Tooltip",
-    "trigger": "Hover for tooltip",
-    "content": "Additional information goes here"
+    "trigger": "Beweeg voor tooltip",
+    "content": "Aanvullende informatie vindt u hier"
   },
   "popover": {
-    "section": "Popover",
-    "trigger": "Open popover",
-    "title": "Popover title",
-    "body": "Put any content inside. Press Esc or click outside to close."
+    "section": "Pop-over",
+    "trigger": "Pop-over openen",
+    "title": "Popover-titel",
+    "body": "Plaats alle inhoud erin. Druk op Esc of klik buiten om te sluiten."
   },
   "dropdown": {
-    "section": "Dropdown",
-    "trigger": "More actions",
-    "label": "Actions",
-    "edit": "Edit",
-    "duplicate": "Duplicate",
-    "disabled": "Unavailable",
-    "delete": "Delete"
+    "section": "Dropdownmenu",
+    "trigger": "Meer acties",
+    "label": "Acties",
+    "edit": "Bewerken",
+    "duplicate": "Duplicaat",
+    "disabled": "Niet beschikbaar",
+    "delete": "Verwijderen"
   },
   "tabs": {
-    "section": "Tabs",
-    "overview": "Overview",
-    "members": "Members",
-    "usage": "Usage",
-    "overviewContent": "Overview panel content.",
-    "membersContent": "Members panel content.",
-    "usageContent": "Usage panel content."
+    "section": "Tabbladen",
+    "overview": "Overzicht",
+    "members": "Leden",
+    "usage": "Gebruik",
+    "overviewContent": "Overzicht paneelinhoud.",
+    "membersContent": "Inhoud ledenpaneel.",
+    "usageContent": "Inhoud van het gebruikspaneel."
   },
   "badge": {
-    "section": "Badge",
-    "default": "Default",
-    "secondary": "Secondary",
-    "outline": "Outline",
-    "success": "Success",
-    "warning": "Warning",
-    "destructive": "Danger"
+    "section": "Kenteken",
+    "default": "Standaard",
+    "secondary": "Secundair",
+    "outline": "Overzicht",
+    "success": "Succes",
+    "warning": "Waarschuwing",
+    "destructive": "Gevaar"
   },
   "avatar": {
     "section": "Avatar",
-    "note": "CJK names use the first character, Latin names the first letter, with colours from a fixed palette."
+    "note": "CJK-namen gebruiken het eerste teken, Latijnse namen de eerste letter, met kleuren uit een vast palet."
   },
   "empty": {
-    "section": "EmptyState",
-    "title": "No conversations yet",
-    "description": "Connect a model to start chatting with AI employees.",
-    "action": "New chat"
+    "section": "Lege staat",
+    "title": "Nog geen gesprekken",
+    "description": "Verbind een model om te chatten met AI-medewerkers.",
+    "action": "Nieuwe chat"
   },
   "skeleton": {
-    "section": "Skeleton"
+    "section": "Skelet"
   }
 }

@@ -1,43 +1,43 @@
 {
   "appName": "Marl Nest",
   "actions": {
-    "close": "Close",
-    "cancel": "Cancel",
-    "confirm": "Confirm",
-    "save": "Save"
+    "close": "Tutup",
+    "cancel": "Batal",
+    "confirm": "Konfirmasi",
+    "save": "Simpan"
   },
   "page": {
-    "placeholderTitle": "Module in progress",
-    "placeholderDescription": "\"{{module}}\" will be available in a later phase. This is a placeholder page."
+    "placeholderTitle": "Modul sedang berlangsung",
+    "placeholderDescription": "\"{{module}}\" akan tersedia di fase berikutnya. Ini adalah halaman sementara."
   },
   "appearance": {
-    "title": "Appearance",
-    "themeTitle": "Theme",
-    "fontTitle": "Text Size",
+    "title": "Tampilan",
+    "themeTitle": "Tema",
+    "fontTitle": "Ukuran teks",
     "theme": {
-      "light": "Light",
-      "dark": "Dark",
-      "system": "System"
+      "light": "Terang",
+      "dark": "Gelap",
+      "system": "Sistem"
     },
     "font": {
-      "sm": "Small",
-      "md": "Default",
-      "lg": "Large",
-      "xl": "Extra Large"
+      "sm": "Kecil",
+      "md": "Standar",
+      "lg": "Besar",
+      "xl": "Sangat besar"
     }
   },
   "errors": {
-    "requestFailed": "Request failed"
+    "requestFailed": "Permintaan gagal"
   },
-  "devPreview": "Component preview",
+  "devPreview": "Pratinjau komponen",
   "window": {
-    "minimize": "Minimize",
-    "maximize": "Maximize",
-    "restore": "Restore",
-    "close": "Close"
+    "minimize": "Perkecil",
+    "maximize": "Perbesar",
+    "restore": "Pulihkan",
+    "close": "Tutup"
   },
   "firstRun": {
-    "title": "Pilih bahasa",
+    "title": "Pilih bahasa Anda",
     "hint": "Langsung berlaku. Anda dapat mengubahnya kapan saja di Pengaturan."
   }
 }

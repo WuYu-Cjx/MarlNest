@@ -1,76 +1,76 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "Çalışan hafızası",
+  "dialogTitle": "{{name}} · Çalışan hafızası",
+  "description": "Anılar bu üyeye aittir, doğrudan sohbetlerde ve tüm gruplarda paylaşılır ve yalnızca kullanıcının söylediklerinin yanı sıra türetilmiş gerçekleri, tercihleri ve talimatları kaydeder.",
+  "irreversibleHint": "Anılar bu cihazda kalır; bunların silinmesi veya temizlenmesi geri alınamaz ve sohbet geçmişiyle birlikte kaldırılmaz.",
+  "count": "{{count}} anılar",
+  "loading": "Yükleniyor…",
+  "empty": "Henüz anı yok. Aşağıya bir tane ekleyin veya grup sohbetinde üyeye \"hatırla...\" deyin.",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "Manuel olarak bellek ekleme",
+    "contentLabel": "Bellek içeriği",
+    "contentPlaceholder": "örneğin Kullanıcı kısa Çince yanıtları tercih ediyor",
+    "kindLabel": "tür",
+    "submit": "Bellek ekle",
+    "submitting": "Ekleniyor…",
+    "emptyError": "Bellek içeriğini girin.",
+    "tooLongError": "Bellek içeriği en fazla 200 karakter olmalıdır."
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "Gerçek",
+    "preference": "Tercih",
+    "instruction": "Talimat"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
-    "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "pinned": "Sabitlendi",
+    "superseded": "Değiştirildi",
+    "usedTimes": "{{count}} kez kullanıldı",
+    "updatedAt": "Güncellendi {{time}}",
+    "source": "Kaynak mesajı",
+    "noSource": "Manuel olarak eklendi",
+    "sourceMissing": "Kaynak mesaj silindi",
+    "pin": "Sabitle",
+    "unpin": "Sabitlemeyi kaldır",
+    "edit": "Düzenle",
+    "delete": "Sil",
+    "save": "Kaydet",
+    "cancel": "İptal"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "Kapat",
+    "clearAll": "Tüm anıları temizle"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "\"{{name}}\" ile ilgili tüm anılar temizlensin mi?",
+    "description": "Bu işlem, bu üyenin tüm çalışan hafızasını siler (sabitlenen ve değiştirilen girişler dahil) ve bu işlem geri alınamaz; sohbet geçmişine dokunulmaz.",
+    "confirm": "Tüm anıları temizle",
+    "cleared": "Bu üyenin tüm hafızaları temizlendi"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "Bellek güncellendi",
+    "removed": "Bellek silindi",
+    "pinned": "Sabitlendi",
+    "unpinned": "Sabitleme kaldırıldı",
+    "added": "Bellek eklendi"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "Anılar yüklenemedi",
+    "notFound": "Bellek veya üye bulunamadı.",
+    "empty": "Bellek içeriği boş olamaz.",
+    "tooLong": "Bellek içeriği en fazla 200 karakter olmalıdır.",
+    "control": "Bellek içeriği izin verilmeyen kontrol karakterleri içeriyor.",
+    "invalidKind": "Geçersiz bellek türü.",
+    "failed": "İşlem başarısız oldu: {{message}}"
   },
   "page": {
-    "subtitle": "Review and manage memories per member — edit, pin or delete them directly.",
-    "memberLabel": "Member",
-    "searchPlaceholder": "Search memory content…",
-    "filterKind": "Kind filter",
-    "allKinds": "All kinds",
-    "showSuperseded": "Show superseded",
-    "noMembers": "No members yet. Add one under Members & Roles first.",
-    "filteredEmpty": "No memories match these filters.",
-    "addPinned": "Pin after adding"
+    "subtitle": "Üye başına anıları inceleyin ve yönetin; bunları doğrudan düzenleyin, sabitleyin veya silin.",
+    "memberLabel": "Üye",
+    "searchPlaceholder": "Bellek içeriğini arayın…",
+    "filterKind": "Tür filtresi",
+    "allKinds": "Her türlü",
+    "showSuperseded": "Değiştirilenleri göster",
+    "noMembers": "Henüz üye yok. Önce Üyeler ve Roller altına bir tane ekleyin.",
+    "filteredEmpty": "Bu filtrelerle eşleşen anı yok.",
+    "addPinned": "Ekledikten sonra sabitle"
   }
 }

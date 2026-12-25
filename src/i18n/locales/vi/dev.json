@@ -1,144 +1,144 @@
 {
-  "subtitle": "S07 preview of every component state, for development acceptance only.",
+  "subtitle": "S07 xem trước trạng thái của từng thành phần, chỉ dành cho chấp nhận phát triển.",
   "typography": {
-    "section": "Typography",
-    "sample": "Multiple AI models. One team. One answer.",
-    "largeTitle": "Large Title",
-    "title1": "Title 1",
-    "title2": "Title 2",
-    "title3": "Title 3",
-    "headline": "Headline",
-    "body": "Body",
-    "callout": "Callout",
-    "subheadline": "Subheadline",
-    "footnote": "Footnote",
-    "caption": "Caption"
+    "section": "Kiểu chữ",
+    "sample": "Nhiều mô hình AI. Một nhóm. Một câu trả lời.",
+    "largeTitle": "Tiêu đề lớn",
+    "title1": "Tiêu đề 1",
+    "title2": "Tiêu đề 2",
+    "title3": "Tiêu đề 3",
+    "headline": "Tiêu đề nổi bật",
+    "body": "Nội dung",
+    "callout": "Gọi chú ý",
+    "subheadline": "Tiêu đề phụ",
+    "footnote": "Chú thích cuối trang",
+    "caption": "Chú thích"
   },
   "button": {
-    "section": "Button",
-    "prominent": "Prominent",
-    "glass": "Glass",
-    "plain": "Plain",
-    "destructive": "Destructive",
-    "loading": "Loading",
-    "disabled": "Disabled",
-    "icon": "Icon button",
-    "small": "Small",
-    "medium": "Medium",
-    "large": "Large"
+    "section": "Nút",
+    "prominent": "Nổi bật",
+    "glass": "Kính",
+    "plain": "Đơn giản",
+    "destructive": "Hủy hoại",
+    "loading": "Đang tải",
+    "disabled": "Vô hiệu hóa",
+    "icon": "Nút biểu tượng",
+    "small": "Nhỏ",
+    "medium": "Trung bình",
+    "large": "Lớn"
   },
   "input": {
-    "section": "Input",
-    "label": "Model name",
-    "placeholder": "e.g. gpt-4o-mini",
-    "disabledPlaceholder": "Disabled",
-    "invalidLabel": "Invalid example",
+    "section": "Nhập liệu",
+    "label": "Tên mô hình",
+    "placeholder": "ví dụ: gpt-4o-mini",
+    "disabledPlaceholder": "Vô hiệu hóa",
+    "invalidLabel": "Ví dụ không hợp lệ",
     "invalidPlaceholder": "deepseek-v3",
-    "hint": "Invalid value, please check and try again."
+    "hint": "Giá trị không hợp lệ, vui lòng kiểm tra và thử lại."
   },
   "textarea": {
     "section": "Textarea",
-    "label": "System prompt",
-    "placeholder": "Enter prompt content",
-    "disabledPlaceholder": "Disabled"
+    "label": "Thông báo hệ thống",
+    "placeholder": "Nhập nội dung thông báo",
+    "disabledPlaceholder": "Vô hiệu hóa"
   },
   "select": {
-    "section": "Select",
-    "label": "Role",
-    "placeholder": "Select a role",
-    "frontend": "Frontend Engineer",
-    "backend": "Backend Engineer",
-    "designer": "UI Designer",
-    "disabled": "Disabled select",
-    "disabledOption": "Disabled option"
+    "section": "Chọn",
+    "label": "Vai trò",
+    "placeholder": "Chọn vai trò",
+    "frontend": "Kỹ sư Frontend",
+    "backend": "Kỹ sư Backend",
+    "designer": "Nhà thiết kế UI",
+    "disabled": "Chọn bị vô hiệu hóa",
+    "disabledOption": "Tùy chọn bị vô hiệu hóa"
   },
   "switch": {
-    "section": "Switch",
-    "label": "Follow system theme",
-    "disabled": "Disabled switch"
+    "section": "Chuyển đổi",
+    "label": "Theo chủ đề hệ thống",
+    "disabled": "Chuyển đổi bị vô hiệu hóa"
   },
   "checkbox": {
     "section": "Checkbox",
-    "label": "I understand the risk and still want to import",
-    "checked": "Checked by default",
-    "disabled": "Disabled",
-    "indeterminate": "Indeterminate"
+    "label": "Tôi hiểu rủi ro và vẫn muốn nhập",
+    "checked": "Được chọn mặc định",
+    "disabled": "Vô hiệu hóa",
+    "indeterminate": "Không xác định"
   },
   "dialog": {
-    "section": "Dialog",
-    "open": "Open dialog",
-    "title": "Edit member",
-    "description": "Changes take effect after saving. Press Esc or click the overlay to close.",
-    "nameLabel": "Member name",
-    "namePlaceholder": "e.g. Lin",
-    "cancel": "Cancel",
-    "confirm": "Save changes"
+    "section": "Hộp thoại",
+    "open": "Mở hộp thoại",
+    "title": "Chỉnh sửa thành viên",
+    "description": "Các thay đổi có hiệu lực sau khi lưu. Nhấn Esc hoặc nhấp vào lớp phủ để đóng.",
+    "nameLabel": "Tên thành viên",
+    "namePlaceholder": "ví dụ Lin",
+    "cancel": "Hủy",
+    "confirm": "Lưu thay đổi"
   },
   "confirm": {
-    "section": "ConfirmDialog",
-    "open": "Open confirm dialog",
-    "title": "Delete this member?",
-    "description": "The member will be removed from the roster. Historical messages are kept.",
-    "cancel": "Cancel",
-    "confirm": "Delete"
+    "section": "Xác nhận hộp thoại",
+    "open": "Mở hộp thoại xác nhận",
+    "title": "Xóa thành viên này?",
+    "description": "Thành viên sẽ bị xóa khỏi danh sách. Tin nhắn lịch sử sẽ được giữ lại.",
+    "cancel": "Hủy",
+    "confirm": "Xóa"
   },
   "toast": {
-    "section": "Toast",
-    "default": "Notice",
-    "success": "Saved successfully",
-    "error": "Operation failed",
-    "warning": "Usage limit approaching",
-    "body": "This is a sample notification."
+    "section": "Thông báo nhanh",
+    "default": "Thông báo",
+    "success": "Lưu thành công",
+    "error": "Thao tác thất bại",
+    "warning": "Đang gần đạt giới hạn sử dụng",
+    "body": "Đây là thông báo mẫu."
   },
   "tooltip": {
-    "section": "Tooltip",
-    "trigger": "Hover for tooltip",
-    "content": "Additional information goes here"
+    "section": "Chú giải công cụ",
+    "trigger": "Di chuột để xem chú giải công cụ",
+    "content": "Thông tin bổ sung được đặt ở đây"
   },
   "popover": {
-    "section": "Popover",
-    "trigger": "Open popover",
-    "title": "Popover title",
-    "body": "Put any content inside. Press Esc or click outside to close."
+    "section": "Cửa sổ bật lên",
+    "trigger": "Mở cửa sổ bật lên",
+    "title": "Tiêu đề cửa sổ bật lên",
+    "body": "Đặt bất kỳ nội dung nào bên trong. Nhấn Esc hoặc click ngoài để đóng."
   },
   "dropdown": {
-    "section": "Dropdown",
-    "trigger": "More actions",
-    "label": "Actions",
-    "edit": "Edit",
-    "duplicate": "Duplicate",
-    "disabled": "Unavailable",
-    "delete": "Delete"
+    "section": "Danh sách thả xuống",
+    "trigger": "Thêm hành động",
+    "label": "Hành động",
+    "edit": "Chỉnh sửa",
+    "duplicate": "Sao chép",
+    "disabled": "Không khả dụng",
+    "delete": "Xóa"
   },
   "tabs": {
-    "section": "Tabs",
-    "overview": "Overview",
-    "members": "Members",
-    "usage": "Usage",
-    "overviewContent": "Overview panel content.",
-    "membersContent": "Members panel content.",
-    "usageContent": "Usage panel content."
+    "section": "Tab",
+    "overview": "Tổng quan",
+    "members": "Thành viên",
+    "usage": "Sử dụng",
+    "overviewContent": "Nội dung bảng tổng quan.",
+    "membersContent": "Nội dung bảng thành viên.",
+    "usageContent": "Nội dung bảng sử dụng."
   },
   "badge": {
-    "section": "Badge",
-    "default": "Default",
-    "secondary": "Secondary",
-    "outline": "Outline",
-    "success": "Success",
-    "warning": "Warning",
-    "destructive": "Danger"
+    "section": "Huy hiệu",
+    "default": "Mặc định",
+    "secondary": "Phụ",
+    "outline": "Viền ngoài",
+    "success": "Thành công",
+    "warning": "Cảnh báo",
+    "destructive": "Nguy hiểm"
   },
   "avatar": {
-    "section": "Avatar",
-    "note": "CJK names use the first character, Latin names the first letter, with colours from a fixed palette."
+    "section": "Ảnh đại diện",
+    "note": "Tên CJK sử dụng ký tự đầu tiên, tên Latin sử dụng chữ cái đầu tiên, với màu sắc từ bảng màu cố định."
   },
   "empty": {
-    "section": "EmptyState",
-    "title": "No conversations yet",
-    "description": "Connect a model to start chatting with AI employees.",
-    "action": "New chat"
+    "section": "Trạng thái trống",
+    "title": "Chưa có cuộc trò chuyện nào",
+    "description": "Kết nối một mô hình để bắt đầu trò chuyện với nhân viên AI.",
+    "action": "Trò chuyện mới"
   },
   "skeleton": {
-    "section": "Skeleton"
+    "section": "Khung xương"
   }
 }

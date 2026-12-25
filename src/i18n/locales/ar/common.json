@@ -1,43 +1,43 @@
 {
   "appName": "Marl Nest",
   "actions": {
-    "close": "Close",
-    "cancel": "Cancel",
-    "confirm": "Confirm",
-    "save": "Save"
+    "close": "إغلاق",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "save": "حفظ"
   },
   "page": {
-    "placeholderTitle": "Module in progress",
-    "placeholderDescription": "\"{{module}}\" will be available in a later phase. This is a placeholder page."
+    "placeholderTitle": "الوحدة قيد التقدم",
+    "placeholderDescription": "\"{{module}}\" سيكون متاحًا في مرحلة لاحقة. هذه صفحة نائب مؤقت."
   },
   "appearance": {
-    "title": "Appearance",
-    "themeTitle": "Theme",
-    "fontTitle": "Text Size",
+    "title": "المظهر",
+    "themeTitle": "السمة",
+    "fontTitle": "حجم النص",
     "theme": {
-      "light": "Light",
-      "dark": "Dark",
-      "system": "System"
+      "light": "فاتح",
+      "dark": "داكن",
+      "system": "النظام"
     },
     "font": {
-      "sm": "Small",
-      "md": "Default",
-      "lg": "Large",
-      "xl": "Extra Large"
+      "sm": "صغير",
+      "md": "افتراضي",
+      "lg": "كبير",
+      "xl": "كبير جدًا"
     }
   },
   "errors": {
-    "requestFailed": "Request failed"
+    "requestFailed": "فشل الطلب"
   },
-  "devPreview": "Component preview",
+  "devPreview": "معاينة المكون",
   "window": {
-    "minimize": "Minimize",
-    "maximize": "Maximize",
-    "restore": "Restore",
-    "close": "Close"
+    "minimize": "تصغير",
+    "maximize": "تكبير",
+    "restore": "استعادة",
+    "close": "إغلاق"
   },
   "firstRun": {
-    "title": "اختر لغة الواجهة",
-    "hint": "يُطبَّق فورًا، ويمكنك تغييره لاحقًا من الإعدادات."
+    "title": "اختر لغتك",
+    "hint": "يُطبَّق فورًا. يمكنك تغييره في أي وقت من الإعدادات."
   }
 }

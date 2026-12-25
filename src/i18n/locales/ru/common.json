@@ -1,43 +1,43 @@
 {
   "appName": "Marl Nest",
   "actions": {
-    "close": "Close",
-    "cancel": "Cancel",
-    "confirm": "Confirm",
-    "save": "Save"
+    "close": "Закрыть",
+    "cancel": "Отмена",
+    "confirm": "Подтвердить",
+    "save": "Сохранить"
   },
   "page": {
-    "placeholderTitle": "Module in progress",
-    "placeholderDescription": "\"{{module}}\" will be available in a later phase. This is a placeholder page."
+    "placeholderTitle": "Модуль в разработке",
+    "placeholderDescription": "«{{module}}» будет доступен на более позднем этапе. Это страница-заполнитель."
   },
   "appearance": {
-    "title": "Appearance",
-    "themeTitle": "Theme",
-    "fontTitle": "Text Size",
+    "title": "Оформление",
+    "themeTitle": "Тема",
+    "fontTitle": "Размер текста",
     "theme": {
-      "light": "Light",
-      "dark": "Dark",
-      "system": "System"
+      "light": "Светлая",
+      "dark": "Тёмная",
+      "system": "Системная"
     },
     "font": {
-      "sm": "Small",
-      "md": "Default",
-      "lg": "Large",
-      "xl": "Extra Large"
+      "sm": "Мелкий",
+      "md": "Обычный",
+      "lg": "Крупный",
+      "xl": "Очень крупный"
     }
   },
   "errors": {
-    "requestFailed": "Request failed"
+    "requestFailed": "Запрос не выполнен"
   },
-  "devPreview": "Component preview",
+  "devPreview": "Предварительный просмотр компонента",
   "window": {
-    "minimize": "Minimize",
-    "maximize": "Maximize",
-    "restore": "Restore",
-    "close": "Close"
+    "minimize": "Свернуть",
+    "maximize": "Максимизировать",
+    "restore": "Восстановить",
+    "close": "Закрыть"
   },
   "firstRun": {
     "title": "Выберите язык",
-    "hint": "Применяется сразу. Изменить можно в настройках в любой момент."
+    "hint": "Применяется сразу. Изменить язык можно в любой момент в настройках."
   }
 }

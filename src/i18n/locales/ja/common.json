@@ -13,7 +13,7 @@
   "appearance": {
     "title": "外観",
     "themeTitle": "テーマ",
-    "fontTitle": "テキストサイズ",
+    "fontTitle": "文字サイズ",
     "theme": {
       "light": "ライト",
       "dark": "ダーク",
@@ -21,7 +21,7 @@
     },
     "font": {
       "sm": "小",
-      "md": "デフォルト",
+      "md": "標準",
       "lg": "大",
       "xl": "特大"
     }
@@ -31,13 +31,13 @@
   },
   "devPreview": "コンポーネントのプレビュー",
   "window": {
-    "minimize": "Minimize",
-    "maximize": "Maximize",
-    "restore": "Restore",
-    "close": "Close"
+    "minimize": "最小化",
+    "maximize": "最大化",
+    "restore": "元に戻す",
+    "close": "閉じる"
   },
   "firstRun": {
-    "title": "表示言語を選択",
-    "hint": "選ぶとすぐに反映されます。あとから設定で変更できます。"
+    "title": "言語を選択",
+    "hint": "すぐに反映されます。設定からいつでも変更できます。"
   }
 }

@@ -1,76 +1,76 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "Bộ nhớ nhân viên",
+  "dialogTitle": "{{name}} · Bộ nhớ nhân viên",
+  "description": "Ký ức thuộc về thành viên này, được chia sẻ qua các trò chuyện trực tiếp và tất cả các nhóm, và chỉ ghi lại những gì người dùng đã nói cùng các sự thật, sở thích và hướng dẫn được suy ra.",
+  "irreversibleHint": "Bộ nhớ ở trên thiết bị này; việc xóa hoặc làm trống chúng không thể hoàn tác và chúng không bị xóa cùng với lịch sử trò chuyện.",
+  "count": "{{count}} bộ nhớ",
+  "loading": "Đang tải…",
+  "empty": "Chưa có bộ nhớ nào. Thêm một bộ nhớ bên dưới, hoặc bảo thành viên \"nhớ…\" trong trò chuyện nhóm.",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "Thêm bộ nhớ thủ công",
+    "contentLabel": "Nội dung bộ nhớ",
+    "contentPlaceholder": "g.ví dụ: Người dùng thích câu trả lời ngắn gọn bằng tiếng Trung",
+    "kindLabel": "Loại",
+    "submit": "Thêm bộ nhớ",
+    "submitting": "Đang thêm…",
+    "emptyError": "Nhập nội dung bộ nhớ.",
+    "tooLongError": "Nội dung bộ nhớ tối đa 200 ký tự."
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "Sự thật",
+    "preference": "Sở thích",
+    "instruction": "Hướng dẫn"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
-    "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "pinned": "Đã ghim",
+    "superseded": "Bị thay thế",
+    "usedTimes": "Được sử dụng {{count}} lần",
+    "updatedAt": "Cập nhật {{time}}",
+    "source": "Tin nhắn nguồn",
+    "noSource": "Thêm thủ công",
+    "sourceMissing": "Tin nhắn nguồn đã xóa",
+    "pin": "Ghim",
+    "unpin": "Bỏ ghim",
+    "edit": "Chỉnh sửa",
+    "delete": "Xóa",
+    "save": "Lưu",
+    "cancel": "Hủy"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "Đóng",
+    "clearAll": "Xóa tất cả ký ức"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "Xóa tất cả ký ức của \"{{name}}\"?",
+    "description": "Điều này sẽ xóa mọi ký ức của nhân viên về thành viên này (bao gồm các mục đã ghim và bị thay thế) và không thể hoàn tác; lịch sử trò chuyện vẫn không thay đổi.",
+    "confirm": "Xóa tất cả ký ức",
+    "cleared": "Đã xóa tất cả ký ức của thành viên này"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "Ký ức đã được cập nhật",
+    "removed": "Ký ức đã bị xóa",
+    "pinned": "Đã ghim",
+    "unpinned": "Bỏ ghim",
+    "added": "Đã thêm ký ức"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "Không thể tải ký ức",
+    "notFound": "Không tìm thấy ký ức hoặc thành viên.",
+    "empty": "Nội dung ký ức không được để trống.",
+    "tooLong": "Nội dung ký ức phải tối đa 200 ký tự.",
+    "control": "Nội dung ký ức chứa các ký tự điều khiển không được phép.",
+    "invalidKind": "Loại ký ức không hợp lệ.",
+    "failed": "Hành động thất bại: {{message}}"
   },
   "page": {
-    "subtitle": "Review and manage memories per member — edit, pin or delete them directly.",
-    "memberLabel": "Member",
-    "searchPlaceholder": "Search memory content…",
-    "filterKind": "Kind filter",
-    "allKinds": "All kinds",
-    "showSuperseded": "Show superseded",
-    "noMembers": "No members yet. Add one under Members & Roles first.",
-    "filteredEmpty": "No memories match these filters.",
-    "addPinned": "Pin after adding"
+    "subtitle": "Xem xét và quản lý ký ức theo từng thành viên — chỉnh sửa, ghim hoặc xóa chúng trực tiếp.",
+    "memberLabel": "Thành viên",
+    "searchPlaceholder": "Tìm kiếm nội dung ký ức…",
+    "filterKind": "Bộ lọc loại",
+    "allKinds": "Tất cả loại",
+    "showSuperseded": "Hiển thị các mục bị thay thế",
+    "noMembers": "Chưa có thành viên nào. Trước tiên hãy thêm một thành viên dưới Mục Thành viên & Vai trò.",
+    "filteredEmpty": "Không có ký ức nào phù hợp với các bộ lọc này.",
+    "addPinned": "Ghim sau khi thêm"
   }
 }

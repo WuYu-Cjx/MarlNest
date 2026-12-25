@@ -1,144 +1,144 @@
 {
-  "subtitle": "S07 preview of every component state, for development acceptance only.",
+  "subtitle": "S07 모든 구성 요소 상태 미리보기, 개발 승인 용도 전용.",
   "typography": {
-    "section": "Typography",
-    "sample": "Multiple AI models. One team. One answer.",
-    "largeTitle": "Large Title",
-    "title1": "Title 1",
-    "title2": "Title 2",
-    "title3": "Title 3",
-    "headline": "Headline",
-    "body": "Body",
-    "callout": "Callout",
-    "subheadline": "Subheadline",
-    "footnote": "Footnote",
-    "caption": "Caption"
+    "section": "타이포그래피",
+    "sample": "여러 AI 모델. 하나의 팀. 하나의 답변.",
+    "largeTitle": "큰 제목",
+    "title1": "제목 1",
+    "title2": "제목 2",
+    "title3": "제목 3",
+    "headline": "헤드라인",
+    "body": "본문",
+    "callout": "강조",
+    "subheadline": "서브헤드라인",
+    "footnote": "각주",
+    "caption": "캡션"
   },
   "button": {
-    "section": "Button",
-    "prominent": "Prominent",
-    "glass": "Glass",
-    "plain": "Plain",
-    "destructive": "Destructive",
-    "loading": "Loading",
-    "disabled": "Disabled",
-    "icon": "Icon button",
-    "small": "Small",
-    "medium": "Medium",
-    "large": "Large"
+    "section": "버튼",
+    "prominent": "두드러진",
+    "glass": "글래스",
+    "plain": "일반",
+    "destructive": "파괴적",
+    "loading": "로딩",
+    "disabled": "비활성화",
+    "icon": "아이콘 버튼",
+    "small": "작은",
+    "medium": "중간",
+    "large": "큰"
   },
   "input": {
-    "section": "Input",
-    "label": "Model name",
-    "placeholder": "e.g. gpt-4o-mini",
-    "disabledPlaceholder": "Disabled",
-    "invalidLabel": "Invalid example",
+    "section": "입력",
+    "label": "모델 이름",
+    "placeholder": "예: gpt-4o-mini",
+    "disabledPlaceholder": "비활성화",
+    "invalidLabel": "잘못된 예시",
     "invalidPlaceholder": "deepseek-v3",
-    "hint": "Invalid value, please check and try again."
+    "hint": "잘못된 값입니다. 확인 후 다시 시도하세요."
   },
   "textarea": {
-    "section": "Textarea",
-    "label": "System prompt",
-    "placeholder": "Enter prompt content",
-    "disabledPlaceholder": "Disabled"
+    "section": "텍스트 영역",
+    "label": "시스템 프롬프트",
+    "placeholder": "프롬프트 내용 입력",
+    "disabledPlaceholder": "사용 안 함"
   },
   "select": {
-    "section": "Select",
-    "label": "Role",
-    "placeholder": "Select a role",
-    "frontend": "Frontend Engineer",
-    "backend": "Backend Engineer",
-    "designer": "UI Designer",
-    "disabled": "Disabled select",
-    "disabledOption": "Disabled option"
+    "section": "선택",
+    "label": "역할",
+    "placeholder": "역할 선택",
+    "frontend": "프론트엔드 엔지니어",
+    "backend": "백엔드 엔지니어",
+    "designer": "UI 디자이너",
+    "disabled": "사용 불가 선택",
+    "disabledOption": "사용 불가 옵션"
   },
   "switch": {
-    "section": "Switch",
-    "label": "Follow system theme",
-    "disabled": "Disabled switch"
+    "section": "스위치",
+    "label": "시스템 테마 따르기",
+    "disabled": "사용 불가 스위치"
   },
   "checkbox": {
-    "section": "Checkbox",
-    "label": "I understand the risk and still want to import",
-    "checked": "Checked by default",
-    "disabled": "Disabled",
-    "indeterminate": "Indeterminate"
+    "section": "체크박스",
+    "label": "위험을 이해하며 가져오기를 계속 진행합니다",
+    "checked": "기본 선택됨",
+    "disabled": "사용 불가",
+    "indeterminate": "불확정"
   },
   "dialog": {
-    "section": "Dialog",
-    "open": "Open dialog",
-    "title": "Edit member",
-    "description": "Changes take effect after saving. Press Esc or click the overlay to close.",
-    "nameLabel": "Member name",
-    "namePlaceholder": "e.g. Lin",
-    "cancel": "Cancel",
-    "confirm": "Save changes"
+    "section": "대화 상자",
+    "open": "대화 상자 열기",
+    "title": "회원 편집",
+    "description": "저장 후 변경 사항이 적용됩니다. 닫으려면 Esc를 누르거나 오버레이를 클릭하세요.",
+    "nameLabel": "회원 이름",
+    "namePlaceholder": "예: Lin",
+    "cancel": "취소",
+    "confirm": "변경 사항 저장"
   },
   "confirm": {
-    "section": "ConfirmDialog",
-    "open": "Open confirm dialog",
-    "title": "Delete this member?",
-    "description": "The member will be removed from the roster. Historical messages are kept.",
-    "cancel": "Cancel",
-    "confirm": "Delete"
+    "section": "확인 대화상자",
+    "open": "확인 대화상자 열기",
+    "title": "이 회원을 삭제하시겠습니까?",
+    "description": "회원이 명단에서 제거됩니다. 이전 메시지는 유지됩니다.",
+    "cancel": "취소",
+    "confirm": "삭제"
   },
   "toast": {
-    "section": "Toast",
-    "default": "Notice",
-    "success": "Saved successfully",
-    "error": "Operation failed",
-    "warning": "Usage limit approaching",
-    "body": "This is a sample notification."
+    "section": "토스트",
+    "default": "알림",
+    "success": "성공적으로 저장되었습니다",
+    "error": "작업 실패",
+    "warning": "사용 한도에 근접했습니다",
+    "body": "샘플 알림입니다."
   },
   "tooltip": {
-    "section": "Tooltip",
-    "trigger": "Hover for tooltip",
-    "content": "Additional information goes here"
+    "section": "툴팁",
+    "trigger": "툴팁 보기",
+    "content": "추가 정보가 여기에 표시됩니다"
   },
   "popover": {
-    "section": "Popover",
-    "trigger": "Open popover",
-    "title": "Popover title",
-    "body": "Put any content inside. Press Esc or click outside to close."
+    "section": "팝오버",
+    "trigger": "팝오버 열기",
+    "title": "팝오버 제목",
+    "body": "내용을 여기에 넣으세요. 닫으려면 Esc를 누르거나 외부를 클릭하세요."
   },
   "dropdown": {
-    "section": "Dropdown",
-    "trigger": "More actions",
-    "label": "Actions",
-    "edit": "Edit",
-    "duplicate": "Duplicate",
-    "disabled": "Unavailable",
-    "delete": "Delete"
+    "section": "드롭다운",
+    "trigger": "추가 작업",
+    "label": "작업",
+    "edit": "편집",
+    "duplicate": "복제",
+    "disabled": "사용 불가",
+    "delete": "삭제"
   },
   "tabs": {
-    "section": "Tabs",
-    "overview": "Overview",
-    "members": "Members",
-    "usage": "Usage",
-    "overviewContent": "Overview panel content.",
-    "membersContent": "Members panel content.",
-    "usageContent": "Usage panel content."
+    "section": "탭",
+    "overview": "개요",
+    "members": "회원",
+    "usage": "사용량",
+    "overviewContent": "개요 패널 내용",
+    "membersContent": "멤버 패널 내용.",
+    "usageContent": "사용 패널 내용."
   },
   "badge": {
-    "section": "Badge",
-    "default": "Default",
-    "secondary": "Secondary",
-    "outline": "Outline",
-    "success": "Success",
-    "warning": "Warning",
-    "destructive": "Danger"
+    "section": "배지",
+    "default": "기본",
+    "secondary": "보조",
+    "outline": "외곽선",
+    "success": "성공",
+    "warning": "경고",
+    "destructive": "위험"
   },
   "avatar": {
-    "section": "Avatar",
-    "note": "CJK names use the first character, Latin names the first letter, with colours from a fixed palette."
+    "section": "아바타",
+    "note": "CJK 이름은 첫 글자를 사용하고, 라틴 이름은 첫 문자를 사용하며, 색상은 고정 팔레트에서 선택됩니다."
   },
   "empty": {
-    "section": "EmptyState",
-    "title": "No conversations yet",
-    "description": "Connect a model to start chatting with AI employees.",
-    "action": "New chat"
+    "section": "빈 상태",
+    "title": "아직 대화가 없습니다",
+    "description": "AI 직원과 채팅을 시작하려면 모델을 연결하세요.",
+    "action": "새 채팅"
   },
   "skeleton": {
-    "section": "Skeleton"
+    "section": "스켈레톤"
   }
 }

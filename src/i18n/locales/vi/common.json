@@ -1,43 +1,43 @@
 {
   "appName": "Marl Nest",
   "actions": {
-    "close": "Close",
-    "cancel": "Cancel",
-    "confirm": "Confirm",
-    "save": "Save"
+    "close": "Đóng",
+    "cancel": "Hủy",
+    "confirm": "Xác nhận",
+    "save": "Lưu"
   },
   "page": {
-    "placeholderTitle": "Module in progress",
-    "placeholderDescription": "\"{{module}}\" will be available in a later phase. This is a placeholder page."
+    "placeholderTitle": "Mô-đun đang tiến hành",
+    "placeholderDescription": "\"{{module}}\" sẽ có sẵn trong giai đoạn sau. Đây là trang giữ chỗ."
   },
   "appearance": {
-    "title": "Appearance",
-    "themeTitle": "Theme",
-    "fontTitle": "Text Size",
+    "title": "Giao diện",
+    "themeTitle": "Chủ đề",
+    "fontTitle": "Cỡ chữ",
     "theme": {
-      "light": "Light",
-      "dark": "Dark",
-      "system": "System"
+      "light": "Sáng",
+      "dark": "Tối",
+      "system": "Hệ thống"
     },
     "font": {
-      "sm": "Small",
-      "md": "Default",
-      "lg": "Large",
-      "xl": "Extra Large"
+      "sm": "Nhỏ",
+      "md": "Mặc định",
+      "lg": "Lớn",
+      "xl": "Rất lớn"
     }
   },
   "errors": {
-    "requestFailed": "Request failed"
+    "requestFailed": "Yêu cầu thất bại"
   },
-  "devPreview": "Component preview",
+  "devPreview": "Xem trước thành phần",
   "window": {
-    "minimize": "Minimize",
-    "maximize": "Maximize",
-    "restore": "Restore",
-    "close": "Close"
+    "minimize": "Thu nhỏ",
+    "maximize": "Phóng to",
+    "restore": "Khôi phục",
+    "close": "Đóng"
   },
   "firstRun": {
-    "title": "Chọn ngôn ngữ",
-    "hint": "Áp dụng ngay. Bạn có thể đổi lại bất cứ lúc nào trong Cài đặt."
+    "title": "Chọn ngôn ngữ của bạn",
+    "hint": "Áp dụng ngay lập tức. Bạn có thể thay đổi bất cứ lúc nào trong Cài đặt."
   }
 }

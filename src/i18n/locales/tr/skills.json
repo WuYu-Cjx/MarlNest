@@ -1,52 +1,52 @@
 {
-  "title": "Skills",
-  "subtitle": "Built-in skills are ready to use; imported skills require risk acknowledgement and manual enablement.",
-  "import": "Import skill",
-  "importHint": "Accepts .zip, .skill or a folder. Imported skills stay disabled.",
-  "builtin": "Built-in",
-  "imported": "Imported",
-  "unreviewed": "Imported skill · content unreviewed",
-  "enabled": "Enabled",
-  "disabled": "Disabled",
-  "attachedCount": "Attached to {{count}} members",
-  "files": "{{count}} files",
-  "openDetail": "View details",
+  "title": "Beceriler",
+  "subtitle": "Yerleşik beceriler kullanıma hazırdır; İçe aktarılan beceriler riskin onaylanmasını ve manuel olarak etkinleştirilmesini gerektirir.",
+  "import": "Beceriyi içe aktar",
+  "importHint": ".zip, .skill veya bir klasörü kabul eder. İçe aktarılan beceriler devre dışı kalır.",
+  "builtin": "Yerleşik",
+  "imported": "İthal",
+  "unreviewed": "İçe aktarılan beceri · içerik incelenmedi",
+  "enabled": "Etkin",
+  "disabled": "Devre dışı",
+  "attachedCount": "{{count}} üyeye eklendi",
+  "files": "{{count}} dosyalar",
+  "openDetail": "Ayrıntıları görüntüle",
   "risk": {
-    "title": "Import risk acknowledgement",
-    "intro": "This package comes from outside Marl Nest. Confirm the following before continuing.",
+    "title": "İthalat riski onayı",
+    "intro": "Bu paket dışarıdan geliyor Marl Nest. Devam etmeden önce aşağıdakileri onaylayın.",
     "points": [
-      "Skill content is not executed, but the model may read it as reference text.",
-      "Skills may contain incorrect, outdated or biased instructions.",
-      "Script files are displayed only and are never executed by Marl Nest.",
-      "Imported skills stay disabled until you attach them to a member and enable them.",
-      "Do not import packages from unknown sources or containing sensitive information."
+      "Beceri içeriği yürütülmez ancak model bunu referans metni olarak okuyabilir.",
+      "Beceriler yanlış, güncelliğini yitirmiş veya önyargılı talimatlar içerebilir.",
+      "Komut dosyası dosyaları yalnızca görüntülenir ve Marl Nest tarafından hiçbir zaman yürütülmez.",
+      "İçe aktarılan beceriler, siz bunları bir üyeye ekleyip etkinleştirene kadar devre dışı kalır.",
+      "Bilinmeyen kaynaklardan veya hassas bilgiler içeren paketleri içe aktarmayın."
     ],
-    "checkbox": "I understand and accept these risks",
-    "continue": "Continue import",
-    "cancel": "Cancel"
+    "checkbox": "Bu riskleri anlıyorum ve kabul ediyorum",
+    "continue": "İçe aktarmaya devam et",
+    "cancel": "İptal"
   },
-  "importDone": "Skill imported and currently disabled.",
+  "importDone": "Beceri içe aktarıldı ve şu anda devre dışı.",
   "detail": {
-    "title": "Skill details",
-    "body": "SKILL.md body",
-    "files": "Files",
-    "scriptsNotRun": "Not executed",
-    "members": "Attached members",
-    "enable": "Enable skill",
-    "disable": "Disable skill",
-    "delete": "Delete skill",
-    "deleteConfirmTitle": "Delete skill",
-    "deleteConfirmBody": "Attached members will lose this skill immediately. This cannot be undone.",
-    "confirm": "Delete"
+    "title": "Beceri ayrıntıları",
+    "body": "SKILL.md gövdesi",
+    "files": "Dosyalar",
+    "scriptsNotRun": "Yürütülmedi",
+    "members": "Ekli üyeler",
+    "enable": "Beceriyi etkinleştir",
+    "disable": "Beceriyi devre dışı bırak",
+    "delete": "Beceriyi sil",
+    "deleteConfirmTitle": "Beceriyi sil",
+    "deleteConfirmBody": "Eklenen üyeler bu beceriyi anında kaybedeceklerdir. Bu geri alınamaz.",
+    "confirm": "Sil"
   },
   "conflict": {
-    "title": "Duplicate skill name",
-    "body": "A skill with the same name already exists. Choose how to proceed.",
-    "rename": "Keep both",
-    "overwrite": "Overwrite existing"
+    "title": "Yinelenen beceri adı",
+    "body": "Aynı ada sahip bir beceri zaten mevcut. Nasıl devam edeceğinizi seçin.",
+    "rename": "İkisini de sakla",
+    "overwrite": "Mevcut olanın üzerine yaz"
   },
   "errors": {
-    "importFailed": "Import failed: {{message}}",
-    "missingPath": "No skill package selected"
+    "importFailed": "İçe aktarma başarısız oldu: {{message}}",
+    "missingPath": "Beceri paketi seçilmedi"
   }
 }

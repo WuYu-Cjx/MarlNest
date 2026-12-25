@@ -1,43 +1,43 @@
 {
   "appName": "Marl Nest",
   "actions": {
-    "close": "Close",
-    "cancel": "Cancel",
-    "confirm": "Confirm",
-    "save": "Save"
+    "close": "ปิด",
+    "cancel": "ยกเลิก",
+    "confirm": "ยืนยัน",
+    "save": "บันทึก"
   },
   "page": {
-    "placeholderTitle": "Module in progress",
-    "placeholderDescription": "\"{{module}}\" will be available in a later phase. This is a placeholder page."
+    "placeholderTitle": "โมดูลกำลังดำเนินการ",
+    "placeholderDescription": "\"{{module}}\" จะมีให้ใช้งานในระยะต่อไป นี่คือหน้าตัวแทน"
   },
   "appearance": {
-    "title": "Appearance",
-    "themeTitle": "Theme",
-    "fontTitle": "Text Size",
+    "title": "รูปลักษณ์",
+    "themeTitle": "ธีม",
+    "fontTitle": "ขนาดตัวอักษร",
     "theme": {
-      "light": "Light",
-      "dark": "Dark",
-      "system": "System"
+      "light": "สว่าง",
+      "dark": "มืด",
+      "system": "ระบบ"
     },
     "font": {
-      "sm": "Small",
-      "md": "Default",
-      "lg": "Large",
-      "xl": "Extra Large"
+      "sm": "เล็ก",
+      "md": "ค่าเริ่มต้น",
+      "lg": "ใหญ่",
+      "xl": "ใหญ่มาก"
     }
   },
   "errors": {
-    "requestFailed": "Request failed"
+    "requestFailed": "การร้องขอไม่สำเร็จ"
   },
-  "devPreview": "Component preview",
+  "devPreview": "ตัวอย่างส่วนประกอบ",
   "window": {
-    "minimize": "Minimize",
-    "maximize": "Maximize",
-    "restore": "Restore",
-    "close": "Close"
+    "minimize": "ย่อ",
+    "maximize": "ขยาย",
+    "restore": "คืนค่า",
+    "close": "ปิด"
   },
   "firstRun": {
     "title": "เลือกภาษาของคุณ",
-    "hint": "มีผลทันที เปลี่ยนได้ทุกเมื่อในการตั้งค่า"
+    "hint": "มีผลทันที คุณสามารถเปลี่ยนได้ทุกเมื่อในการตั้งค่า"
   }
 }

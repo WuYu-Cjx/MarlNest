@@ -1,59 +1,59 @@
 {
-  "title": "About",
-  "subtitle": "Version, runtime, keyboard shortcuts and licenses.",
-  "version": "Version {{version}}",
+  "title": "حول",
+  "subtitle": "الإصدار، وقت التشغيل، اختصارات لوحة المفاتيح والتراخيص.",
+  "version": "الإصدار {{version}}",
   "runtime": {
-    "title": "Runtime",
-    "electron": "Electron",
-    "chromium": "Chromium",
+    "title": "وقت التشغيل",
+    "electron": "إلكترون",
+    "chromium": "كروميوم",
     "node": "Node.js",
-    "platform": "Platform",
-    "dataDir": "Data folder",
-    "openDataDir": "Open data folder",
-    "openLogsDir": "Open logs folder"
+    "platform": "النظام الأساسي",
+    "dataDir": "مجلد البيانات",
+    "openDataDir": "افتح مجلد البيانات",
+    "openLogsDir": "افتح مجلد السجلات"
   },
   "shortcuts": {
-    "title": "Keyboard shortcuts",
-    "description": "Every shortcut is listed below. Entries marked Coming soon take effect in a later version.",
-    "openSheet": "Open shortcut cheat sheet (Ctrl + /)",
+    "title": "اختصارات لوحة المفاتيح",
+    "description": "كل اختصار مدرج أدناه. الإدخالات الموسومة بـ \"قريبًا\" ستصبح فعالة في إصدار لاحق.",
+    "openSheet": "افتح ورقة الغش للاختصارات (Ctrl /)",
     "scopes": {
-      "global": "Global",
-      "chat": "Chat",
-      "team": "Team",
-      "hint": "Help"
+      "global": "عام",
+      "chat": "الدردشة",
+      "team": "الفريق",
+      "hint": "مساعدة"
     },
     "status": {
-      "unimplemented": "Coming soon"
+      "unimplemented": "قريبًا"
     },
     "actions": {
-      "nav": "Switch to Dashboard / Solo Chat / Team Rooms / Tasks / Members & Roles / Model Providers / Skills / Floating Window / Settings",
-      "settings": "Open settings",
-      "about": "Open about (shortcut table)",
-      "toggleSidebar": "Collapse / expand sidebar",
-      "toggleFloating": "Show / hide floating window",
-      "toggleTheme": "Quick switch between day and night theme",
-      "quickSwitch": "Quick switch conversations",
-      "send": "Send message",
-      "newline": "Insert line break",
-      "pauseResume": "Pause / resume the current task",
-      "cancelRun": "Cancel the current task",
-      "newChat": "New solo chat",
-      "newTeam": "New team room",
-      "newTask": "New task",
-      "summarizeNow": "End this round now and let the secretary summarize",
-      "shortcutSheet": "Open / close shortcut cheat sheet"
+      "nav": "التبديل إلى لوحة التحكم / الدردشة الفردية / غرف الفريق / المهام / الأعضاء والأدوار / مزودي النماذج / المهارات / النافذة العائمة / الإعدادات",
+      "settings": "افتح الإعدادات",
+      "about": "افتح عن البرنامج (جدول الاختصارات)",
+      "toggleSidebar": "طي / توسيع الشريط الجانبي",
+      "toggleFloating": "إظهار / إخفاء النافذة العائمة",
+      "toggleTheme": "التبديل السريع بين وضع النهار والليل",
+      "quickSwitch": "التبديل السريع بين المحادثات",
+      "send": "إرسال رسالة",
+      "newline": "إدراج فاصل سطر",
+      "pauseResume": "إيقاف مؤقت / استئناف المهمة الحالية",
+      "cancelRun": "إلغاء المهمة الحالية",
+      "newChat": "دردشة فردية جديدة",
+      "newTeam": "غرفة فريق جديدة",
+      "newTask": "مهمة جديدة",
+      "summarizeNow": "انهِ هذه الجولة الآن ودع السكرتير يلخص",
+      "shortcutSheet": "فتح / غلق قائمة الاختصارات"
     }
   },
   "shortcutSheet": {
-    "open": "Shortcut cheat sheet",
-    "title": "Keyboard shortcuts",
-    "description": "Press Esc or Ctrl + / again to close."
+    "open": "قائمة الاختصارات",
+    "title": "اختصارات لوحة المفاتيح",
+    "description": "اضغط على Esc أو Ctrl / مرة أخرى للإغلاق."
   },
   "license": {
-    "title": "License and third-party components",
-    "body": "Marl Nest Community Edition is open source under AGPL-3.0-only; the Enterprise Edition is offered under a separate commercial license. The interface and features use open-source components such as Electron, React, better-sqlite3, i18next, lucide-react and Tailwind CSS, each under its original license.",
-    "electron": "Visit the Electron website"
+    "title": "الرخصة والمكونات من طرف ثالث",
+    "body": "Marl Nest نسخة المجتمع مفتوحة المصدر بموجب AGPL-3.0-only؛ النسخة المؤسسية تقدم برخصة تجارية منفصلة. الواجهة والميزات تستخدم مكونات مفتوحة المصدر مثل Electron، React، better-sqlite3، i18next، lucide-react و Tailwind CSS، كل منها بموجب ترخيصه الأصلي.",
+    "electron": "زر موقع Electron"
   },
-  "openFailed": "Could not open the link",
-  "openDirFailed": "Could not open the folder"
+  "openFailed": "تعذر فتح الرابط",
+  "openDirFailed": "تعذر فتح المجلد"
 }

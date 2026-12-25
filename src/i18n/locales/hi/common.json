@@ -1,43 +1,43 @@
 {
   "appName": "Marl Nest",
   "actions": {
-    "close": "Close",
-    "cancel": "Cancel",
-    "confirm": "Confirm",
-    "save": "Save"
+    "close": "बंद करें",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "save": "सहेजें"
   },
   "page": {
-    "placeholderTitle": "Module in progress",
-    "placeholderDescription": "\"{{module}}\" will be available in a later phase. This is a placeholder page."
+    "placeholderTitle": "मॉड्यूल प्रगति पर है",
+    "placeholderDescription": "{{module}} बाद के चरण में उपलब्ध होगा। यह एक प्लेसहोल्डर पृष्ठ है।"
   },
   "appearance": {
-    "title": "Appearance",
-    "themeTitle": "Theme",
-    "fontTitle": "Text Size",
+    "title": "दिखावट",
+    "themeTitle": "थीम",
+    "fontTitle": "टेक्स्ट का आकार",
     "theme": {
-      "light": "Light",
-      "dark": "Dark",
-      "system": "System"
+      "light": "हल्की",
+      "dark": "गहरी",
+      "system": "सिस्टम"
     },
     "font": {
-      "sm": "Small",
-      "md": "Default",
-      "lg": "Large",
-      "xl": "Extra Large"
+      "sm": "छोटा",
+      "md": "डिफ़ॉल्ट",
+      "lg": "बड़ा",
+      "xl": "बहुत बड़ा"
     }
   },
   "errors": {
-    "requestFailed": "Request failed"
+    "requestFailed": "अनुरोध असफल हुआ"
   },
-  "devPreview": "Component preview",
+  "devPreview": "घटक पूर्वावलोकन",
   "window": {
-    "minimize": "Minimize",
-    "maximize": "Maximize",
-    "restore": "Restore",
-    "close": "Close"
+    "minimize": "최소화 करना",
+    "maximize": "अधिकतम करना",
+    "restore": "पुनर्स्थापित करें",
+    "close": "बंद करें"
   },
   "firstRun": {
     "title": "अपनी भाषा चुनें",
-    "hint": "चुनते ही लागू हो जाती है। आप इसे बाद में सेटिंग्स में बदल सकते हैं।"
+    "hint": "तुरंत लागू होता है। आप इसे कभी भी सेटिंग्स में बदल सकते हैं।"
   }
 }

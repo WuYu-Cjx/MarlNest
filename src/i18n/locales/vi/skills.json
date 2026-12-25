@@ -1,52 +1,52 @@
 {
-  "title": "Skills",
-  "subtitle": "Built-in skills are ready to use; imported skills require risk acknowledgement and manual enablement.",
-  "import": "Import skill",
-  "importHint": "Accepts .zip, .skill or a folder. Imported skills stay disabled.",
-  "builtin": "Built-in",
-  "imported": "Imported",
-  "unreviewed": "Imported skill · content unreviewed",
-  "enabled": "Enabled",
-  "disabled": "Disabled",
-  "attachedCount": "Attached to {{count}} members",
-  "files": "{{count}} files",
-  "openDetail": "View details",
+  "title": "Kỹ năng",
+  "subtitle": "Kỹ năng tích hợp sẵn có thể sử dụng ngay; kỹ năng nhập khẩu yêu cầu thừa nhận rủi ro và bật thủ công.",
+  "import": "Nhập kỹ năng",
+  "importHint": "Chấp nhận .zip, .skill hoặc một thư mục. Kỹ năng nhập khẩu sẽ vẫn bị vô hiệu hóa.",
+  "builtin": "Tích hợp sẵn",
+  "imported": "Đã nhập",
+  "unreviewed": "Kỹ năng đã nhập · nội dung chưa được xem xét",
+  "enabled": "Đã bật",
+  "disabled": "Đã tắt",
+  "attachedCount": "Được gắn với {{count}} thành viên",
+  "files": "{{count}} tệp",
+  "openDetail": "Xem chi tiết",
   "risk": {
-    "title": "Import risk acknowledgement",
-    "intro": "This package comes from outside Marl Nest. Confirm the following before continuing.",
+    "title": "Thừa nhận rủi ro khi nhập",
+    "intro": "Gói này đến từ nguồn bên ngoài Marl Nest. Xác nhận những điều sau trước khi tiếp tục.",
     "points": [
-      "Skill content is not executed, but the model may read it as reference text.",
-      "Skills may contain incorrect, outdated or biased instructions.",
-      "Script files are displayed only and are never executed by Marl Nest.",
-      "Imported skills stay disabled until you attach them to a member and enable them.",
-      "Do not import packages from unknown sources or containing sensitive information."
+      "Nội dung kỹ năng sẽ không được thực thi, nhưng mô hình có thể đọc nó như văn bản tham khảo.",
+      "Kỹ năng có thể chứa hướng dẫn không chính xác, lỗi thời hoặc thiên lệch.",
+      "Các tệp kịch bản chỉ được hiển thị và không bao giờ được Marl Nest thực thi.",
+      "Kỹ năng nhập khẩu vẫn bị vô hiệu hóa cho đến khi bạn gắn chúng vào một thành viên và bật.",
+      "Không nhập các gói từ các nguồn không xác định hoặc chứa thông tin nhạy cảm."
     ],
-    "checkbox": "I understand and accept these risks",
-    "continue": "Continue import",
-    "cancel": "Cancel"
+    "checkbox": "Tôi hiểu và chấp nhận những rủi ro này",
+    "continue": "Tiếp tục nhập",
+    "cancel": "Hủy"
   },
-  "importDone": "Skill imported and currently disabled.",
+  "importDone": "Kỹ năng đã được nhập và hiện đang bị tắt.",
   "detail": {
-    "title": "Skill details",
-    "body": "SKILL.md body",
-    "files": "Files",
-    "scriptsNotRun": "Not executed",
-    "members": "Attached members",
-    "enable": "Enable skill",
-    "disable": "Disable skill",
-    "delete": "Delete skill",
-    "deleteConfirmTitle": "Delete skill",
-    "deleteConfirmBody": "Attached members will lose this skill immediately. This cannot be undone.",
-    "confirm": "Delete"
+    "title": "Chi tiết kỹ năng",
+    "body": "Nội dung SKILL.md",
+    "files": "Tệp",
+    "scriptsNotRun": "Chưa thực thi",
+    "members": "Thành viên được gắn",
+    "enable": "Bật kỹ năng",
+    "disable": "Tắt kỹ năng",
+    "delete": "Xóa kỹ năng",
+    "deleteConfirmTitle": "Xóa kỹ năng",
+    "deleteConfirmBody": "Các thành viên được gắn sẽ mất kỹ năng này ngay lập tức. Điều này không thể hoàn tác.",
+    "confirm": "Xóa"
   },
   "conflict": {
-    "title": "Duplicate skill name",
-    "body": "A skill with the same name already exists. Choose how to proceed.",
-    "rename": "Keep both",
-    "overwrite": "Overwrite existing"
+    "title": "Trùng tên kỹ năng",
+    "body": "Đã có một kỹ năng cùng tên tồn tại. Chọn cách tiếp tục.",
+    "rename": "Giữ cả hai",
+    "overwrite": "Ghi đè lên kỹ năng hiện có"
   },
   "errors": {
-    "importFailed": "Import failed: {{message}}",
-    "missingPath": "No skill package selected"
+    "importFailed": "Nhập thất bại: {{message}}",
+    "missingPath": "Chưa chọn gói kỹ năng"
   }
 }

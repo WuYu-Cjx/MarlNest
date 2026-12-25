@@ -1,52 +1,52 @@
 {
-  "title": "Skills",
-  "subtitle": "Built-in skills are ready to use; imported skills require risk acknowledgement and manual enablement.",
-  "import": "Import skill",
-  "importHint": "Accepts .zip, .skill or a folder. Imported skills stay disabled.",
-  "builtin": "Built-in",
-  "imported": "Imported",
-  "unreviewed": "Imported skill · content unreviewed",
-  "enabled": "Enabled",
-  "disabled": "Disabled",
-  "attachedCount": "Attached to {{count}} members",
-  "files": "{{count}} files",
-  "openDetail": "View details",
+  "title": "Навыки",
+  "subtitle": "Встроенные навыки готовы к использованию; импортированные навыки требуют подтверждения риска и ручного включения.",
+  "import": "Импортировать навык",
+  "importHint": "Поддерживаются файлы .zip, .skill или папка. Импортированные навыки остаются отключенными.",
+  "builtin": "Встроенные",
+  "imported": "Импортированные",
+  "unreviewed": "Импортированный навык · содержание не проверено",
+  "enabled": "Включено",
+  "disabled": "Отключено",
+  "attachedCount": "Прикреплено к {{count}} участникам",
+  "files": "{{count}} файлов",
+  "openDetail": "Просмотреть детали",
   "risk": {
-    "title": "Import risk acknowledgement",
-    "intro": "This package comes from outside Marl Nest. Confirm the following before continuing.",
+    "title": "Подтверждение риска импорта",
+    "intro": "Этот пакет поступает извне Marl Nest. Подтвердите следующее перед продолжением.",
     "points": [
-      "Skill content is not executed, but the model may read it as reference text.",
-      "Skills may contain incorrect, outdated or biased instructions.",
-      "Script files are displayed only and are never executed by Marl Nest.",
-      "Imported skills stay disabled until you attach them to a member and enable them.",
-      "Do not import packages from unknown sources or containing sensitive information."
+      "Содержимое навыка не выполняется, но модель может использовать его как справочный текст.",
+      "Навыки могут содержать неправильные, устаревшие или предвзятые инструкции.",
+      "Скриптовые файлы отображаются только для просмотра и никогда не выполняются Marl Nest.",
+      "Импортированные навыки остаются отключенными, пока вы не прикрепите их к участнику и не включите.",
+      "Не импортируйте пакеты из неизвестных источников или содержащие конфиденциальную информацию."
     ],
-    "checkbox": "I understand and accept these risks",
-    "continue": "Continue import",
-    "cancel": "Cancel"
+    "checkbox": "Я понимаю и принимаю эти риски",
+    "continue": "Продолжить импорт",
+    "cancel": "Отмена"
   },
-  "importDone": "Skill imported and currently disabled.",
+  "importDone": "Навык импортирован и в настоящее время отключен.",
   "detail": {
-    "title": "Skill details",
-    "body": "SKILL.md body",
-    "files": "Files",
-    "scriptsNotRun": "Not executed",
-    "members": "Attached members",
-    "enable": "Enable skill",
-    "disable": "Disable skill",
-    "delete": "Delete skill",
-    "deleteConfirmTitle": "Delete skill",
-    "deleteConfirmBody": "Attached members will lose this skill immediately. This cannot be undone.",
-    "confirm": "Delete"
+    "title": "Детали навыка",
+    "body": "Содержимое SKILL.md",
+    "files": "Файлы",
+    "scriptsNotRun": "Не выполняется",
+    "members": "Прикрепленные участники",
+    "enable": "Включить навык",
+    "disable": "Отключить навык",
+    "delete": "Удалить навык",
+    "deleteConfirmTitle": "Удалить навык",
+    "deleteConfirmBody": "Присоединённые участники немедленно потеряют этот навык. Это невозможно отменить.",
+    "confirm": "Удалить"
   },
   "conflict": {
-    "title": "Duplicate skill name",
-    "body": "A skill with the same name already exists. Choose how to proceed.",
-    "rename": "Keep both",
-    "overwrite": "Overwrite existing"
+    "title": "Дублирующее имя навыка",
+    "body": "Навык с таким именем уже существует. Выберите, как действовать.",
+    "rename": "Сохранить оба",
+    "overwrite": "Перезаписать существующий"
   },
   "errors": {
-    "importFailed": "Import failed: {{message}}",
-    "missingPath": "No skill package selected"
+    "importFailed": "Ошибка импорта: {{message}}",
+    "missingPath": "Пакет навыков не выбран"
   }
 }

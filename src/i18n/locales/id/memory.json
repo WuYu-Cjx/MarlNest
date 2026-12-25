@@ -1,76 +1,76 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "Memori karyawan",
+  "dialogTitle": "{{name}} · Memori karyawan",
+  "description": "Memori milik anggota ini, dibagikan di seluruh obrolan langsung dan semua grup, dan hanya menangkap apa yang dikatakan pengguna serta fakta, preferensi, dan instruksi yang diturunkan.",
+  "irreversibleHint": "Memori tetap di perangkat ini; menghapus atau membersihkannya tidak bisa dibatalkan dan mereka tidak dihapus bersama dengan riwayat obrolan.",
+  "count": "{{count}} memori",
+  "loading": "Memuat…",
+  "empty": "Belum ada memori. Tambahkan satu di bawah, atau beri tahu anggota \"ingat…\" di obrolan grup.",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "Tambahkan memori secara manual",
+    "contentLabel": "Isi memori",
+    "contentPlaceholder": "mis. Pengguna lebih suka jawaban bahasa Mandarin yang singkat",
+    "kindLabel": "Jenis",
+    "submit": "Tambahkan memori",
+    "submitting": "Menambahkan…",
+    "emptyError": "Masukkan isi memori.",
+    "tooLongError": "Isi memori harus maksimal 200 karakter."
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "Fakta",
+    "preference": "Preferensi",
+    "instruction": "Instruksi"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
-    "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "pinned": "Disematkan",
+    "superseded": "Digantikan",
+    "usedTimes": "Digunakan {{count}} kali",
+    "updatedAt": "Diperbarui {{time}}",
+    "source": "Pesan sumber",
+    "noSource": "Ditambahkan secara manual",
+    "sourceMissing": "Pesan sumber dihapus",
+    "pin": "Sematkan",
+    "unpin": "Lepas sematan",
+    "edit": "Sunting",
+    "delete": "Hapus",
+    "save": "Simpan",
+    "cancel": "Batal"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "Tutup",
+    "clearAll": "Hapus semua memori"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "Hapus semua memori dari \"{{name}}\"?",
+    "description": "Ini akan menghapus setiap memori karyawan tentang anggota ini (termasuk entri yang disematkan dan digantikan) dan tidak dapat dibatalkan; riwayat obrolan tetap tidak terganggu.",
+    "confirm": "Hapus semua memori",
+    "cleared": "Semua memori anggota ini telah dihapus"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "Memori diperbarui",
+    "removed": "Memori dihapus",
+    "pinned": "Disematkan",
+    "unpinned": "Tidak disematkan",
+    "added": "Memori ditambahkan"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "Gagal memuat memori",
+    "notFound": "Memori atau anggota tidak ditemukan.",
+    "empty": "Konten memori tidak boleh kosong.",
+    "tooLong": "Konten memori maksimal 200 karakter.",
+    "control": "Konten memori mengandung karakter kontrol yang tidak diizinkan.",
+    "invalidKind": "Jenis memori tidak valid.",
+    "failed": "Aksi gagal: {{message}}"
   },
   "page": {
-    "subtitle": "Review and manage memories per member — edit, pin or delete them directly.",
-    "memberLabel": "Member",
-    "searchPlaceholder": "Search memory content…",
-    "filterKind": "Kind filter",
-    "allKinds": "All kinds",
-    "showSuperseded": "Show superseded",
-    "noMembers": "No members yet. Add one under Members & Roles first.",
-    "filteredEmpty": "No memories match these filters.",
-    "addPinned": "Pin after adding"
+    "subtitle": "Tinjau dan kelola memori per anggota — sunting, sematkan, atau hapus langsung.",
+    "memberLabel": "Anggota",
+    "searchPlaceholder": "Cari konten memori…",
+    "filterKind": "Filter jenis",
+    "allKinds": "Semua jenis",
+    "showSuperseded": "Tampilkan yang digantikan",
+    "noMembers": "Belum ada anggota. Tambahkan satu di bawah Anggota & Peran terlebih dahulu.",
+    "filteredEmpty": "Tidak ada memori yang cocok dengan filter ini.",
+    "addPinned": "Sematkan setelah ditambahkan"
   }
 }

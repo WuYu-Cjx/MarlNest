@@ -1,66 +1,66 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "従業員メモリー",
+  "dialogTitle": "{{name}} · 従業員メモリー",
+  "description": "メモリーはこのメンバーに属し、直接チャットやすべてのグループで共有され、ユーザーが言ったことに加え、導出された事実、好み、指示を記録します。",
+  "irreversibleHint": "メモリーはこのデバイスに保存されます。削除やクリアは元に戻せず、チャット履歴と一緒に削除されることはありません。",
+  "count": "{{count}} メモリー",
+  "loading": "読み込み中…",
+  "empty": "まだメモリーはありません。下に追加するか、グループチャットでメンバーに「覚えていて…」と言ってください。",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "メモリーを手動で追加",
+    "contentLabel": "メモリー内容",
+    "contentPlaceholder": "例：ユーザーは簡潔な中国語の回答を好む",
+    "kindLabel": "種類",
+    "submit": "メモリーを追加",
+    "submitting": "追加中…",
+    "emptyError": "メモリー内容を入力してください。",
+    "tooLongError": "メモリー内容は最大200文字までです。"
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "事実",
+    "preference": "好み",
+    "instruction": "指示"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
-    "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "pinned": "固定済み",
+    "superseded": "上書き済み",
+    "usedTimes": "使用回数 {{count}}",
+    "updatedAt": "更新 {{time}}",
+    "source": "元のメッセージ",
+    "noSource": "手動で追加",
+    "sourceMissing": "元のメッセージ削除済み",
+    "pin": "固定",
+    "unpin": "固定解除",
+    "edit": "編集",
+    "delete": "削除",
+    "save": "保存",
+    "cancel": "キャンセル"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "閉じる",
+    "clearAll": "全ての記憶を消去"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "「{{name}}」の全ての記憶を消去しますか？",
+    "description": "これにより、このメンバーに関する全ての従業員の記憶（固定済みおよび置き換え済みの記録を含む）が削除され、元に戻すことはできません。チャット履歴はそのまま残ります。",
+    "confirm": "全ての記憶を消去",
+    "cleared": "このメンバーの全ての記憶を消去しました"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "記憶を更新しました",
+    "removed": "記憶を削除しました",
+    "pinned": "固定済み",
+    "unpinned": "固定解除",
+    "added": "記憶を追加しました"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "記憶の読み込みに失敗しました",
+    "notFound": "記憶またはメンバーが見つかりません。",
+    "empty": "記憶の内容は空にできません。",
+    "tooLong": "記憶の内容は最大200文字でなければなりません。",
+    "control": "記憶の内容に許可されていない制御文字が含まれています。",
+    "invalidKind": "無効な記憶の種類です。",
+    "failed": "操作に失敗しました: {{message}}"
   },
   "page": {
     "subtitle": "メンバーごとの記憶を確認・管理できます。編集、固定、削除が直接行えます。",

@@ -1,184 +1,184 @@
 {
-  "title": "Settings",
-  "description": "General settings. Changes take effect immediately and are saved automatically.",
+  "title": "الإعدادات",
+  "description": "الإعدادات العامة. يتم تطبيق التغييرات على الفور ويتم حفظها تلقائيًا.",
   "section": {
-    "appearance": "Appearance",
-    "link": "Links",
-    "startup": "Startup",
-    "window": "Window",
-    "cost": "Cost",
-    "attachments": "Attachments",
-    "data": "Data",
-    "memory": "Employee memory"
+    "appearance": "المظهر",
+    "link": "الروابط",
+    "startup": "البدء",
+    "window": "النافذة",
+    "cost": "التكلفة",
+    "attachments": "المرفقات",
+    "data": "البيانات",
+    "memory": "ذاكرة الموظف"
   },
   "appearance": {
     "theme": {
-      "label": "Theme",
-      "description": "Day is pure white, night is pure black, or follow the system. Night is the default."
+      "label": "الموضوع",
+      "description": "اليوم لون أبيض نقي، الليل لون أسود نقي، أو اتبع النظام. الليل هو الإعداد الافتراضي."
     },
     "fontScale": {
-      "label": "Text size",
-      "description": "Scales text across the whole interface; code and chart ticks follow."
+      "label": "حجم النص",
+      "description": "يغير حجم النص في كامل الواجهة؛ التعليمات البرمجية وعلامات المخطط تتبع."
     },
     "language": {
-      "label": "Interface language",
-      "description": "Switches the entire interface to the selected language immediately."
+      "label": "لغة الواجهة",
+      "description": "تبديل كامل واجهة المستخدم إلى اللغة المحددة على الفور."
     }
   },
   "link": {
     "browser": {
-      "label": "Open external links with",
-      "description": "Which browser opens links. Only browsers installed on this computer are listed; keep the default to use your system browser."
+      "label": "فتح الروابط الخارجية باستخدام",
+      "description": "أي متصفح يفتح الروابط. يتم سرد المتصفحات المثبتة فقط على هذا الكمبيوتر؛ احتفظ بالإعداد الافتراضي لاستخدام متصفح النظام."
     },
-    "system": "System default browser",
-    "missing": "The previously selected browser is no longer detected on this computer. Links currently fall back to the system default browser.",
-    "none": "No other installed browsers were detected. Only the system default browser is available.",
-    "refresh": "Detect again",
-    "refreshed": "Installed browsers detected again",
-    "loadFailed": "Could not detect installed browsers. Only the system default browser is available."
+    "system": "متصفح النظام الافتراضي",
+    "missing": "المتصفح الذي تم اختياره سابقًا لم يتم اكتشافه بعد الآن على هذا الكمبيوتر. الروابط حاليًا تعود إلى متصفح النظام الافتراضي.",
+    "none": "لم يتم اكتشاف أي متصفحات أخرى مثبتة. متصفح النظام الافتراضي فقط متاح.",
+    "refresh": "الكشف مرة أخرى",
+    "refreshed": "تم اكتشاف المتصفحات المثبتة مرة أخرى",
+    "loadFailed": "تعذر اكتشاف المتصفحات المثبتة. متصفح النظام الافتراضي فقط متاح."
   },
   "startup": {
     "autoStart": {
-      "label": "Launch at startup",
-      "description": "Start Marl Nest automatically when you sign in. Off by default."
+      "label": "البدء عند التشغيل",
+      "description": "ابدأ Marl Nest تلقائيًا عند تسجيل الدخول. إيقاف بشكل افتراضي."
     },
-    "onToast": "Launch at startup turned on",
-    "offToast": "Launch at startup turned off"
+    "onToast": "تم تشغيل البدء عند التشغيل",
+    "offToast": "تم إيقاف البدء عند التشغيل"
   },
   "window": {
     "closeBehavior": {
-      "label": "When the close button is clicked",
-      "description": "Default quits the app. When hiding to the tray, the close button only hides the main window; quit from the tray menu."
+      "label": "عند النقر على زر الإغلاق",
+      "description": "الإعداد الافتراضي يُغلق التطبيق. عند الإخفاء إلى العلبة، يقوم زر الإغلاق فقط بإخفاء النافذة الرئيسية؛ الإغلاق يتم من قائمة العلبة."
     },
-    "quit": "Quit the app",
-    "tray": "Hide to tray"
+    "quit": "الخروج من التطبيق",
+    "tray": "إخفاء في الدرج"
   },
   "cost": {
     "currency": {
-      "label": "Display currency",
-      "description": "Amounts on the dashboard and usage views are shown in this currency; raw USD values are kept in the data."
+      "label": "عرض العملة",
+      "description": "المبالغ في لوحة المعلومات وعرض الاستخدام تُعرض بهذه العملة؛ القيم الأولية بالدولار الأمريكي محفوظة في البيانات."
     },
     "fxRate": {
-      "label": "Exchange rate (1 USD equals)",
-      "description": "Used to convert amounts when the display currency is not USD."
+      "label": "سعر الصرف (1 دولار أمريكي يساوي)",
+      "description": "يُستخدم لتحويل المبالغ عندما لا تكون العملة المعروضة بالدولار الأمريكي."
     },
     "dailyBudget": {
-      "label": "Daily budget",
-      "description": "Warn on the dashboard when today's cost exceeds this value. 0 means no limit."
+      "label": "الميزانية اليومية",
+      "description": "التحذير في لوحة المعلومات عندما يتجاوز تكلفة اليوم هذه القيمة. 0 يعني لا حد."
     },
     "concurrency": {
-      "label": "Concurrency limit",
-      "description": "Model requests running at the same time within one room, 1 to 10, default 3."
+      "label": "حد التزامن",
+      "description": "طلبات النموذج التي تعمل في نفس الوقت داخل غرفة واحدة، من 1 إلى 10، الافتراضي 3."
     },
     "timeout": {
-      "label": "Member timeout (seconds)",
-      "description": "A member that produces no output for this long is timed out, 10 to 600 seconds, default 120."
+      "label": "مهلة العضو (بالثواني)",
+      "description": "عضو لا ينتج أي مخرجات لهذه المدة يتم توقيفه تلقائيًا، من 10 إلى 600 ثانية، الافتراضي 120."
     },
     "limit": {
-      "label": "Usage limit",
-      "description": "Caps total token usage. Off by default (unlimited). When on, reaching 90% warns and asks for confirmation before a new task; reaching 95% stops and requires manual confirmation to continue.",
-      "value": "Limit (tokens)",
-      "valuePlaceholder": "e.g. 1000000",
-      "period": "Period",
-      "periodDay": "Daily",
-      "periodMonth": "Monthly",
-      "periodTotal": "Total",
-      "quick": "Quick fill",
-      "enabledToast": "Usage limit turned on",
-      "disabledToast": "Usage limit turned off; now unlimited"
+      "label": "حد الاستخدام",
+      "description": "يحدد الحد الأقصى لاستخدام الرموز الإجمالية. مغلق افتراضيًا (غير محدود). عند تفعيله، الوصول إلى 90% يرسل تحذيرًا ويطلب تأكيدًا قبل مهمة جديدة؛ الوصول إلى 95% يوقف ويطلب تأكيد يدوي للاستمرار.",
+      "value": "الحد (رموز)",
+      "valuePlaceholder": "مثال 1000000",
+      "period": "الفترة",
+      "periodDay": "يومي",
+      "periodMonth": "شهري",
+      "periodTotal": "إجمالي",
+      "quick": "ملء سريع",
+      "enabledToast": "تم تشغيل حد الاستخدام",
+      "disabledToast": "تم إيقاف حد الاستخدام؛ الآن غير محدود"
     },
-    "invalid": "Enter a number between {{min}} and {{max}}."
+    "invalid": "أدخل رقمًا بين {{min}} و {{max}}."
   },
   "attachments": {
-    "desc": "Per-file size and per-message count limits. Files over a limit are rejected with a notice.",
+    "desc": "حدود حجم كل ملف وعدد الرسائل لكل ملف. الملفات التي تتجاوز الحد تُرفض مع إشعار.",
     "imageMaxMb": {
-      "label": "Image size limit (MB)",
-      "description": "Images larger than this cannot be sent. Default 20."
+      "label": "حد حجم الصورة (ميغابايت)",
+      "description": "الصور الأكبر من هذا لا يمكن إرسالها. الافتراضي 20."
     },
     "videoMaxMb": {
-      "label": "Video size limit (MB)",
-      "description": "Videos larger than this cannot be sent. Default 200."
+      "label": "حد حجم الفيديو (ميغابايت)",
+      "description": "الفيديوهات الأكبر من هذا لا يمكن إرسالها. الافتراضي 200."
     },
     "fileMaxMb": {
-      "label": "Document size limit (MB)",
-      "description": "Size limit for pdf, docx, xlsx, pptx and other files. Default 100."
+      "label": "حد حجم المستند (ميغابايت)",
+      "description": "حد الحجم لملفات pdf, docx, xlsx, pptx وملفات أخرى. الافتراضي 100."
     },
     "maxImages": {
-      "label": "Images per message",
-      "description": "Maximum images in one message. Default 10."
+      "label": "الصور لكل رسالة",
+      "description": "أقصى عدد للصور في رسالة واحدة. الافتراضي 10."
     },
     "maxVideos": {
-      "label": "Videos per message",
-      "description": "Maximum videos in one message. Default 3."
+      "label": "الفيديوهات لكل رسالة",
+      "description": "أقصى عدد للفيديوهات في رسالة واحدة. الافتراضي 3."
     },
     "maxFiles": {
-      "label": "Documents per message",
-      "description": "Maximum documents in one message. Default 10."
+      "label": "الوثائق لكل رسالة",
+      "description": "أقصى عدد للوثائق في رسالة واحدة. الافتراضي 10."
     },
     "maxChars": {
-      "label": "Extracted text limit (characters)",
-      "description": "Maximum characters extracted from each document for the model; longer text is truncated and noted. Default 30000."
+      "label": "حد نصوص المستخرجة (حروف)",
+      "description": "أقصى عدد من الحروف المستخرجة من كل وثيقة للنموذج؛ النصوص الأطول يتم اقتطاعها ويتم الإشارة لذلك. الافتراضي 30000."
     }
   },
   "data": {
     "openDir": {
-      "label": "Open data folder",
-      "description": "All conversations, configuration and usage data are stored in this folder on this computer.",
-      "button": "Open folder",
-      "failed": "Could not open the data folder"
+      "label": "فتح مجلد البيانات",
+      "description": "جميع المحادثات، الإعدادات وبيانات الاستخدام مخزنة في هذا المجلد على هذا الكمبيوتر.",
+      "button": "فتح المجلد",
+      "failed": "تعذر فتح مجلد البيانات"
     },
     "export": {
-      "label": "Export backup",
-      "description": "Export the database and attachments as a backup file."
+      "label": "تصدير النسخ الاحتياطي",
+      "description": "تصدير قاعدة البيانات والمرفقات كملف نسخ احتياطي."
     },
     "clearChats": {
-      "label": "Clear chat history",
-      "description": "Clear chats by scope: all, by team room, or by model."
+      "label": "مسح سجل المحادثة",
+      "description": "مسح المحادثات حسب النطاق: الكل، حسب غرفة الفريق، أو حسب النموذج."
     },
     "resetAll": {
-      "label": "Reset all app data",
-      "description": "Reset all data, settings and keys."
+      "label": "إعادة تعيين جميع بيانات التطبيق",
+      "description": "إعادة تعيين جميع البيانات، الإعدادات والمفاتيح."
     },
-    "comingSoon": "Coming soon",
+    "comingSoon": "قريباً",
     "cleanup": {
-      "title": "Clear chat history",
-      "warning": "Proactive messages call the model and consume tokens. Deletion cannot be undone; export a backup first.",
-      "exportFirst": "Export backup first",
-      "exportDone": "Backup exported",
-      "exportCancelled": "Export cancelled",
-      "exportFailed": "Could not export backup",
-      "scopeLabel": "Clear scope",
-      "scopeAll": "All rooms",
-      "scopeRoom": "Team: {{name}}",
-      "scopeModel": "Model: {{name}}",
-      "rooms": "{{count}} rooms",
-      "messages": "{{count}} messages",
-      "attachments": "Attachments {{size}}",
-      "active": "Active, cannot clear",
-      "clearUsage": "Also clear usage statistics",
-      "clearMemory": "Also clear related member memories",
-      "acknowledge": "I understand this cannot be undone",
-      "confirm": "Confirm clear",
-      "confirmTitle": "Clear the selected chat history?",
-      "done": "Cleared {{rooms}} rooms and {{messages}} messages",
-      "skipped": "Skipped {{count}} active rooms",
-      "failed": "Could not clear history",
-      "loadFailed": "Could not load the cleanup preview",
-      "empty": "No rooms to clear."
+      "title": "مسح سجل المحادثة",
+      "warning": "الرسائل الاستباقية تستدعي النموذج وتستهلك الرموز. الحذف لا يمكن التراجع عنه؛ قم بتصدير نسخة احتياطية أولاً.",
+      "exportFirst": "تصدير نسخة احتياطية أولاً",
+      "exportDone": "تم تصدير النسخة الاحتياطية",
+      "exportCancelled": "تم إلغاء التصدير",
+      "exportFailed": "تعذر تصدير النسخة الاحتياطية",
+      "scopeLabel": "مسح النطاق",
+      "scopeAll": "جميع الغرف",
+      "scopeRoom": "الفريق: {{name}}",
+      "scopeModel": "النموذج: {{name}}",
+      "rooms": "{{count}} غرف",
+      "messages": "{{count}} رسائل",
+      "attachments": "المرفقات {{size}}",
+      "active": "نشط، لا يمكن المسح",
+      "clearUsage": "أيضًا مسح إحصاءات الاستخدام",
+      "clearMemory": "أيضًا مسح ذكريات الأعضاء المتعلقة",
+      "acknowledge": "أفهم أن هذا لا يمكن التراجع عنه",
+      "confirm": "تأكيد المسح",
+      "confirmTitle": "مسح سجل الدردشة المحدد؟",
+      "done": "تم مسح {{rooms}} غرفة و {{messages}} رسالة",
+      "skipped": "تم تخطي {{count}} غرف نشطة",
+      "failed": "تعذر مسح السجل",
+      "loadFailed": "تعذر تحميل معاينة التنظيف",
+      "empty": "لا توجد غرف للمسح."
     }
   },
   "memory": {
     "autoExtract": {
-      "label": "Automatically extract employee memories",
-      "description": "After each reply the member's model extracts up to 3 facts worth remembering (uses a few extra tokens). When off, only manual entries and explicit \"remember\" instructions are stored."
+      "label": "استخراج ذكريات الموظف تلقائيًا",
+      "description": "بعد كل رد، يستخرج نموذج العضو حتى 3 حقائق جديرة بالتذكر (يستخدم بعض الرموز الإضافية). عند الإيقاف، لا يتم تخزين سوى الإدخالات اليدوية والتعليمات الصريحة \"تذكر\"."
     },
     "topK": {
-      "label": "Max memories injected per request",
-      "description": "How many memory entries are included when building the prompt (pinned first, then keyword relevance and recent use). Default 20."
+      "label": "الحد الأقصى للذكريات المدرجة لكل طلب",
+      "description": "كم عدد إدخالات الذاكرة المدرجة عند بناء الموجه (المثبتة أولاً، ثم الصلة بالكلمات المفتاحية والاستخدام الأخير). الافتراضي 20."
     },
     "maxPerMember": {
-      "label": "Memory capacity per member",
-      "description": "Maximum entries kept per member; beyond this the least-recently-used unpinned entries are evicted. Default 200."
+      "label": "سعة الذاكرة لكل عضو",
+      "description": "الحد الأقصى للإدخالات المحفوظة لكل عضو؛ بعد هذا الحد، يتم إفراغ أقل الإدخالات استخدامًا وغير المثبتة. الافتراضي 200."
     }
   }
 }

@@ -1,66 +1,66 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "직원 메모리",
+  "dialogTitle": "{{name}} · 직원 메모리",
+  "description": "메모리는 이 구성원에게 속하며, 직접 채팅과 모든 그룹에서 공유되고, 사용자가 말한 내용과 관련 사실, 선호도, 지시 사항만 저장합니다.",
+  "irreversibleHint": "메모리는 이 장치에 저장됩니다; 삭제하거나 초기화하면 되돌릴 수 없으며 채팅 기록과 함께 제거되지 않습니다.",
+  "count": "{{count}} 개 메모리",
+  "loading": "불러오는 중…",
+  "empty": "아직 메모리가 없습니다. 아래에 추가하거나 그룹 채팅에서 구성원에게 \"기억해…\"라고 알려주세요.",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "메모리를 수동으로 추가하기",
+    "contentLabel": "메모리 내용",
+    "contentPlaceholder": "예: 사용자는 간결한 중국어 답변을 선호합니다",
+    "kindLabel": "종류",
+    "submit": "메모리 추가",
+    "submitting": "추가 중…",
+    "emptyError": "메모리 내용을 입력하세요.",
+    "tooLongError": "메모리 내용은 최대 200자여야 합니다."
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "사실",
+    "preference": "선호사항",
+    "instruction": "지시사항"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
-    "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "pinned": "고정됨",
+    "superseded": "대체됨",
+    "usedTimes": "사용 횟수 {{count}}",
+    "updatedAt": "업데이트 {{time}}",
+    "source": "출처 메시지",
+    "noSource": "수동으로 추가됨",
+    "sourceMissing": "출처 메시지 삭제됨",
+    "pin": "고정",
+    "unpin": "고정 해제",
+    "edit": "편집",
+    "delete": "삭제",
+    "save": "저장",
+    "cancel": "취소"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "닫기",
+    "clearAll": "모든 기억 삭제"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "\"{{name}}\"의 모든 기억을 삭제하시겠습니까?",
+    "description": "이 작업은 이 구성원에 대한 모든 직원 기억(고정 및 대체 항목 포함)을 삭제하며, 되돌릴 수 없습니다. 채팅 기록은 그대로 유지됩니다.",
+    "confirm": "모든 기억 삭제",
+    "cleared": "이 구성원의 모든 기억이 삭제되었습니다"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "기억 업데이트됨",
+    "removed": "기억 삭제됨",
+    "pinned": "고정됨",
+    "unpinned": "고정 해제됨",
+    "added": "기억 추가됨"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "기억 불러오기 실패",
+    "notFound": "기억 또는 구성원을 찾을 수 없습니다.",
+    "empty": "기억 내용은 비어 있을 수 없습니다.",
+    "tooLong": "기억 내용은 최대 200자여야 합니다.",
+    "control": "기억 내용에 허용되지 않는 제어 문자가 포함되어 있습니다.",
+    "invalidKind": "잘못된 기억 종류입니다.",
+    "failed": "작업 실패: {{message}}"
   },
   "page": {
     "subtitle": "구성원별 기억을 확인하고 관리하세요. 편집, 고정, 삭제가 가능합니다.",

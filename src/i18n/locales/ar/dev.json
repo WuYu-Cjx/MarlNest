@@ -1,144 +1,144 @@
 {
-  "subtitle": "S07 preview of every component state, for development acceptance only.",
+  "subtitle": "معاينة S07 لكل حالة من حالات المكون، للقبول التطويري فقط.",
   "typography": {
-    "section": "Typography",
-    "sample": "Multiple AI models. One team. One answer.",
-    "largeTitle": "Large Title",
-    "title1": "Title 1",
-    "title2": "Title 2",
-    "title3": "Title 3",
-    "headline": "Headline",
-    "body": "Body",
-    "callout": "Callout",
-    "subheadline": "Subheadline",
-    "footnote": "Footnote",
-    "caption": "Caption"
+    "section": "التيبوجرافيا",
+    "sample": "نماذج ذكية متعددة. فريق واحد. إجابة واحدة.",
+    "largeTitle": "عنوان كبير",
+    "title1": "العنوان 1",
+    "title2": "العنوان 2",
+    "title3": "العنوان 3",
+    "headline": "العنوان الرئيسي",
+    "body": "النص الأساسي",
+    "callout": "تنويه",
+    "subheadline": "العنوان الفرعي",
+    "footnote": "حاشية",
+    "caption": "التسمية التوضيحية"
   },
   "button": {
-    "section": "Button",
-    "prominent": "Prominent",
-    "glass": "Glass",
-    "plain": "Plain",
-    "destructive": "Destructive",
-    "loading": "Loading",
-    "disabled": "Disabled",
-    "icon": "Icon button",
-    "small": "Small",
-    "medium": "Medium",
-    "large": "Large"
+    "section": "زر",
+    "prominent": "بارز",
+    "glass": "زجاج",
+    "plain": "عادي",
+    "destructive": "مدمر",
+    "loading": "جارٍ التحميل",
+    "disabled": "معطل",
+    "icon": "زر أيقونة",
+    "small": "صغير",
+    "medium": "متوسط",
+    "large": "كبير"
   },
   "input": {
-    "section": "Input",
-    "label": "Model name",
-    "placeholder": "e.g. gpt-4o-mini",
-    "disabledPlaceholder": "Disabled",
-    "invalidLabel": "Invalid example",
+    "section": "إدخال",
+    "label": "اسم النموذج",
+    "placeholder": "على سبيل المثال gpt-4o-mini",
+    "disabledPlaceholder": "معطل",
+    "invalidLabel": "مثال غير صالح",
     "invalidPlaceholder": "deepseek-v3",
-    "hint": "Invalid value, please check and try again."
+    "hint": "قيمة غير صالحة، يرجى التحقق والمحاولة مرة أخرى."
   },
   "textarea": {
-    "section": "Textarea",
-    "label": "System prompt",
-    "placeholder": "Enter prompt content",
-    "disabledPlaceholder": "Disabled"
+    "section": "منطقة النص",
+    "label": "موجه النظام",
+    "placeholder": "أدخل محتوى الموجه",
+    "disabledPlaceholder": "معطل"
   },
   "select": {
-    "section": "Select",
-    "label": "Role",
-    "placeholder": "Select a role",
-    "frontend": "Frontend Engineer",
-    "backend": "Backend Engineer",
-    "designer": "UI Designer",
-    "disabled": "Disabled select",
-    "disabledOption": "Disabled option"
+    "section": "اختر",
+    "label": "الدور",
+    "placeholder": "اختر دورًا",
+    "frontend": "مهندس واجهة أمامية",
+    "backend": "مهندس خلفية",
+    "designer": "مصمم واجهة مستخدم",
+    "disabled": "اختيار معطل",
+    "disabledOption": "خيار معطل"
   },
   "switch": {
-    "section": "Switch",
-    "label": "Follow system theme",
-    "disabled": "Disabled switch"
+    "section": "تبديل",
+    "label": "اتباع سمة النظام",
+    "disabled": "مفتاح تبديل معطل"
   },
   "checkbox": {
-    "section": "Checkbox",
-    "label": "I understand the risk and still want to import",
-    "checked": "Checked by default",
-    "disabled": "Disabled",
-    "indeterminate": "Indeterminate"
+    "section": "مربع اختيار",
+    "label": "أنا أفهم المخاطر وما زلت أرغب في الاستيراد",
+    "checked": "محدد افتراضيًا",
+    "disabled": "معطل",
+    "indeterminate": "غير محدد"
   },
   "dialog": {
-    "section": "Dialog",
-    "open": "Open dialog",
-    "title": "Edit member",
-    "description": "Changes take effect after saving. Press Esc or click the overlay to close.",
-    "nameLabel": "Member name",
-    "namePlaceholder": "e.g. Lin",
-    "cancel": "Cancel",
-    "confirm": "Save changes"
+    "section": "حوار",
+    "open": "فتح الحوار",
+    "title": "تعديل العضو",
+    "description": "تسري التغييرات بعد الحفظ. اضغط Esc أو انقر على التراكب للإغلاق.",
+    "nameLabel": "اسم العضو",
+    "namePlaceholder": "مثال: لين",
+    "cancel": "إلغاء",
+    "confirm": "حفظ التغييرات"
   },
   "confirm": {
-    "section": "ConfirmDialog",
-    "open": "Open confirm dialog",
-    "title": "Delete this member?",
-    "description": "The member will be removed from the roster. Historical messages are kept.",
-    "cancel": "Cancel",
-    "confirm": "Delete"
+    "section": "تأكيد الحوار",
+    "open": "فتح مربع تأكيد",
+    "title": "حذف هذا العضو؟",
+    "description": "سيتم إزالة العضو من القائمة. تبقى الرسائل التاريخية.",
+    "cancel": "إلغاء",
+    "confirm": "حذف"
   },
   "toast": {
-    "section": "Toast",
-    "default": "Notice",
-    "success": "Saved successfully",
-    "error": "Operation failed",
-    "warning": "Usage limit approaching",
-    "body": "This is a sample notification."
+    "section": "تنبيه مؤقت",
+    "default": "إشعار",
+    "success": "تم الحفظ بنجاح",
+    "error": "فشلت العملية",
+    "warning": "الحد الأقصى للاستخدام يقترب",
+    "body": "هذه إشعار نموذجية."
   },
   "tooltip": {
-    "section": "Tooltip",
-    "trigger": "Hover for tooltip",
-    "content": "Additional information goes here"
+    "section": "تلميح",
+    "trigger": "مرّر للعرض التلميحي",
+    "content": "تذهب المعلومات الإضافية هنا"
   },
   "popover": {
-    "section": "Popover",
-    "trigger": "Open popover",
-    "title": "Popover title",
-    "body": "Put any content inside. Press Esc or click outside to close."
+    "section": "نافذة منبثقة",
+    "trigger": "فتح النافذة المنبثقة",
+    "title": "عنوان النافذة المنبثقة",
+    "body": "ضع أي محتوى بالداخل. اضغط Esc أو انقر خارجها للإغلاق."
   },
   "dropdown": {
-    "section": "Dropdown",
-    "trigger": "More actions",
-    "label": "Actions",
-    "edit": "Edit",
-    "duplicate": "Duplicate",
-    "disabled": "Unavailable",
-    "delete": "Delete"
+    "section": "قائمة منسدلة",
+    "trigger": "المزيد من الإجراءات",
+    "label": "إجراءات",
+    "edit": "تحرير",
+    "duplicate": "تكرار",
+    "disabled": "غير متاح",
+    "delete": "حذف"
   },
   "tabs": {
-    "section": "Tabs",
-    "overview": "Overview",
-    "members": "Members",
-    "usage": "Usage",
-    "overviewContent": "Overview panel content.",
-    "membersContent": "Members panel content.",
-    "usageContent": "Usage panel content."
+    "section": "علامات تبويب",
+    "overview": "نظرة عامة",
+    "members": "الأعضاء",
+    "usage": "الاستخدام",
+    "overviewContent": "محتوى لوحة النظرة العامة",
+    "membersContent": "محتوى لوحة الأعضاء.",
+    "usageContent": "محتوى لوحة الاستخدام."
   },
   "badge": {
-    "section": "Badge",
-    "default": "Default",
-    "secondary": "Secondary",
-    "outline": "Outline",
-    "success": "Success",
-    "warning": "Warning",
-    "destructive": "Danger"
+    "section": "شارة",
+    "default": "افتراضي",
+    "secondary": "ثانوي",
+    "outline": "المخطط",
+    "success": "نجاح",
+    "warning": "تحذير",
+    "destructive": "خطر"
   },
   "avatar": {
-    "section": "Avatar",
-    "note": "CJK names use the first character, Latin names the first letter, with colours from a fixed palette."
+    "section": "الصورة الرمزية",
+    "note": "تستخدم أسماء CJK الحرف الأول، وأسماء اللاتينية الحرف الأول، مع الألوان من لوحة ثابتة."
   },
   "empty": {
-    "section": "EmptyState",
-    "title": "No conversations yet",
-    "description": "Connect a model to start chatting with AI employees.",
-    "action": "New chat"
+    "section": "الحالة الفارغة",
+    "title": "لا توجد محادثات بعد",
+    "description": "قم بربط نموذج لبدء الدردشة مع موظفي الذكاء الاصطناعي.",
+    "action": "دردشة جديدة"
   },
   "skeleton": {
-    "section": "Skeleton"
+    "section": "هيكل عظمي"
   }
 }

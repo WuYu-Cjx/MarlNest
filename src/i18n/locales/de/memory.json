@@ -1,66 +1,66 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "Mitarbeitergedächtnis",
+  "dialogTitle": "{{name}} · Mitarbeitergedächtnis",
+  "description": "Erinnerungen gehören diesem Mitglied, werden in direkten Chats und allen Gruppen geteilt und erfassen nur das, was der Benutzer gesagt hat, sowie daraus abgeleitete Fakten, Vorlieben und Anweisungen.",
+  "irreversibleHint": "Erinnerungen bleiben auf diesem Gerät; Das Löschen oder Löschen kann nicht rückgängig gemacht werden und sie werden nicht zusammen mit dem Chatverlauf entfernt.",
+  "count": "{{count}} Erinnerungen",
+  "loading": "Laden…",
+  "empty": "Noch keine Erinnerungen. Fügen Sie unten eines hinzu oder sagen Sie dem Mitglied in einem Gruppenchat „Merken…“.",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "Fügen Sie einen Speicher manuell hinzu",
+    "contentLabel": "Speicherinhalte",
+    "contentPlaceholder": "z.B. Der Benutzer bevorzugt prägnante chinesische Antworten",
+    "kindLabel": "Freundlich",
+    "submit": "Speicher hinzufügen",
+    "submitting": "Hinzufügen…",
+    "emptyError": "Speicherinhalt eingeben.",
+    "tooLongError": "Der Speicherinhalt darf maximal 200 Zeichen lang sein."
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "Fakt",
+    "preference": "Präferenz",
+    "instruction": "Anleitung"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
+    "pinned": "Angepinnt",
+    "superseded": "Abgelöst",
+    "usedTimes": "{{count}} Mal verwendet",
+    "updatedAt": "Aktualisiert {{time}}",
+    "source": "Quellnachricht",
+    "noSource": "Manuell hinzugefügt",
+    "sourceMissing": "Quellnachricht gelöscht",
     "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "unpin": "Lösen",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "save": "Speichern",
+    "cancel": "Abbrechen"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "Schließen",
+    "clearAll": "Löschen Sie alle Erinnerungen"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "Alle Erinnerungen von „{{name}}“ löschen?",
+    "description": "Dadurch werden sämtliche Mitarbeiterspeicher dieses Mitglieds gelöscht (einschließlich angehefteter und ersetzter Einträge) und der Vorgang kann nicht rückgängig gemacht werden; Der Chatverlauf bleibt unberührt.",
+    "confirm": "Alle Erinnerungen löschen",
+    "cleared": "Alle Erinnerungen dieses Mitglieds gelöscht"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "Speicher aktualisiert",
+    "removed": "Speicher gelöscht",
+    "pinned": "Angepinnt",
+    "unpinned": "Nicht angepinnt",
+    "added": "Speicher hinzugefügt"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "Speicher konnten nicht geladen werden",
+    "notFound": "Speicher oder Mitglied nicht gefunden.",
+    "empty": "Der Speicherinhalt darf nicht leer sein.",
+    "tooLong": "Der Speicherinhalt darf maximal 200 Zeichen lang sein.",
+    "control": "Der Speicherinhalt enthält unzulässige Steuerzeichen.",
+    "invalidKind": "Ungültiger Speichertyp.",
+    "failed": "Aktion fehlgeschlagen: {{message}}"
   },
   "page": {
     "subtitle": "Erinnerungen pro Mitglied ansehen und verwalten – direkt bearbeiten, anheften oder löschen.",

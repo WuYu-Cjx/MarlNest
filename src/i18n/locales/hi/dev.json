@@ -1,144 +1,144 @@
 {
-  "subtitle": "S07 preview of every component state, for development acceptance only.",
+  "subtitle": "S07 प्रत्येक घटक स्थिति का पूर्वावलोकन, केवल विकास स्वीकृति के लिए।",
   "typography": {
-    "section": "Typography",
-    "sample": "Multiple AI models. One team. One answer.",
-    "largeTitle": "Large Title",
-    "title1": "Title 1",
-    "title2": "Title 2",
-    "title3": "Title 3",
-    "headline": "Headline",
-    "body": "Body",
-    "callout": "Callout",
-    "subheadline": "Subheadline",
-    "footnote": "Footnote",
-    "caption": "Caption"
+    "section": "टाइपोग्राफी",
+    "sample": "कई एआई मॉडल। एक टीम। एक उत्तर।",
+    "largeTitle": "बड़ा शीर्षक",
+    "title1": "शीर्षक 1",
+    "title2": "शीर्षक 2",
+    "title3": "शीर्षक 3",
+    "headline": "हेडलाइन",
+    "body": "बॉडी",
+    "callout": "कॉलआउट",
+    "subheadline": "सबहैडलाइन",
+    "footnote": "फुटनोट",
+    "caption": "कैप्शन"
   },
   "button": {
-    "section": "Button",
-    "prominent": "Prominent",
-    "glass": "Glass",
-    "plain": "Plain",
-    "destructive": "Destructive",
-    "loading": "Loading",
-    "disabled": "Disabled",
-    "icon": "Icon button",
-    "small": "Small",
-    "medium": "Medium",
-    "large": "Large"
+    "section": "बटन",
+    "prominent": "प्रमुख",
+    "glass": "ग्लास",
+    "plain": "सादा",
+    "destructive": "विनाशकारी",
+    "loading": "लोड हो रहा है",
+    "disabled": "अक्षम",
+    "icon": "आइकन बटन",
+    "small": "छोटा",
+    "medium": "मध्यम",
+    "large": "बड़ा"
   },
   "input": {
-    "section": "Input",
-    "label": "Model name",
-    "placeholder": "e.g. gpt-4o-mini",
-    "disabledPlaceholder": "Disabled",
-    "invalidLabel": "Invalid example",
+    "section": "इनपुट",
+    "label": "मॉडल नाम",
+    "placeholder": "जैसे gpt-4o-mini",
+    "disabledPlaceholder": "अक्षम",
+    "invalidLabel": "अमान्य उदाहरण",
     "invalidPlaceholder": "deepseek-v3",
-    "hint": "Invalid value, please check and try again."
+    "hint": "अमान्य मान, कृपया जांचें और पुनः प्रयास करें।"
   },
   "textarea": {
-    "section": "Textarea",
-    "label": "System prompt",
-    "placeholder": "Enter prompt content",
-    "disabledPlaceholder": "Disabled"
+    "section": "टेक्स्ट एरिया",
+    "label": "सिस्टम प्रॉम्प्ट",
+    "placeholder": "प्रॉम्प्ट सामग्री दर्ज करें",
+    "disabledPlaceholder": "अक्षम"
   },
   "select": {
-    "section": "Select",
-    "label": "Role",
-    "placeholder": "Select a role",
-    "frontend": "Frontend Engineer",
-    "backend": "Backend Engineer",
-    "designer": "UI Designer",
-    "disabled": "Disabled select",
-    "disabledOption": "Disabled option"
+    "section": "चुनें",
+    "label": "भूमिका",
+    "placeholder": "भूमिका चुनें",
+    "frontend": "फ्रंटएंड इंजीनियर",
+    "backend": "बैकएंड इंजीनियर",
+    "designer": "यूआई डिज़ाइनर",
+    "disabled": "अक्षम चयन",
+    "disabledOption": "अक्षम विकल्प"
   },
   "switch": {
-    "section": "Switch",
-    "label": "Follow system theme",
-    "disabled": "Disabled switch"
+    "section": "स्विच",
+    "label": "सिस्टम थीम का पालन करें",
+    "disabled": "अक्षम स्विच"
   },
   "checkbox": {
-    "section": "Checkbox",
-    "label": "I understand the risk and still want to import",
-    "checked": "Checked by default",
-    "disabled": "Disabled",
-    "indeterminate": "Indeterminate"
+    "section": "चेकबॉक्स",
+    "label": "मैं जोखिम समझता हूँ और फिर भी आयात करना चाहता हूँ",
+    "checked": "डिफ़ॉल्ट रूप से जाँचा गया",
+    "disabled": "अक्षम",
+    "indeterminate": "अनिर्णीत"
   },
   "dialog": {
-    "section": "Dialog",
-    "open": "Open dialog",
-    "title": "Edit member",
-    "description": "Changes take effect after saving. Press Esc or click the overlay to close.",
-    "nameLabel": "Member name",
-    "namePlaceholder": "e.g. Lin",
-    "cancel": "Cancel",
-    "confirm": "Save changes"
+    "section": "संवाद",
+    "open": "संवाद खोलें",
+    "title": "सदस्य संपादित करें",
+    "description": "परिवर्तनों को सहेजने के बाद प्रभावी होंगे। बंद करने के लिए Esc दबाएँ या ओवरले पर क्लिक करें।",
+    "nameLabel": "सदस्य का नाम",
+    "namePlaceholder": "जैसे: लिन",
+    "cancel": "रद्द करें",
+    "confirm": "परिवर्तनों को सहेजें"
   },
   "confirm": {
-    "section": "ConfirmDialog",
-    "open": "Open confirm dialog",
-    "title": "Delete this member?",
-    "description": "The member will be removed from the roster. Historical messages are kept.",
-    "cancel": "Cancel",
-    "confirm": "Delete"
+    "section": "पुष्टिकरण संवाद",
+    "open": "खुला पुष्टि संवाद",
+    "title": "क्या आप इस सदस्य को हटाना चाहते हैं?",
+    "description": "सदस्य को सूची से हटा दिया जाएगा। ऐतिहासिक संदेश रखे जाएंगे।",
+    "cancel": "रद्द करें",
+    "confirm": "हटाएँ"
   },
   "toast": {
-    "section": "Toast",
-    "default": "Notice",
-    "success": "Saved successfully",
-    "error": "Operation failed",
-    "warning": "Usage limit approaching",
-    "body": "This is a sample notification."
+    "section": "टोस्ट",
+    "default": "सूचना",
+    "success": "सफलतापूर्वक सहेजा गया",
+    "error": "संचालन विफल",
+    "warning": "उपयोग सीमा पास आ रही है",
+    "body": "यह एक नमूना सूचना है।"
   },
   "tooltip": {
-    "section": "Tooltip",
-    "trigger": "Hover for tooltip",
-    "content": "Additional information goes here"
+    "section": "टूलटिप",
+    "trigger": "टूलटिप के लिए होवर करें",
+    "content": "अतिरिक्त जानकारी यहाँ जाएँ"
   },
   "popover": {
-    "section": "Popover",
-    "trigger": "Open popover",
-    "title": "Popover title",
-    "body": "Put any content inside. Press Esc or click outside to close."
+    "section": "पॉपओवर",
+    "trigger": "पॉपओवर खोलें",
+    "title": "पॉपओवर शीर्षक",
+    "body": "कोई भी सामग्री अंदर डालें। बंद करने के लिए Esc दबाएँ या बाहर क्लिक करें।"
   },
   "dropdown": {
-    "section": "Dropdown",
-    "trigger": "More actions",
-    "label": "Actions",
-    "edit": "Edit",
-    "duplicate": "Duplicate",
-    "disabled": "Unavailable",
-    "delete": "Delete"
+    "section": "ड्रॉपडाउन",
+    "trigger": "अधिक कार्य",
+    "label": "कार्य",
+    "edit": "संपादित करें",
+    "duplicate": "प्रतिलिपि बनाएँ",
+    "disabled": "उपलब्ध नहीं",
+    "delete": "हटाएँ"
   },
   "tabs": {
-    "section": "Tabs",
-    "overview": "Overview",
-    "members": "Members",
-    "usage": "Usage",
-    "overviewContent": "Overview panel content.",
-    "membersContent": "Members panel content.",
-    "usageContent": "Usage panel content."
+    "section": "टैब",
+    "overview": "सारांश",
+    "members": "सदस्य",
+    "usage": "उपयोग",
+    "overviewContent": "सारांश पैनल सामग्री।",
+    "membersContent": "सदस्य पैनल सामग्री।",
+    "usageContent": "उपयोग पैनल सामग्री।"
   },
   "badge": {
-    "section": "Badge",
-    "default": "Default",
-    "secondary": "Secondary",
-    "outline": "Outline",
-    "success": "Success",
-    "warning": "Warning",
-    "destructive": "Danger"
+    "section": "बैज",
+    "default": "डिफ़ॉल्ट",
+    "secondary": "माध्यमिक",
+    "outline": "आउटलाइन",
+    "success": "सफलता",
+    "warning": "चेतावनी",
+    "destructive": "संकट"
   },
   "avatar": {
-    "section": "Avatar",
-    "note": "CJK names use the first character, Latin names the first letter, with colours from a fixed palette."
+    "section": "अवतार",
+    "note": "CJK नाम पहले अक्षर का उपयोग करते हैं, लैटिन नाम पहले पत्र का, रंग निश्चित पैलेट से होते हैं।"
   },
   "empty": {
-    "section": "EmptyState",
-    "title": "No conversations yet",
-    "description": "Connect a model to start chatting with AI employees.",
-    "action": "New chat"
+    "section": "खाली स्थिति",
+    "title": "अभी तक कोई वार्ता नहीं हुई",
+    "description": "AI कर्मचारियों के साथ चैट शुरू करने के लिए मॉडल कनेक्ट करें।",
+    "action": "नई चैट"
   },
   "skeleton": {
-    "section": "Skeleton"
+    "section": "कंकाल"
   }
 }

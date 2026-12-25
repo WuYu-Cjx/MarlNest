@@ -1,59 +1,59 @@
 {
-  "title": "About",
-  "subtitle": "Version, runtime, keyboard shortcuts and licenses.",
-  "version": "Version {{version}}",
+  "title": "Giới thiệu",
+  "subtitle": "Phiên bản, thời gian chạy, phím tắt và giấy phép.",
+  "version": "Phiên bản {{version}}",
   "runtime": {
-    "title": "Runtime",
+    "title": "Thời gian chạy",
     "electron": "Electron",
     "chromium": "Chromium",
     "node": "Node.js",
-    "platform": "Platform",
-    "dataDir": "Data folder",
-    "openDataDir": "Open data folder",
-    "openLogsDir": "Open logs folder"
+    "platform": "Nền tảng",
+    "dataDir": "Thư mục dữ liệu",
+    "openDataDir": "Mở thư mục dữ liệu",
+    "openLogsDir": "Mở thư mục nhật ký"
   },
   "shortcuts": {
-    "title": "Keyboard shortcuts",
-    "description": "Every shortcut is listed below. Entries marked Coming soon take effect in a later version.",
-    "openSheet": "Open shortcut cheat sheet (Ctrl + /)",
+    "title": "Phím tắt",
+    "description": "Mọi phím tắt được liệt kê bên dưới. Các mục được đánh dấu Sắp ra mắt sẽ có hiệu lực ở phiên bản sau.",
+    "openSheet": "Mở bảng phím tắt (Ctrl /)",
     "scopes": {
-      "global": "Global",
-      "chat": "Chat",
-      "team": "Team",
-      "hint": "Help"
+      "global": "Toàn cầu",
+      "chat": "Trò chuyện",
+      "team": "Nhóm",
+      "hint": "Trợ giúp"
     },
     "status": {
-      "unimplemented": "Coming soon"
+      "unimplemented": "Sắp ra mắt"
     },
     "actions": {
-      "nav": "Switch to Dashboard / Solo Chat / Team Rooms / Tasks / Members & Roles / Model Providers / Skills / Floating Window / Settings",
-      "settings": "Open settings",
-      "about": "Open about (shortcut table)",
-      "toggleSidebar": "Collapse / expand sidebar",
-      "toggleFloating": "Show / hide floating window",
-      "toggleTheme": "Quick switch between day and night theme",
-      "quickSwitch": "Quick switch conversations",
-      "send": "Send message",
-      "newline": "Insert line break",
-      "pauseResume": "Pause / resume the current task",
-      "cancelRun": "Cancel the current task",
-      "newChat": "New solo chat",
-      "newTeam": "New team room",
-      "newTask": "New task",
-      "summarizeNow": "End this round now and let the secretary summarize",
-      "shortcutSheet": "Open / close shortcut cheat sheet"
+      "nav": "Chuyển sang Bảng điều khiển / Trò chuyện Solo / Phòng nhóm / Nhiệm vụ / Thành viên & Vai trò / Nhà cung cấp mô hình / Kỹ năng / Cửa sổ nổi / Cài đặt",
+      "settings": "Mở cài đặt",
+      "about": "Mở mục giới thiệu (bảng phím tắt)",
+      "toggleSidebar": "Thu gọn / mở rộng thanh bên",
+      "toggleFloating": "Hiển thị / ẩn cửa sổ nổi",
+      "toggleTheme": "Chuyển nhanh giữa chủ đề ngày và đêm",
+      "quickSwitch": "Chuyển nhanh các cuộc trò chuyện",
+      "send": "Gửi tin nhắn",
+      "newline": "Chèn xuống dòng",
+      "pauseResume": "Tạm dừng / tiếp tục nhiệm vụ hiện tại",
+      "cancelRun": "Hủy nhiệm vụ hiện tại",
+      "newChat": "Trò chuyện cá nhân mới",
+      "newTeam": "Phòng nhóm mới",
+      "newTask": "Nhiệm vụ mới",
+      "summarizeNow": "Kết thúc vòng này ngay và để thư ký tóm tắt",
+      "shortcutSheet": "Mở / đóng bảng gian lận phím tắt"
     }
   },
   "shortcutSheet": {
-    "open": "Shortcut cheat sheet",
-    "title": "Keyboard shortcuts",
-    "description": "Press Esc or Ctrl + / again to close."
+    "open": "Bảng gian lận phím tắt",
+    "title": "Phím tắt bàn phím",
+    "description": "Nhấn Esc hoặc Ctrl   / một lần nữa để đóng."
   },
   "license": {
-    "title": "License and third-party components",
-    "body": "Marl Nest Community Edition is open source under AGPL-3.0-only; the Enterprise Edition is offered under a separate commercial license. The interface and features use open-source components such as Electron, React, better-sqlite3, i18next, lucide-react and Tailwind CSS, each under its original license.",
-    "electron": "Visit the Electron website"
+    "title": "Giấy phép và các thành phần bên thứ ba",
+    "body": "Marl Nest Phiên bản Cộng đồng là mã nguồn mở theo AGPL-3.0-only; Phiên bản Doanh nghiệp được cung cấp theo giấy phép thương mại riêng. Giao diện và các tính năng sử dụng các thành phần mã nguồn mở như Electron, React, better-sqlite3, i18next, lucide-react và Tailwind CSS, mỗi thứ theo giấy phép gốc của nó.",
+    "electron": "Truy cập trang web Electron"
   },
-  "openFailed": "Could not open the link",
-  "openDirFailed": "Could not open the folder"
+  "openFailed": "Không thể mở liên kết",
+  "openDirFailed": "Không thể mở thư mục"
 }

@@ -1,144 +1,144 @@
 {
-  "subtitle": "S07 preview of every component state, for development acceptance only.",
+  "subtitle": "Anteprima S07 di ogni stato del componente, solo per accettazione dello sviluppo.",
   "typography": {
-    "section": "Typography",
-    "sample": "Multiple AI models. One team. One answer.",
-    "largeTitle": "Large Title",
-    "title1": "Title 1",
-    "title2": "Title 2",
-    "title3": "Title 3",
-    "headline": "Headline",
-    "body": "Body",
-    "callout": "Callout",
-    "subheadline": "Subheadline",
-    "footnote": "Footnote",
-    "caption": "Caption"
+    "section": "Tipografia",
+    "sample": "Molteplici modelli di AI. Un team. Una risposta.",
+    "largeTitle": "Titolo grande",
+    "title1": "Titolo 1",
+    "title2": "Titolo 2",
+    "title3": "Titolo 3",
+    "headline": "Titolo principale",
+    "body": "Testo",
+    "callout": "Evidenziazione",
+    "subheadline": "Sottotitolo",
+    "footnote": "Nota a piè di pagina",
+    "caption": "Didascalia"
   },
   "button": {
-    "section": "Button",
-    "prominent": "Prominent",
-    "glass": "Glass",
-    "plain": "Plain",
-    "destructive": "Destructive",
-    "loading": "Loading",
-    "disabled": "Disabled",
-    "icon": "Icon button",
-    "small": "Small",
-    "medium": "Medium",
-    "large": "Large"
+    "section": "Pulsante",
+    "prominent": "Prominente",
+    "glass": "Vetro",
+    "plain": "Semplice",
+    "destructive": "Distruttivo",
+    "loading": "Caricamento",
+    "disabled": "Disabilitato",
+    "icon": "Pulsante icona",
+    "small": "Piccolo",
+    "medium": "Medio",
+    "large": "Grande"
   },
   "input": {
     "section": "Input",
-    "label": "Model name",
-    "placeholder": "e.g. gpt-4o-mini",
-    "disabledPlaceholder": "Disabled",
-    "invalidLabel": "Invalid example",
+    "label": "Nome modello",
+    "placeholder": "es. gpt-4o-mini",
+    "disabledPlaceholder": "Disabilitato",
+    "invalidLabel": "Esempio non valido",
     "invalidPlaceholder": "deepseek-v3",
-    "hint": "Invalid value, please check and try again."
+    "hint": "Valore non valido, per favore controlla e riprova."
   },
   "textarea": {
-    "section": "Textarea",
-    "label": "System prompt",
-    "placeholder": "Enter prompt content",
-    "disabledPlaceholder": "Disabled"
+    "section": "Area di testo",
+    "label": "Prompt di sistema",
+    "placeholder": "Inserisci il contenuto del prompt",
+    "disabledPlaceholder": "Disabilitato"
   },
   "select": {
-    "section": "Select",
-    "label": "Role",
-    "placeholder": "Select a role",
-    "frontend": "Frontend Engineer",
-    "backend": "Backend Engineer",
-    "designer": "UI Designer",
-    "disabled": "Disabled select",
-    "disabledOption": "Disabled option"
+    "section": "Seleziona",
+    "label": "Ruolo",
+    "placeholder": "Seleziona un ruolo",
+    "frontend": "Ingegnere Frontend",
+    "backend": "Ingegnere Backend",
+    "designer": "Designer UI",
+    "disabled": "Selezione disabilitata",
+    "disabledOption": "Opzione disabilitata"
   },
   "switch": {
-    "section": "Switch",
-    "label": "Follow system theme",
-    "disabled": "Disabled switch"
+    "section": "Interruttore",
+    "label": "Segui il tema di sistema",
+    "disabled": "Interruttore disabilitato"
   },
   "checkbox": {
-    "section": "Checkbox",
-    "label": "I understand the risk and still want to import",
-    "checked": "Checked by default",
-    "disabled": "Disabled",
-    "indeterminate": "Indeterminate"
+    "section": "Casella di controllo",
+    "label": "Ho compreso il rischio e desidero comunque importare",
+    "checked": "Selezionato per default",
+    "disabled": "Disabilitato",
+    "indeterminate": "Indeterminato"
   },
   "dialog": {
-    "section": "Dialog",
-    "open": "Open dialog",
-    "title": "Edit member",
-    "description": "Changes take effect after saving. Press Esc or click the overlay to close.",
-    "nameLabel": "Member name",
-    "namePlaceholder": "e.g. Lin",
-    "cancel": "Cancel",
-    "confirm": "Save changes"
+    "section": "Finestra di dialogo",
+    "open": "Apri finestra di dialogo",
+    "title": "Modifica membro",
+    "description": "Le modifiche saranno applicate dopo il salvataggio. Premi Esc o clicca sull'overlay per chiudere.",
+    "nameLabel": "Nome membro",
+    "namePlaceholder": "es. Lin",
+    "cancel": "Annulla",
+    "confirm": "Salva modifiche"
   },
   "confirm": {
-    "section": "ConfirmDialog",
-    "open": "Open confirm dialog",
-    "title": "Delete this member?",
-    "description": "The member will be removed from the roster. Historical messages are kept.",
-    "cancel": "Cancel",
-    "confirm": "Delete"
+    "section": "ConfermaDialog",
+    "open": "Apri finestra di conferma",
+    "title": "Eliminare questo membro?",
+    "description": "Il membro sarà rimosso dall'elenco. I messaggi storici vengono conservati.",
+    "cancel": "Annulla",
+    "confirm": "Elimina"
   },
   "toast": {
     "section": "Toast",
-    "default": "Notice",
-    "success": "Saved successfully",
-    "error": "Operation failed",
-    "warning": "Usage limit approaching",
-    "body": "This is a sample notification."
+    "default": "Avviso",
+    "success": "Salvato con successo",
+    "error": "Operazione fallita",
+    "warning": "Limite di utilizzo vicino",
+    "body": "Questa è una notifica di esempio."
   },
   "tooltip": {
     "section": "Tooltip",
-    "trigger": "Hover for tooltip",
-    "content": "Additional information goes here"
+    "trigger": "Passa il mouse per il tooltip",
+    "content": "Qui vanno ulteriori informazioni"
   },
   "popover": {
     "section": "Popover",
-    "trigger": "Open popover",
-    "title": "Popover title",
-    "body": "Put any content inside. Press Esc or click outside to close."
+    "trigger": "Apri popover",
+    "title": "Titolo del popover",
+    "body": "Inserisci qualsiasi contenuto all'interno. Premi Esc o clicca fuori per chiudere."
   },
   "dropdown": {
     "section": "Dropdown",
-    "trigger": "More actions",
-    "label": "Actions",
-    "edit": "Edit",
-    "duplicate": "Duplicate",
-    "disabled": "Unavailable",
-    "delete": "Delete"
+    "trigger": "Altre azioni",
+    "label": "Azioni",
+    "edit": "Modifica",
+    "duplicate": "Duplica",
+    "disabled": "Non disponibile",
+    "delete": "Elimina"
   },
   "tabs": {
-    "section": "Tabs",
-    "overview": "Overview",
-    "members": "Members",
-    "usage": "Usage",
-    "overviewContent": "Overview panel content.",
-    "membersContent": "Members panel content.",
-    "usageContent": "Usage panel content."
+    "section": "Schede",
+    "overview": "Panoramica",
+    "members": "Membri",
+    "usage": "Utilizzo",
+    "overviewContent": "Contenuto del pannello panoramica.",
+    "membersContent": "Contenuto del pannello membri.",
+    "usageContent": "Contenuto del pannello utilizzo."
   },
   "badge": {
-    "section": "Badge",
-    "default": "Default",
-    "secondary": "Secondary",
-    "outline": "Outline",
-    "success": "Success",
-    "warning": "Warning",
-    "destructive": "Danger"
+    "section": "Distintivo",
+    "default": "Predefinito",
+    "secondary": "Secondario",
+    "outline": "Contorno",
+    "success": "Successo",
+    "warning": "Avviso",
+    "destructive": "Pericolo"
   },
   "avatar": {
     "section": "Avatar",
-    "note": "CJK names use the first character, Latin names the first letter, with colours from a fixed palette."
+    "note": "I nomi CJK usano il primo carattere, i nomi latini la prima lettera, con colori da una tavolozza fissa."
   },
   "empty": {
-    "section": "EmptyState",
-    "title": "No conversations yet",
-    "description": "Connect a model to start chatting with AI employees.",
-    "action": "New chat"
+    "section": "StatoVuoto",
+    "title": "Nessuna conversazione ancora",
+    "description": "Collega un modello per iniziare a chattare con i dipendenti AI.",
+    "action": "Nuova chat"
   },
   "skeleton": {
-    "section": "Skeleton"
+    "section": "Scheletro"
   }
 }

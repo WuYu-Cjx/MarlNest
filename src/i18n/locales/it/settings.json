@@ -1,184 +1,184 @@
 {
-  "title": "Settings",
-  "description": "General settings. Changes take effect immediately and are saved automatically.",
+  "title": "Impostazioni",
+  "description": "Impostazioni generali. Le modifiche hanno effetto immediato e vengono salvate automaticamente.",
   "section": {
-    "appearance": "Appearance",
-    "link": "Links",
-    "startup": "Startup",
-    "window": "Window",
-    "cost": "Cost",
-    "attachments": "Attachments",
-    "data": "Data",
-    "memory": "Employee memory"
+    "appearance": "Aspetto",
+    "link": "Link",
+    "startup": "Avvio",
+    "window": "Finestra",
+    "cost": "Costo",
+    "attachments": "Allegati",
+    "data": "Dati",
+    "memory": "Memoria dipendente"
   },
   "appearance": {
     "theme": {
-      "label": "Theme",
-      "description": "Day is pure white, night is pure black, or follow the system. Night is the default."
+      "label": "Tema",
+      "description": "Il giorno è bianco puro, la notte è nero puro, oppure seguire il sistema. La notte è predefinita."
     },
     "fontScale": {
-      "label": "Text size",
-      "description": "Scales text across the whole interface; code and chart ticks follow."
+      "label": "Dimensione del testo",
+      "description": "Ridimensiona il testo in tutta l'interfaccia; codice e tick dei grafici seguono."
     },
     "language": {
-      "label": "Interface language",
-      "description": "Switches the entire interface to the selected language immediately."
+      "label": "Lingua dell'interfaccia",
+      "description": "Cambia immediatamente l'intera interfaccia nella lingua selezionata."
     }
   },
   "link": {
     "browser": {
-      "label": "Open external links with",
-      "description": "Which browser opens links. Only browsers installed on this computer are listed; keep the default to use your system browser."
+      "label": "Apri link esterni con",
+      "description": "Quale browser apre i link. Vengono elencati solo i browser installati su questo computer; mantenere il browser predefinito per usare il browser di sistema."
     },
-    "system": "System default browser",
-    "missing": "The previously selected browser is no longer detected on this computer. Links currently fall back to the system default browser.",
-    "none": "No other installed browsers were detected. Only the system default browser is available.",
-    "refresh": "Detect again",
-    "refreshed": "Installed browsers detected again",
-    "loadFailed": "Could not detect installed browsers. Only the system default browser is available."
+    "system": "Browser predefinito di sistema",
+    "missing": "Il browser precedentemente selezionato non è più rilevato su questo computer. I link ricadono attualmente sul browser predefinito di sistema.",
+    "none": "Non sono stati rilevati altri browser installati. È disponibile solo il browser predefinito di sistema.",
+    "refresh": "Rileva di nuovo",
+    "refreshed": "Browser installati rilevati nuovamente",
+    "loadFailed": "Impossibile rilevare browser installati. È disponibile solo il browser predefinito di sistema."
   },
   "startup": {
     "autoStart": {
-      "label": "Launch at startup",
-      "description": "Start Marl Nest automatically when you sign in. Off by default."
+      "label": "Avvia all'accensione",
+      "description": "Avvia Marl Nest automaticamente quando accedi. Disattivato per impostazione predefinita."
     },
-    "onToast": "Launch at startup turned on",
-    "offToast": "Launch at startup turned off"
+    "onToast": "Avvio all'accensione attivato",
+    "offToast": "Avvio all'accensione disattivato"
   },
   "window": {
     "closeBehavior": {
-      "label": "When the close button is clicked",
-      "description": "Default quits the app. When hiding to the tray, the close button only hides the main window; quit from the tray menu."
+      "label": "Quando viene cliccato il pulsante di chiusura",
+      "description": "Predefinito chiude l'app. Quando si nasconde nella barra, il pulsante di chiusura nasconde solo la finestra principale; esci dal menu della barra."
     },
-    "quit": "Quit the app",
-    "tray": "Hide to tray"
+    "quit": "Chiudi l'app",
+    "tray": "Nascondi nella barra delle applicazioni"
   },
   "cost": {
     "currency": {
-      "label": "Display currency",
-      "description": "Amounts on the dashboard and usage views are shown in this currency; raw USD values are kept in the data."
+      "label": "Mostra valuta",
+      "description": "Gli importi nella dashboard e nelle visualizzazioni di utilizzo sono mostrati in questa valuta; i valori grezzi in USD sono mantenuti nei dati."
     },
     "fxRate": {
-      "label": "Exchange rate (1 USD equals)",
-      "description": "Used to convert amounts when the display currency is not USD."
+      "label": "Tasso di cambio (1 USD equivale a)",
+      "description": "Usato per convertire gli importi quando la valuta visualizzata non è USD."
     },
     "dailyBudget": {
-      "label": "Daily budget",
-      "description": "Warn on the dashboard when today's cost exceeds this value. 0 means no limit."
+      "label": "Budget giornaliero",
+      "description": "Avvisa nella dashboard quando il costo di oggi supera questo valore. 0 significa nessun limite."
     },
     "concurrency": {
-      "label": "Concurrency limit",
-      "description": "Model requests running at the same time within one room, 1 to 10, default 3."
+      "label": "Limite di concorrenza",
+      "description": "Richieste del modello in esecuzione contemporaneamente all'interno di una stanza, da 1 a 10, predefinito 3."
     },
     "timeout": {
-      "label": "Member timeout (seconds)",
-      "description": "A member that produces no output for this long is timed out, 10 to 600 seconds, default 120."
+      "label": "Timeout membro (secondi)",
+      "description": "Un membro che non produce output per questo periodo viene disconnesso automaticamente, da 10 a 600 secondi, predefinito 120."
     },
     "limit": {
-      "label": "Usage limit",
-      "description": "Caps total token usage. Off by default (unlimited). When on, reaching 90% warns and asks for confirmation before a new task; reaching 95% stops and requires manual confirmation to continue.",
-      "value": "Limit (tokens)",
-      "valuePlaceholder": "e.g. 1000000",
-      "period": "Period",
-      "periodDay": "Daily",
-      "periodMonth": "Monthly",
-      "periodTotal": "Total",
-      "quick": "Quick fill",
-      "enabledToast": "Usage limit turned on",
-      "disabledToast": "Usage limit turned off; now unlimited"
+      "label": "Limite di utilizzo",
+      "description": "Limita l'uso totale dei token. Disattivato per default (illimitato). Quando attivo, raggiungere il 90% avvisa e richiede conferma prima di un nuovo compito; raggiungere il 95% blocca e richiede conferma manuale per continuare.",
+      "value": "Limite (token)",
+      "valuePlaceholder": "es. 1000000",
+      "period": "Periodo",
+      "periodDay": "Giornaliero",
+      "periodMonth": "Mensile",
+      "periodTotal": "Totale",
+      "quick": "Compilazione rapida",
+      "enabledToast": "Limite di utilizzo attivato",
+      "disabledToast": "Limite di utilizzo disattivato; ora illimitato"
     },
-    "invalid": "Enter a number between {{min}} and {{max}}."
+    "invalid": "Inserisci un numero tra {{min}} e {{max}}."
   },
   "attachments": {
-    "desc": "Per-file size and per-message count limits. Files over a limit are rejected with a notice.",
+    "desc": "Limiti per dimensione file e numero di messaggi per file. I file oltre il limite vengono rifiutati con avviso.",
     "imageMaxMb": {
-      "label": "Image size limit (MB)",
-      "description": "Images larger than this cannot be sent. Default 20."
+      "label": "Limite dimensione immagine (MB)",
+      "description": "Immagini più grandi non possono essere inviate. Predefinito 20."
     },
     "videoMaxMb": {
-      "label": "Video size limit (MB)",
-      "description": "Videos larger than this cannot be sent. Default 200."
+      "label": "Limite dimensione video (MB)",
+      "description": "Video più grandi non possono essere inviati. Predefinito 200."
     },
     "fileMaxMb": {
-      "label": "Document size limit (MB)",
-      "description": "Size limit for pdf, docx, xlsx, pptx and other files. Default 100."
+      "label": "Limite dimensione documento (MB)",
+      "description": "Limite di dimensione per pdf, docx, xlsx, pptx e altri file. Predefinito 100."
     },
     "maxImages": {
-      "label": "Images per message",
-      "description": "Maximum images in one message. Default 10."
+      "label": "Immagini per messaggio",
+      "description": "Numero massimo di immagini in un messaggio. Predefinito 10."
     },
     "maxVideos": {
-      "label": "Videos per message",
-      "description": "Maximum videos in one message. Default 3."
+      "label": "Video per messaggio",
+      "description": "Numero massimo di video in un messaggio. Predefinito 3."
     },
     "maxFiles": {
-      "label": "Documents per message",
-      "description": "Maximum documents in one message. Default 10."
+      "label": "Documenti per messaggio",
+      "description": "Numero massimo di documenti in un messaggio. Predefinito 10."
     },
     "maxChars": {
-      "label": "Extracted text limit (characters)",
-      "description": "Maximum characters extracted from each document for the model; longer text is truncated and noted. Default 30000."
+      "label": "Limite di testo estratto (caratteri)",
+      "description": "Numero massimo di caratteri estratti da ciascun documento per il modello; testi più lunghi vengono troncati e segnalati. Predefinito 30000."
     }
   },
   "data": {
     "openDir": {
-      "label": "Open data folder",
-      "description": "All conversations, configuration and usage data are stored in this folder on this computer.",
-      "button": "Open folder",
-      "failed": "Could not open the data folder"
+      "label": "Apri cartella dati",
+      "description": "Tutte le conversazioni, configurazioni e dati di utilizzo sono memorizzati in questa cartella su questo computer.",
+      "button": "Apri cartella",
+      "failed": "Impossibile aprire la cartella dati"
     },
     "export": {
-      "label": "Export backup",
-      "description": "Export the database and attachments as a backup file."
+      "label": "Esporta backup",
+      "description": "Esporta il database e gli allegati come file di backup."
     },
     "clearChats": {
-      "label": "Clear chat history",
-      "description": "Clear chats by scope: all, by team room, or by model."
+      "label": "Cancella cronologia chat",
+      "description": "Cancella le chat per ambito: tutte, per stanza del team, o per modello."
     },
     "resetAll": {
-      "label": "Reset all app data",
-      "description": "Reset all data, settings and keys."
+      "label": "Ripristina tutti i dati dell'app",
+      "description": "Ripristina tutti i dati, impostazioni e chiavi."
     },
-    "comingSoon": "Coming soon",
+    "comingSoon": "Prossimamente",
     "cleanup": {
-      "title": "Clear chat history",
-      "warning": "Proactive messages call the model and consume tokens. Deletion cannot be undone; export a backup first.",
-      "exportFirst": "Export backup first",
-      "exportDone": "Backup exported",
-      "exportCancelled": "Export cancelled",
-      "exportFailed": "Could not export backup",
-      "scopeLabel": "Clear scope",
-      "scopeAll": "All rooms",
+      "title": "Cancella cronologia chat",
+      "warning": "I messaggi proattivi chiamano il modello e consumano token. La cancellazione non può essere annullata; esportare prima un backup.",
+      "exportFirst": "Esporta prima il backup",
+      "exportDone": "Backup esportato",
+      "exportCancelled": "Esportazione annullata",
+      "exportFailed": "Impossibile esportare il backup",
+      "scopeLabel": "Cancella ambito",
+      "scopeAll": "Tutte le stanze",
       "scopeRoom": "Team: {{name}}",
-      "scopeModel": "Model: {{name}}",
-      "rooms": "{{count}} rooms",
-      "messages": "{{count}} messages",
-      "attachments": "Attachments {{size}}",
-      "active": "Active, cannot clear",
-      "clearUsage": "Also clear usage statistics",
-      "clearMemory": "Also clear related member memories",
-      "acknowledge": "I understand this cannot be undone",
-      "confirm": "Confirm clear",
-      "confirmTitle": "Clear the selected chat history?",
-      "done": "Cleared {{rooms}} rooms and {{messages}} messages",
-      "skipped": "Skipped {{count}} active rooms",
-      "failed": "Could not clear history",
-      "loadFailed": "Could not load the cleanup preview",
-      "empty": "No rooms to clear."
+      "scopeModel": "Modello: {{name}}",
+      "rooms": "{{count}} stanze",
+      "messages": "{{count}} messaggi",
+      "attachments": "Allegati {{size}}",
+      "active": "Attivo, non può essere cancellato",
+      "clearUsage": "Cancella anche le statistiche di utilizzo",
+      "clearMemory": "Cancella anche le memorie dei membri correlate",
+      "acknowledge": "Capisco che questa operazione non può essere annullata",
+      "confirm": "Conferma cancellazione",
+      "confirmTitle": "Cancellare la cronologia chat selezionata?",
+      "done": "Cancellate {{rooms}} stanze e {{messages}} messaggi",
+      "skipped": "Saltate {{count}} stanze attive",
+      "failed": "Impossibile cancellare la cronologia",
+      "loadFailed": "Impossibile caricare l'anteprima della pulizia",
+      "empty": "Nessuna stanza da cancellare."
     }
   },
   "memory": {
     "autoExtract": {
-      "label": "Automatically extract employee memories",
-      "description": "After each reply the member's model extracts up to 3 facts worth remembering (uses a few extra tokens). When off, only manual entries and explicit \"remember\" instructions are stored."
+      "label": "Estrai automaticamente le memorie dei dipendenti",
+      "description": "Dopo ogni risposta, il modello del membro estrae fino a 3 fatti da ricordare (utilizza alcuni token extra). Se disattivato, vengono memorizzate solo le voci manuali e le istruzioni esplicite di \"ricorda\"."
     },
     "topK": {
-      "label": "Max memories injected per request",
-      "description": "How many memory entries are included when building the prompt (pinned first, then keyword relevance and recent use). Default 20."
+      "label": "Massimo numero di memorie inserite per richiesta",
+      "description": "Quante voci di memoria vengono incluse durante la costruzione del prompt (per prima le fissate, poi per rilevanza delle parole chiave e uso recente). Predefinito 20."
     },
     "maxPerMember": {
-      "label": "Memory capacity per member",
-      "description": "Maximum entries kept per member; beyond this the least-recently-used unpinned entries are evicted. Default 200."
+      "label": "Capacità di memoria per membro",
+      "description": "Numero massimo di voci conservate per membro; oltre questo, le voci non fissate meno recentemente usate vengono rimosse. Predefinito 200."
     }
   }
 }

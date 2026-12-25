@@ -1,52 +1,52 @@
 {
-  "title": "Skills",
-  "subtitle": "Built-in skills are ready to use; imported skills require risk acknowledgement and manual enablement.",
-  "import": "Import skill",
-  "importHint": "Accepts .zip, .skill or a folder. Imported skills stay disabled.",
-  "builtin": "Built-in",
-  "imported": "Imported",
-  "unreviewed": "Imported skill · content unreviewed",
-  "enabled": "Enabled",
-  "disabled": "Disabled",
-  "attachedCount": "Attached to {{count}} members",
-  "files": "{{count}} files",
-  "openDetail": "View details",
+  "title": "कौशल",
+  "subtitle": "बिल्ट-इन कौशल तैयार उपयोग के लिए होते हैं; आयातित कौशल के लिए जोखिम स्वीकार्यता और मैनुअल सक्षमकरण की आवश्यकता होती है।",
+  "import": "कौशल आयात करें",
+  "importHint": "यह .zip, .skill या एक फ़ोल्डर स्वीकार करता है। आयातित कौशल अक्षम रहते हैं।",
+  "builtin": "बिल्ट-इन",
+  "imported": "आयातित",
+  "unreviewed": "आयातित कौशल · सामग्री की समीक्षा नहीं हुई",
+  "enabled": "सक्रिय",
+  "disabled": "असक्रिय",
+  "attachedCount": "संलग्न सदस्य {{count}}",
+  "files": "{{count}} फाइलें",
+  "openDetail": "विवरण देखें",
   "risk": {
-    "title": "Import risk acknowledgement",
-    "intro": "This package comes from outside Marl Nest. Confirm the following before continuing.",
+    "title": "आयात जोखिम स्वीकार्यता",
+    "intro": "यह पैकेज Marl Nest के बाहर से आया है। जारी रखने से पहले निम्नलिखित की पुष्टि करें।",
     "points": [
-      "Skill content is not executed, but the model may read it as reference text.",
-      "Skills may contain incorrect, outdated or biased instructions.",
-      "Script files are displayed only and are never executed by Marl Nest.",
-      "Imported skills stay disabled until you attach them to a member and enable them.",
-      "Do not import packages from unknown sources or containing sensitive information."
+      "कौशल सामग्री निष्पादित नहीं होती, लेकिन मॉडल इसे संदर्भ पाठ के रूप में पढ़ सकता है।",
+      "कौशल में गलत, पुराना या पक्षपातपूर्ण निर्देश हो सकते हैं।",
+      "स्क्रिप्ट फ़ाइलें केवल दिखाई जाती हैं और Marl Nest द्वारा कभी निष्पादित नहीं की जाती हैं।",
+      "आयातित कौशल तब तक अक्षम रहते हैं जब तक आप उन्हें किसी सदस्य से संलग्न करके सक्षम नहीं करते।",
+      "अज्ञात स्रोतों से या संवेदनशील जानकारी वाले पैकेज आयात न करें।"
     ],
-    "checkbox": "I understand and accept these risks",
-    "continue": "Continue import",
-    "cancel": "Cancel"
+    "checkbox": "मैं इन जोखिमों को समझता हूँ और स्वीकार करता हूँ",
+    "continue": "आयात जारी रखें",
+    "cancel": "रद्द करें"
   },
-  "importDone": "Skill imported and currently disabled.",
+  "importDone": "कौशल आयात किया गया और वर्तमान में अक्षम है।",
   "detail": {
-    "title": "Skill details",
-    "body": "SKILL.md body",
-    "files": "Files",
-    "scriptsNotRun": "Not executed",
-    "members": "Attached members",
-    "enable": "Enable skill",
-    "disable": "Disable skill",
-    "delete": "Delete skill",
-    "deleteConfirmTitle": "Delete skill",
-    "deleteConfirmBody": "Attached members will lose this skill immediately. This cannot be undone.",
-    "confirm": "Delete"
+    "title": "कौशल विवरण",
+    "body": "SKILL.md बॉडी",
+    "files": "फ़ाइलें",
+    "scriptsNotRun": "निष्पादित नहीं हुई",
+    "members": "संलग्न सदस्य",
+    "enable": "कौशल सक्षम करें",
+    "disable": "कौशल अक्षम करें",
+    "delete": "कौशल हटाएँ",
+    "deleteConfirmTitle": "कौशल हटाएँ",
+    "deleteConfirmBody": "संबद्ध सदस्य यह कौशल तुरंत खो देंगे। इसे पूर्ववत नहीं किया जा सकता।",
+    "confirm": "हटाएँ"
   },
   "conflict": {
-    "title": "Duplicate skill name",
-    "body": "A skill with the same name already exists. Choose how to proceed.",
-    "rename": "Keep both",
-    "overwrite": "Overwrite existing"
+    "title": "कौशल नाम दोहराएँ",
+    "body": "समान नाम का एक कौशल पहले से मौजूद है। आगे कैसे बढ़ना है चुनें।",
+    "rename": "दोनों रखें",
+    "overwrite": "मौजूदा को ओवरराइट करें"
   },
   "errors": {
-    "importFailed": "Import failed: {{message}}",
-    "missingPath": "No skill package selected"
+    "importFailed": "आयात विफल: {{message}}",
+    "missingPath": "कोई कौशल पैकेज चयनित नहीं"
   }
 }

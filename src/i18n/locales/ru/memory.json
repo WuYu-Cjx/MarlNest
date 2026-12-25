@@ -1,76 +1,76 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "Память сотрудников",
+  "dialogTitle": "{{name}} · Память сотрудника",
+  "description": "Воспоминания принадлежат этому участнику, доступны всем в прямых чатах и всем группам и содержат только то, что сказал пользователь, а также производные факты, предпочтения и инструкции.",
+  "irreversibleHint": "Воспоминания остаются на этом устройстве; их удаление или очистку невозможно отменить, и они не удаляются вместе с историей чата.",
+  "count": "{{count}} воспоминания",
+  "loading": "Загрузка…",
+  "empty": "Воспоминаний пока нет. Добавьте его ниже или скажите участнику «помни…» в групповом чате.",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "Добавить память вручную",
+    "contentLabel": "Содержимое памяти",
+    "contentPlaceholder": "например Пользователь предпочитает лаконичные ответы на китайском языке",
+    "kindLabel": "Добрый",
+    "submit": "Добавить память",
+    "submitting": "Добавление…",
+    "emptyError": "Введите содержимое памяти.",
+    "tooLongError": "Содержимое памяти должно быть не более 200 символов."
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "Факт",
+    "preference": "Предпочтение",
+    "instruction": "Инструкция"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
-    "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "pinned": "Закреплено",
+    "superseded": "Заменено",
+    "usedTimes": "Использовалось {{count}} раз",
+    "updatedAt": "Обновлено {{time}}",
+    "source": "Исходное сообщение",
+    "noSource": "Добавлено вручную",
+    "sourceMissing": "Исходное сообщение удалено.",
+    "pin": "Пин-код",
+    "unpin": "Открепить",
+    "edit": "Редактировать",
+    "delete": "Удалить",
+    "save": "Сохранить",
+    "cancel": "Отмена"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "Закрыть",
+    "clearAll": "Очистить все воспоминания"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "Очистить все воспоминания о «{{name}}»?",
+    "description": "При этом удаляются все воспоминания сотрудника этого участника (включая закрепленные и замененные записи), и это действие нельзя отменить; история чата остается нетронутой.",
+    "confirm": "Очистить все воспоминания",
+    "cleared": "Удалены все воспоминания об этом участнике"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "Память обновлена",
+    "removed": "Память удалена",
+    "pinned": "Закреплено",
+    "unpinned": "Откреплено",
+    "added": "Память добавлена"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "Не удалось загрузить воспоминания.",
+    "notFound": "Память или член не найдены.",
+    "empty": "Содержимое памяти не может быть пустым.",
+    "tooLong": "Содержимое памяти должно быть не более 200 символов.",
+    "control": "Содержимое памяти содержит запрещенные управляющие символы.",
+    "invalidKind": "Неверный тип памяти.",
+    "failed": "Действие не выполнено: {{message}}"
   },
   "page": {
-    "subtitle": "Review and manage memories per member — edit, pin or delete them directly.",
-    "memberLabel": "Member",
-    "searchPlaceholder": "Search memory content…",
-    "filterKind": "Kind filter",
-    "allKinds": "All kinds",
-    "showSuperseded": "Show superseded",
-    "noMembers": "No members yet. Add one under Members & Roles first.",
-    "filteredEmpty": "No memories match these filters.",
-    "addPinned": "Pin after adding"
+    "subtitle": "Просматривайте и управляйте воспоминаниями каждого участника — редактируйте, закрепляйте или удаляйте их напрямую.",
+    "memberLabel": "Член",
+    "searchPlaceholder": "Поиск содержимого памяти…",
+    "filterKind": "Вид фильтра",
+    "allKinds": "Все виды",
+    "showSuperseded": "Показать заменено",
+    "noMembers": "Пока нет участников. Сначала добавьте его в разделе «Участники и роли».",
+    "filteredEmpty": "Никакие воспоминания не соответствуют этим фильтрам.",
+    "addPinned": "Закрепить после добавления"
   }
 }

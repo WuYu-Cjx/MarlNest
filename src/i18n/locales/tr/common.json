@@ -1,43 +1,43 @@
 {
   "appName": "Marl Nest",
   "actions": {
-    "close": "Close",
-    "cancel": "Cancel",
-    "confirm": "Confirm",
-    "save": "Save"
+    "close": "Kapat",
+    "cancel": "İptal",
+    "confirm": "Onayla",
+    "save": "Kaydet"
   },
   "page": {
-    "placeholderTitle": "Module in progress",
-    "placeholderDescription": "\"{{module}}\" will be available in a later phase. This is a placeholder page."
+    "placeholderTitle": "Modül devam ediyor",
+    "placeholderDescription": "\"{{module}}\" daha sonraki bir aşamada kullanıma sunulacak. Bu bir yer tutucu sayfadır."
   },
   "appearance": {
-    "title": "Appearance",
-    "themeTitle": "Theme",
-    "fontTitle": "Text Size",
+    "title": "Görünüm",
+    "themeTitle": "Tema",
+    "fontTitle": "Yazı boyutu",
     "theme": {
-      "light": "Light",
-      "dark": "Dark",
-      "system": "System"
+      "light": "Açık",
+      "dark": "Koyu",
+      "system": "Sistem"
     },
     "font": {
-      "sm": "Small",
-      "md": "Default",
-      "lg": "Large",
-      "xl": "Extra Large"
+      "sm": "Küçük",
+      "md": "Varsayılan",
+      "lg": "Büyük",
+      "xl": "Çok büyük"
     }
   },
   "errors": {
-    "requestFailed": "Request failed"
+    "requestFailed": "İstek başarısız oldu"
   },
-  "devPreview": "Component preview",
+  "devPreview": "Bileşen önizlemesi",
   "window": {
-    "minimize": "Minimize",
-    "maximize": "Maximize",
-    "restore": "Restore",
-    "close": "Close"
+    "minimize": "Küçült",
+    "maximize": "Büyüt",
+    "restore": "Geri yükle",
+    "close": "Kapat"
   },
   "firstRun": {
     "title": "Dilinizi seçin",
-    "hint": "Hemen uygulanır. Dilediğiniz zaman Ayarlar'dan değiştirebilirsiniz."
+    "hint": "Hemen uygulanır. İstediğiniz zaman Ayarlar’dan değiştirebilirsiniz."
   }
 }

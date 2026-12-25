@@ -1,52 +1,52 @@
 {
-  "title": "Skills",
-  "subtitle": "Built-in skills are ready to use; imported skills require risk acknowledgement and manual enablement.",
-  "import": "Import skill",
-  "importHint": "Accepts .zip, .skill or a folder. Imported skills stay disabled.",
-  "builtin": "Built-in",
-  "imported": "Imported",
-  "unreviewed": "Imported skill · content unreviewed",
-  "enabled": "Enabled",
-  "disabled": "Disabled",
-  "attachedCount": "Attached to {{count}} members",
-  "files": "{{count}} files",
-  "openDetail": "View details",
+  "title": "Competenze",
+  "subtitle": "Le competenze integrate sono pronte all'uso; le competenze importate richiedono il riconoscimento del rischio e l'attivazione manuale.",
+  "import": "Importa competenza",
+  "importHint": "Accetta .zip, .skill o una cartella. Le competenze importate restano disattivate.",
+  "builtin": "Integrata",
+  "imported": "Importata",
+  "unreviewed": "Competenza importata · contenuto non revisionato",
+  "enabled": "Abilitata",
+  "disabled": "Disabilitata",
+  "attachedCount": "Collegata a {{count}} membri",
+  "files": "{{count}} file",
+  "openDetail": "Visualizza dettagli",
   "risk": {
-    "title": "Import risk acknowledgement",
-    "intro": "This package comes from outside Marl Nest. Confirm the following before continuing.",
+    "title": "Riconoscimento del rischio dell'importazione",
+    "intro": "Questo pacchetto proviene da una fonte esterna a Marl Nest. Confermare quanto segue prima di continuare.",
     "points": [
-      "Skill content is not executed, but the model may read it as reference text.",
-      "Skills may contain incorrect, outdated or biased instructions.",
-      "Script files are displayed only and are never executed by Marl Nest.",
-      "Imported skills stay disabled until you attach them to a member and enable them.",
-      "Do not import packages from unknown sources or containing sensitive information."
+      "Il contenuto della competenza non viene eseguito, ma il modello può leggerlo come testo di riferimento.",
+      "Le competenze possono contenere istruzioni errate, obsolete o parziali.",
+      "I file script sono visualizzati solo e non vengono mai eseguiti da Marl Nest.",
+      "Le competenze importate restano disabilitate fino a quando non le si collega a un membro e le si abilita.",
+      "Non importare pacchetti da fonti sconosciute o contenenti informazioni sensibili."
     ],
-    "checkbox": "I understand and accept these risks",
-    "continue": "Continue import",
-    "cancel": "Cancel"
+    "checkbox": "Comprendo e accetto questi rischi",
+    "continue": "Continua importazione",
+    "cancel": "Annulla"
   },
-  "importDone": "Skill imported and currently disabled.",
+  "importDone": "Competenza importata e attualmente disabilitata.",
   "detail": {
-    "title": "Skill details",
-    "body": "SKILL.md body",
-    "files": "Files",
-    "scriptsNotRun": "Not executed",
-    "members": "Attached members",
-    "enable": "Enable skill",
-    "disable": "Disable skill",
-    "delete": "Delete skill",
-    "deleteConfirmTitle": "Delete skill",
-    "deleteConfirmBody": "Attached members will lose this skill immediately. This cannot be undone.",
-    "confirm": "Delete"
+    "title": "Dettagli competenza",
+    "body": "Corpo di SKILL.md",
+    "files": "File",
+    "scriptsNotRun": "Non eseguito",
+    "members": "Membri collegati",
+    "enable": "Abilita competenza",
+    "disable": "Disabilita competenza",
+    "delete": "Elimina abilità",
+    "deleteConfirmTitle": "Elimina abilità",
+    "deleteConfirmBody": "I membri associati perderanno immediatamente questa abilità. Questa operazione non può essere annullata.",
+    "confirm": "Elimina"
   },
   "conflict": {
-    "title": "Duplicate skill name",
-    "body": "A skill with the same name already exists. Choose how to proceed.",
-    "rename": "Keep both",
-    "overwrite": "Overwrite existing"
+    "title": "Nome abilità duplicato",
+    "body": "Esiste già un'abilità con lo stesso nome. Scegli come procedere.",
+    "rename": "Mantieni entrambe",
+    "overwrite": "Sovrascrivi esistente"
   },
   "errors": {
-    "importFailed": "Import failed: {{message}}",
-    "missingPath": "No skill package selected"
+    "importFailed": "Importazione fallita: {{message}}",
+    "missingPath": "Nessun pacchetto di abilità selezionato"
   }
 }

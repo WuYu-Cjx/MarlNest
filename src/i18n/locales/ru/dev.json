@@ -1,144 +1,144 @@
 {
-  "subtitle": "S07 preview of every component state, for development acceptance only.",
+  "subtitle": "S07 Предварительный просмотр состояния каждого компонента, только для принятия в разработку.",
   "typography": {
-    "section": "Typography",
-    "sample": "Multiple AI models. One team. One answer.",
-    "largeTitle": "Large Title",
-    "title1": "Title 1",
-    "title2": "Title 2",
-    "title3": "Title 3",
-    "headline": "Headline",
-    "body": "Body",
-    "callout": "Callout",
-    "subheadline": "Subheadline",
-    "footnote": "Footnote",
-    "caption": "Caption"
+    "section": "Типография",
+    "sample": "Несколько моделей ИИ. Одна команда. Один ответ.",
+    "largeTitle": "Большой заголовок",
+    "title1": "Название 1",
+    "title2": "Название 2",
+    "title3": "Название 3",
+    "headline": "Заголовок",
+    "body": "Тело",
+    "callout": "Выноска",
+    "subheadline": "Подзаголовок",
+    "footnote": "Сноска",
+    "caption": "Подпись"
   },
   "button": {
-    "section": "Button",
-    "prominent": "Prominent",
-    "glass": "Glass",
-    "plain": "Plain",
-    "destructive": "Destructive",
-    "loading": "Loading",
-    "disabled": "Disabled",
-    "icon": "Icon button",
-    "small": "Small",
-    "medium": "Medium",
-    "large": "Large"
+    "section": "Кнопка",
+    "prominent": "Видный",
+    "glass": "Стекло",
+    "plain": "Обычный",
+    "destructive": "Разрушительный",
+    "loading": "Загрузка",
+    "disabled": "Отключено",
+    "icon": "Кнопка со значком",
+    "small": "Маленький",
+    "medium": "Средний",
+    "large": "Большой"
   },
   "input": {
-    "section": "Input",
-    "label": "Model name",
-    "placeholder": "e.g. gpt-4o-mini",
-    "disabledPlaceholder": "Disabled",
-    "invalidLabel": "Invalid example",
-    "invalidPlaceholder": "deepseek-v3",
-    "hint": "Invalid value, please check and try again."
+    "section": "Ввод",
+    "label": "Название модели",
+    "placeholder": "например gpt-4o-мини",
+    "disabledPlaceholder": "Отключено",
+    "invalidLabel": "Неверный пример",
+    "invalidPlaceholder": "глубокий поиск-v3",
+    "hint": "Недопустимое значение. Проверьте и повторите попытку."
   },
   "textarea": {
-    "section": "Textarea",
-    "label": "System prompt",
-    "placeholder": "Enter prompt content",
-    "disabledPlaceholder": "Disabled"
+    "section": "Текстовая область",
+    "label": "Системная подсказка",
+    "placeholder": "Введите подсказку",
+    "disabledPlaceholder": "Отключено"
   },
   "select": {
-    "section": "Select",
-    "label": "Role",
-    "placeholder": "Select a role",
-    "frontend": "Frontend Engineer",
-    "backend": "Backend Engineer",
-    "designer": "UI Designer",
-    "disabled": "Disabled select",
-    "disabledOption": "Disabled option"
+    "section": "Выбрать",
+    "label": "Роль",
+    "placeholder": "Выберите роль",
+    "frontend": "Фронтенд-инженер",
+    "backend": "Бэкэнд-инженер",
+    "designer": "Дизайнер пользовательского интерфейса",
+    "disabled": "Отключено выбрать",
+    "disabledOption": "Отключенная опция"
   },
   "switch": {
-    "section": "Switch",
-    "label": "Follow system theme",
-    "disabled": "Disabled switch"
+    "section": "Переключатель",
+    "label": "Следовать системной теме",
+    "disabled": "Отключенный переключатель"
   },
   "checkbox": {
-    "section": "Checkbox",
-    "label": "I understand the risk and still want to import",
-    "checked": "Checked by default",
-    "disabled": "Disabled",
-    "indeterminate": "Indeterminate"
+    "section": "Флажок",
+    "label": "Я понимаю риск и все еще хочу импортировать",
+    "checked": "Проверено по умолчанию",
+    "disabled": "Отключено",
+    "indeterminate": "Неопределенный"
   },
   "dialog": {
-    "section": "Dialog",
-    "open": "Open dialog",
-    "title": "Edit member",
-    "description": "Changes take effect after saving. Press Esc or click the overlay to close.",
-    "nameLabel": "Member name",
-    "namePlaceholder": "e.g. Lin",
-    "cancel": "Cancel",
-    "confirm": "Save changes"
+    "section": "Диалог",
+    "open": "Открыть диалог",
+    "title": "Редактировать участника",
+    "description": "Изменения вступят в силу после сохранения. Нажмите Esc или щелкните наложение, чтобы закрыть его.",
+    "nameLabel": "Имя участника",
+    "namePlaceholder": "например Лин",
+    "cancel": "Отмена",
+    "confirm": "Сохранить изменения"
   },
   "confirm": {
-    "section": "ConfirmDialog",
-    "open": "Open confirm dialog",
-    "title": "Delete this member?",
-    "description": "The member will be removed from the roster. Historical messages are kept.",
-    "cancel": "Cancel",
-    "confirm": "Delete"
+    "section": "Подтвердитьдиалог",
+    "open": "Открыть диалоговое окно подтверждения",
+    "title": "Удалить этого участника?",
+    "description": "Участник будет исключен из реестра. Исторические сообщения сохраняются.",
+    "cancel": "Отмена",
+    "confirm": "Удалить"
   },
   "toast": {
-    "section": "Toast",
-    "default": "Notice",
-    "success": "Saved successfully",
-    "error": "Operation failed",
-    "warning": "Usage limit approaching",
-    "body": "This is a sample notification."
+    "section": "Тост",
+    "default": "Уведомление",
+    "success": "Сохранено успешно.",
+    "error": "Операция не удалась",
+    "warning": "Предел использования приближается",
+    "body": "Это образец уведомления."
   },
   "tooltip": {
-    "section": "Tooltip",
-    "trigger": "Hover for tooltip",
-    "content": "Additional information goes here"
+    "section": "Подсказка",
+    "trigger": "Наведите курсор на всплывающую подсказку",
+    "content": "Дополнительная информация находится здесь"
   },
   "popover": {
-    "section": "Popover",
-    "trigger": "Open popover",
-    "title": "Popover title",
-    "body": "Put any content inside. Press Esc or click outside to close."
+    "section": "Поповер",
+    "trigger": "Открыть всплывающее окно",
+    "title": "Название всплывающего окна",
+    "body": "Поместите внутрь любой контент. Нажмите Esc или щелкните снаружи, чтобы закрыть."
   },
   "dropdown": {
-    "section": "Dropdown",
-    "trigger": "More actions",
-    "label": "Actions",
-    "edit": "Edit",
-    "duplicate": "Duplicate",
-    "disabled": "Unavailable",
-    "delete": "Delete"
+    "section": "Раскрывающийся список",
+    "trigger": "Дополнительные действия",
+    "label": "Действия",
+    "edit": "Редактировать",
+    "duplicate": "Дублировать",
+    "disabled": "Недоступно",
+    "delete": "Удалить"
   },
   "tabs": {
-    "section": "Tabs",
-    "overview": "Overview",
-    "members": "Members",
-    "usage": "Usage",
-    "overviewContent": "Overview panel content.",
-    "membersContent": "Members panel content.",
-    "usageContent": "Usage panel content."
+    "section": "Вкладки",
+    "overview": "Обзор",
+    "members": "Члены",
+    "usage": "Использование",
+    "overviewContent": "Обзор содержимого панели.",
+    "membersContent": "Содержимое панели участников.",
+    "usageContent": "Содержимое панели использования."
   },
   "badge": {
-    "section": "Badge",
-    "default": "Default",
-    "secondary": "Secondary",
-    "outline": "Outline",
-    "success": "Success",
-    "warning": "Warning",
-    "destructive": "Danger"
+    "section": "Значок",
+    "default": "По умолчанию",
+    "secondary": "вторичный",
+    "outline": "Схема",
+    "success": "Успех",
+    "warning": "Предупреждение",
+    "destructive": "Опасность"
   },
   "avatar": {
-    "section": "Avatar",
-    "note": "CJK names use the first character, Latin names the first letter, with colours from a fixed palette."
+    "section": "Аватар",
+    "note": "В именах CJK используется первый символ, в латинских именах - первая буква, а цвета из фиксированной палитры."
   },
   "empty": {
-    "section": "EmptyState",
-    "title": "No conversations yet",
-    "description": "Connect a model to start chatting with AI employees.",
-    "action": "New chat"
+    "section": "Пустостате",
+    "title": "Пока нет разговоров",
+    "description": "Подключите модель, чтобы начать общаться с сотрудниками ИИ.",
+    "action": "Новый чат"
   },
   "skeleton": {
-    "section": "Skeleton"
+    "section": "Скелет"
   }
 }

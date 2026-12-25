@@ -1,59 +1,59 @@
 {
-  "title": "About",
-  "subtitle": "Version, runtime, keyboard shortcuts and licenses.",
-  "version": "Version {{version}}",
+  "title": "Acerca de",
+  "subtitle": "Versión, tiempo de ejecución, atajos de teclado y licencias.",
+  "version": "Versión {{version}}",
   "runtime": {
-    "title": "Runtime",
+    "title": "Tiempo de ejecución",
     "electron": "Electron",
     "chromium": "Chromium",
     "node": "Node.js",
-    "platform": "Platform",
-    "dataDir": "Data folder",
-    "openDataDir": "Open data folder",
-    "openLogsDir": "Open logs folder"
+    "platform": "Plataforma",
+    "dataDir": "Carpeta de datos",
+    "openDataDir": "Abrir carpeta de datos",
+    "openLogsDir": "Abrir carpeta de registros"
   },
   "shortcuts": {
-    "title": "Keyboard shortcuts",
-    "description": "Every shortcut is listed below. Entries marked Coming soon take effect in a later version.",
-    "openSheet": "Open shortcut cheat sheet (Ctrl + /)",
+    "title": "Atajos de teclado",
+    "description": "Todos los atajos están listados a continuación. Las entradas marcadas como Próximamente se activarán en una versión posterior.",
+    "openSheet": "Abrir hoja de trucos de atajos (Ctrl   /)",
     "scopes": {
       "global": "Global",
       "chat": "Chat",
-      "team": "Team",
-      "hint": "Help"
+      "team": "Equipo",
+      "hint": "Ayuda"
     },
     "status": {
-      "unimplemented": "Coming soon"
+      "unimplemented": "Próximamente"
     },
     "actions": {
-      "nav": "Switch to Dashboard / Solo Chat / Team Rooms / Tasks / Members & Roles / Model Providers / Skills / Floating Window / Settings",
-      "settings": "Open settings",
-      "about": "Open about (shortcut table)",
-      "toggleSidebar": "Collapse / expand sidebar",
-      "toggleFloating": "Show / hide floating window",
-      "toggleTheme": "Quick switch between day and night theme",
-      "quickSwitch": "Quick switch conversations",
-      "send": "Send message",
-      "newline": "Insert line break",
-      "pauseResume": "Pause / resume the current task",
-      "cancelRun": "Cancel the current task",
-      "newChat": "New solo chat",
-      "newTeam": "New team room",
-      "newTask": "New task",
-      "summarizeNow": "End this round now and let the secretary summarize",
-      "shortcutSheet": "Open / close shortcut cheat sheet"
+      "nav": "Cambiar a Panel / Chat en solitario / Salas de equipo / Tareas / Miembros y roles / Proveedores de modelos / Habilidades / Ventana flotante / Configuración",
+      "settings": "Abrir configuración",
+      "about": "Abrir acerca de (tabla de atajos)",
+      "toggleSidebar": "Colapsar / expandir barra lateral",
+      "toggleFloating": "Mostrar / ocultar ventana flotante",
+      "toggleTheme": "Cambio rápido entre tema día y noche",
+      "quickSwitch": "Cambio rápido entre conversaciones",
+      "send": "Enviar mensaje",
+      "newline": "Insertar salto de línea",
+      "pauseResume": "Pausar / reanudar la tarea actual",
+      "cancelRun": "Cancelar la tarea actual",
+      "newChat": "Nuevo chat solo",
+      "newTeam": "Nueva sala de equipo",
+      "newTask": "Nueva tarea",
+      "summarizeNow": "Finalizar esta ronda ahora y dejar que el secretario resuma",
+      "shortcutSheet": "Abrir / cerrar hoja de trucos de atajos"
     }
   },
   "shortcutSheet": {
-    "open": "Shortcut cheat sheet",
-    "title": "Keyboard shortcuts",
-    "description": "Press Esc or Ctrl + / again to close."
+    "open": "Hoja de trucos de atajos",
+    "title": "Atajos de teclado",
+    "description": "Presiona Esc o Ctrl   / nuevamente para cerrar."
   },
   "license": {
-    "title": "License and third-party components",
-    "body": "Marl Nest Community Edition is open source under AGPL-3.0-only; the Enterprise Edition is offered under a separate commercial license. The interface and features use open-source components such as Electron, React, better-sqlite3, i18next, lucide-react and Tailwind CSS, each under its original license.",
-    "electron": "Visit the Electron website"
+    "title": "Licencia y componentes de terceros",
+    "body": "Marl Nest La Edición Community es de código abierto bajo AGPL-3.0-only; la Edición Enterprise se ofrece bajo una licencia comercial separada. La interfaz y las funciones usan componentes de código abierto como Electron, React, better-sqlite3, i18next, lucide-react y Tailwind CSS, cada uno bajo su licencia original.",
+    "electron": "Visitar el sitio web de Electron"
   },
-  "openFailed": "Could not open the link",
-  "openDirFailed": "Could not open the folder"
+  "openFailed": "No se pudo abrir el enlace",
+  "openDirFailed": "No se pudo abrir la carpeta"
 }

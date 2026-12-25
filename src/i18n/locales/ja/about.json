@@ -4,8 +4,8 @@
   "version": "バージョン{{version}}",
   "runtime": {
     "title": "ランタイム",
-    "electron": "Electron",
-    "chromium": "Chromium",
+    "electron": "エレクトロン",
+    "chromium": "クロミウム",
     "node": "Node.js",
     "platform": "プラットフォーム",
     "dataDir": "データフォルダ",

@@ -1,76 +1,76 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "ความทรงจำของพนักงาน",
+  "dialogTitle": "{{name}} · ความทรงจำของพนักงาน",
+  "description": "ความทรงจำเป็นของสมาชิกนี้ ใช้ร่วมกันได้ในแชทตรงและทุกกลุ่ม และบันทึกเฉพาะสิ่งที่ผู้ใช้พูด รวมถึงข้อเท็จจริง ความชอบ และคำสั่งที่ได้มาจากนั้น",
+  "irreversibleHint": "ความทรงจำจะอยู่บนอุปกรณ์นี้ การลบหรือเคลียร์ไม่สามารถย้อนกลับได้และจะไม่ถูกลบพร้อมกับประวัติการแชท",
+  "count": "{{count}} ความทรงจำ",
+  "loading": "กำลังโหลด…",
+  "empty": "ยังไม่มีความทรงจำ เพิ่มได้ด้านล่าง หรือบอกสมาชิกว่า \"จำว่า…\" ในแชทกลุ่ม",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "เพิ่มความทรงจำด้วยตนเอง",
+    "contentLabel": "เนื้อหาความทรงจำ",
+    "contentPlaceholder": "เช่น ผู้ใช้ชอบคำตอบภาษาจีนแบบกระชับ",
+    "kindLabel": "ประเภท",
+    "submit": "เพิ่มความทรงจำ",
+    "submitting": "กำลังเพิ่ม…",
+    "emptyError": "กรอกเนื้อหาความทรงจำ",
+    "tooLongError": "เนื้อหาความทรงจำต้องไม่เกิน 200 ตัวอักษร"
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "ข้อเท็จจริง",
+    "preference": "ความชอบ",
+    "instruction": "คำสั่ง"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
-    "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "pinned": "ปักหมุด",
+    "superseded": "แทนที่แล้ว",
+    "usedTimes": "ถูกใช้ {{count}} ครั้ง",
+    "updatedAt": "อัปเดต {{time}}",
+    "source": "ข้อความต้นทาง",
+    "noSource": "เพิ่มด้วยตนเอง",
+    "sourceMissing": "ข้อความต้นทางถูกลบ",
+    "pin": "ปักหมุด",
+    "unpin": "เลิกปักหมุด",
+    "edit": "แก้ไข",
+    "delete": "ลบ",
+    "save": "บันทึก",
+    "cancel": "ยกเลิก"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "ปิด",
+    "clearAll": "ลบความทรงจำทั้งหมด"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "ลบความทรงจำทั้งหมดของ \"{{name}}\"?",
+    "description": "นี่จะลบความทรงจำของพนักงานทั้งหมดเกี่ยวกับสมาชิกนี้ (รวมถึงรายการที่ปักหมุดและที่ถูกแทนที่) และไม่สามารถกู้คืนได้; ประวัติการแชทจะไม่ถูกแตะต้อง",
+    "confirm": "ลบความทรงจำทั้งหมด",
+    "cleared": "ลบความทรงจำทั้งหมดของสมาชิกนี้แล้ว"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "อัปเดตความทรงจำแล้ว",
+    "removed": "ลบความทรงจำแล้ว",
+    "pinned": "ปักหมุด",
+    "unpinned": "ยกเลิกการปักหมุด",
+    "added": "เพิ่มความทรงจำแล้ว"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "โหลดความทรงจำล้มเหลว",
+    "notFound": "ไม่พบความทรงจำหรือสมาชิก",
+    "empty": "เนื้อหาความทรงจำไม่สามารถว่างได้",
+    "tooLong": "เนื้อหาความทรงจำต้องไม่เกิน 200 ตัวอักษร",
+    "control": "เนื้อหาความทรงจำมีตัวอักษรควบคุมที่ไม่อนุญาต",
+    "invalidKind": "ชนิดความทรงจำไม่ถูกต้อง",
+    "failed": "การกระทำล้มเหลว: {{message}}"
   },
   "page": {
-    "subtitle": "Review and manage memories per member — edit, pin or delete them directly.",
-    "memberLabel": "Member",
-    "searchPlaceholder": "Search memory content…",
-    "filterKind": "Kind filter",
-    "allKinds": "All kinds",
-    "showSuperseded": "Show superseded",
-    "noMembers": "No members yet. Add one under Members & Roles first.",
-    "filteredEmpty": "No memories match these filters.",
-    "addPinned": "Pin after adding"
+    "subtitle": "ตรวจสอบและจัดการความทรงจำต่อสมาชิก — แก้ไข, ปักหมุด หรือ ลบโดยตรง",
+    "memberLabel": "สมาชิก",
+    "searchPlaceholder": "ค้นหาเนื้อหาความทรงจำ…",
+    "filterKind": "กรองชนิด",
+    "allKinds": "ทุกชนิด",
+    "showSuperseded": "แสดงรายการที่ถูกแทนที่",
+    "noMembers": "ยังไม่มีสมาชิก เพิ่มหนึ่งคนในสมาชิก & บทบาทก่อน",
+    "filteredEmpty": "ไม่มีความทรงจำใดตรงกับตัวกรองเหล่านี้",
+    "addPinned": "ปักหมุดหลังจากเพิ่ม"
   }
 }

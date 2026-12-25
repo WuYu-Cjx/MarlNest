@@ -1,76 +1,76 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "कर्मचारी स्मृति",
+  "dialogTitle": "{{name}} · कर्मचारी स्मृति",
+  "description": "स्मृति इस सदस्य के लिए है, सीधे चैट और सभी समूहों में साझा की जाती है, और केवल वही पकड़ती है जो उपयोगकर्ता ने कहा है साथ ही व्युत्पन्न तथ्य, प्राथमिकताएँ और निर्देश भी।",
+  "irreversibleHint": "स्मृति इस डिवाइस पर रहती है; इसे हटाना या साफ़ करना पूर्ववत नहीं किया जा सकता और यह चैट इतिहास के साथ हटा नहीं जाती।",
+  "count": "{{count}} स्मृतियाँ",
+  "loading": "लोड हो रही हैं…",
+  "empty": "अभी तक कोई स्मृति नहीं है। नीचे एक जोड़ें, या समूह चैट में सदस्य से कहें \"याद रखो…\"।",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "स्मृति मैन्युअली जोड़ें",
+    "contentLabel": "स्मृति सामग्री",
+    "contentPlaceholder": "उदा. उपयोगकर्ता संक्षिप्त चीनी उत्तर पसंद करता है",
+    "kindLabel": "प्रकार",
+    "submit": "स्मृति जोड़ें",
+    "submitting": "जोड़ रहा है…",
+    "emptyError": "स्मृति सामग्री दर्ज करें।",
+    "tooLongError": "स्मृति सामग्री अधिकतम 200 अक्षरों की होनी चाहिए।"
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "तथ्य",
+    "preference": "प्राथमिकता",
+    "instruction": "निर्देश"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
-    "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "pinned": "पिन किया गया",
+    "superseded": "अधिलेखित",
+    "usedTimes": "प्रयोग किया गया {{count}} बार",
+    "updatedAt": "अपडेट किया गया {{time}}",
+    "source": "स्रोत संदेश",
+    "noSource": "मैन्युअली जोड़ा गया",
+    "sourceMissing": "स्रोत संदेश हटाया गया",
+    "pin": "पिन करें",
+    "unpin": "अनपिन करें",
+    "edit": "संपादित करें",
+    "delete": "हटाएँ",
+    "save": "सहेजें",
+    "cancel": "रद्द करें"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "बंद करें",
+    "clearAll": "सारी यादें साफ़ करें"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "\"{{name}}\" की सारी यादें साफ़ करें?",
+    "description": "यह इस सदस्य की हर कर्मचारी स्मृति (पिन की गई और प्रतिस्थापित प्रविष्टियों सहित) को हटा देगा और इसे पूर्ववत नहीं किया जा सकता; चैट इतिहास अछूता रहेगा।",
+    "confirm": "सारी यादें साफ़ करें",
+    "cleared": "इस सदस्य की सभी यादें साफ़ कर दी गईं"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "याददाश्त अपडेट की गई",
+    "removed": "याददाश्त हटा दी गई",
+    "pinned": "पिन किया गया",
+    "unpinned": "अनपिन किया गया",
+    "added": "याददाश्त जोड़ी गई"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "यादें लोड करने में विफल",
+    "notFound": "याददाश्त या सदस्य नहीं मिला।",
+    "empty": "याददाश्त सामग्री खाली नहीं हो सकती।",
+    "tooLong": "याददाश्त सामग्री अधिकतम 200 वर्ण होनी चाहिए।",
+    "control": "याददाश्त सामग्री में निषिद्ध नियंत्रण चरित्र शामिल हैं।",
+    "invalidKind": "अमान्य याददाश्त प्रकार।",
+    "failed": "कार्रवाई विफल: {{message}}"
   },
   "page": {
-    "subtitle": "Review and manage memories per member — edit, pin or delete them directly.",
-    "memberLabel": "Member",
-    "searchPlaceholder": "Search memory content…",
-    "filterKind": "Kind filter",
-    "allKinds": "All kinds",
-    "showSuperseded": "Show superseded",
-    "noMembers": "No members yet. Add one under Members & Roles first.",
-    "filteredEmpty": "No memories match these filters.",
-    "addPinned": "Pin after adding"
+    "subtitle": "सदस्य के अनुसार यादों की समीक्षा और प्रबंधन करें — उन्हें सीधे संपादित, पिन या हटाएं।",
+    "memberLabel": "सदस्य",
+    "searchPlaceholder": "याददाश्त सामग्री खोजें...",
+    "filterKind": "प्रकार फ़िल्टर",
+    "allKinds": "सभी प्रकार",
+    "showSuperseded": "प्रतिस्थापित दिखाएँ",
+    "noMembers": "अभी तक कोई सदस्य नहीं। पहले सदस्य और भूमिकाओं के तहत एक जोड़ें।",
+    "filteredEmpty": "कोई यादें इन फ़िल्टरों से मेल नहीं खातीं।",
+    "addPinned": "जोड़ने के बाद पिन करें"
   }
 }

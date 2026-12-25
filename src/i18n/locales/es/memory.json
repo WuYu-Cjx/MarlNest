@@ -1,66 +1,66 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "Memoria del empleado",
+  "dialogTitle": "{{name}} · Memoria del empleado",
+  "description": "Los recuerdos pertenecen a este miembro, se comparten en chats directos y en todos los grupos, y solo capturan lo que el usuario dijo más hechos, preferencias e instrucciones derivadas.",
+  "irreversibleHint": "Los recuerdos permanecen en este dispositivo; eliminarlos o borrarlos no se puede deshacer y no se eliminan junto con el historial de chat.",
+  "count": "{{count}} recuerdos",
+  "loading": "Cargando…",
+  "empty": "Aún no hay recuerdos. Agrega uno abajo, o dile al miembro \"recuerda…\" en un chat grupal.",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "Agregar un recuerdo manualmente",
+    "contentLabel": "Contenido del recuerdo",
+    "contentPlaceholder": "ej. El usuario prefiere respuestas concisas en chino",
+    "kindLabel": "Tipo",
+    "submit": "Agregar recuerdo",
+    "submitting": "Agregando…",
+    "emptyError": "Ingrese el contenido del recuerdo.",
+    "tooLongError": "El contenido del recuerdo debe tener como máximo 200 caracteres."
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "Hecho",
+    "preference": "Preferencia",
+    "instruction": "Instrucción"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
-    "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "pinned": "Fijado",
+    "superseded": "Reemplazado",
+    "usedTimes": "Usado {{count}} veces",
+    "updatedAt": "Actualizado {{time}}",
+    "source": "Mensaje fuente",
+    "noSource": "Añadido manualmente",
+    "sourceMissing": "Mensaje fuente eliminado",
+    "pin": "Fijar",
+    "unpin": "Desfijar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "save": "Guardar",
+    "cancel": "Cancelar"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "Cerrar",
+    "clearAll": "Borrar todos los recuerdos"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "¿Borrar todos los recuerdos de \"{{name}}\"?",
+    "description": "Esto eliminará todos los recuerdos de los empleados sobre este miembro (incluyendo entradas fijadas y reemplazadas) y no se puede deshacer; el historial de chat permanecerá intacto.",
+    "confirm": "Borrar todos los recuerdos",
+    "cleared": "Todos los recuerdos de este miembro han sido borrados"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "Recuerdo actualizado",
+    "removed": "Recuerdo borrado",
+    "pinned": "Fijado",
+    "unpinned": "Desfijado",
+    "added": "Recuerdo agregado"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "Error al cargar recuerdos",
+    "notFound": "Recuerdo o miembro no encontrado.",
+    "empty": "El contenido del recuerdo no puede estar vacío.",
+    "tooLong": "El contenido del recuerdo debe tener como máximo 200 caracteres.",
+    "control": "El contenido del recuerdo contiene caracteres de control no permitidos.",
+    "invalidKind": "Tipo de recuerdo inválido.",
+    "failed": "Acción fallida: {{message}}"
   },
   "page": {
     "subtitle": "Revisa y gestiona los recuerdos por miembro: edita, fija o elimínalos directamente.",

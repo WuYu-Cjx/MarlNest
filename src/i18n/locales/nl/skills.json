@@ -1,52 +1,52 @@
 {
-  "title": "Skills",
-  "subtitle": "Built-in skills are ready to use; imported skills require risk acknowledgement and manual enablement.",
-  "import": "Import skill",
-  "importHint": "Accepts .zip, .skill or a folder. Imported skills stay disabled.",
-  "builtin": "Built-in",
-  "imported": "Imported",
-  "unreviewed": "Imported skill · content unreviewed",
-  "enabled": "Enabled",
-  "disabled": "Disabled",
-  "attachedCount": "Attached to {{count}} members",
-  "files": "{{count}} files",
-  "openDetail": "View details",
+  "title": "Vaardigheden",
+  "subtitle": "Ingebouwde vaardigheden zijn klaar voor gebruik; Geïmporteerde vaardigheden vereisen erkenning van risico's en handmatige activering.",
+  "import": "Vaardigheid importeren",
+  "importHint": "Accepteert .zip, .skill of een map. Geïmporteerde vaardigheden blijven uitgeschakeld.",
+  "builtin": "Ingebouwd",
+  "imported": "Geïmporteerd",
+  "unreviewed": "Geïmporteerde vaardigheid · inhoud niet beoordeeld",
+  "enabled": "Ingeschakeld",
+  "disabled": "Uitgeschakeld",
+  "attachedCount": "Verbonden aan {{count}} leden",
+  "files": "{{count}} bestanden",
+  "openDetail": "Bekijk details",
   "risk": {
-    "title": "Import risk acknowledgement",
-    "intro": "This package comes from outside Marl Nest. Confirm the following before continuing.",
+    "title": "Erkenning van importrisico's",
+    "intro": "Dit pakket komt van buiten Marl Nest. Bevestig het volgende voordat u doorgaat.",
     "points": [
-      "Skill content is not executed, but the model may read it as reference text.",
-      "Skills may contain incorrect, outdated or biased instructions.",
-      "Script files are displayed only and are never executed by Marl Nest.",
-      "Imported skills stay disabled until you attach them to a member and enable them.",
-      "Do not import packages from unknown sources or containing sensitive information."
+      "Vaardigheidsinhoud wordt niet uitgevoerd, maar het model kan deze als referentietekst lezen.",
+      "Vaardigheden kunnen onjuiste, verouderde of bevooroordeelde instructies bevatten.",
+      "Scriptbestanden worden alleen weergegeven en nooit uitgevoerd door Marl Nest.",
+      "Geïmporteerde vaardigheden blijven uitgeschakeld totdat u ze aan een lid koppelt en inschakelt.",
+      "Importeer geen pakketten uit onbekende bronnen of die gevoelige informatie bevatten."
     ],
-    "checkbox": "I understand and accept these risks",
-    "continue": "Continue import",
-    "cancel": "Cancel"
+    "checkbox": "Ik begrijp en accepteer deze risico's",
+    "continue": "Ga door met importeren",
+    "cancel": "Annuleer"
   },
-  "importDone": "Skill imported and currently disabled.",
+  "importDone": "Vaardigheid geïmporteerd en momenteel uitgeschakeld.",
   "detail": {
-    "title": "Skill details",
+    "title": "Vaardigheidsdetails",
     "body": "SKILL.md body",
-    "files": "Files",
-    "scriptsNotRun": "Not executed",
-    "members": "Attached members",
-    "enable": "Enable skill",
-    "disable": "Disable skill",
-    "delete": "Delete skill",
-    "deleteConfirmTitle": "Delete skill",
-    "deleteConfirmBody": "Attached members will lose this skill immediately. This cannot be undone.",
-    "confirm": "Delete"
+    "files": "Bestanden",
+    "scriptsNotRun": "Niet uitgevoerd",
+    "members": "Bijgevoegde leden",
+    "enable": "Vaardigheid inschakelen",
+    "disable": "Vaardigheid uitschakelen",
+    "delete": "Vaardigheid verwijderen",
+    "deleteConfirmTitle": "Vaardigheid verwijderen",
+    "deleteConfirmBody": "Bijgevoegde leden verliezen deze vaardigheid onmiddellijk. Dit kan niet ongedaan worden gemaakt.",
+    "confirm": "Verwijderen"
   },
   "conflict": {
-    "title": "Duplicate skill name",
-    "body": "A skill with the same name already exists. Choose how to proceed.",
-    "rename": "Keep both",
-    "overwrite": "Overwrite existing"
+    "title": "Dubbele vaardigheidsnaam",
+    "body": "Er bestaat al een vaardigheid met dezelfde naam. Kies hoe u verder wilt gaan.",
+    "rename": "Bewaar beide",
+    "overwrite": "Bestaande overschrijven"
   },
   "errors": {
-    "importFailed": "Import failed: {{message}}",
-    "missingPath": "No skill package selected"
+    "importFailed": "Importeren mislukt: {{message}}",
+    "missingPath": "Geen vaardighedenpakket geselecteerd"
   }
 }

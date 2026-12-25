@@ -1,76 +1,76 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "Geheugen van de werknemer",
+  "dialogTitle": "{{name}} · Werknemersgeheugen",
+  "description": "Herinneringen behoren toe aan dit lid, worden gedeeld via directe chats en alle groepen, en leggen alleen vast wat de gebruiker heeft gezegd plus afgeleide feiten, voorkeuren en instructies.",
+  "irreversibleHint": "Herinneringen blijven op dit apparaat; het verwijderen of wissen ervan kan niet ongedaan worden gemaakt en ze worden niet samen met de chatgeschiedenis verwijderd.",
+  "count": "{{count}} herinneringen",
+  "loading": "Laden…",
+  "empty": "Nog geen herinneringen. Voeg er hieronder een toe, of vertel het lid \"onthoud...\" in een groepschat.",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "Voeg handmatig een herinnering toe",
+    "contentLabel": "Geheugeninhoud",
+    "contentPlaceholder": "bijv. De gebruiker geeft de voorkeur aan beknopte Chinese antwoorden",
+    "kindLabel": "Soort",
+    "submit": "Voeg geheugen toe",
+    "submitting": "Toevoegen…",
+    "emptyError": "Voer de geheugeninhoud in.",
+    "tooLongError": "De geheugeninhoud mag maximaal 200 tekens lang zijn."
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "Feit",
+    "preference": "Voorkeur",
+    "instruction": "Instructie"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
-    "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "pinned": "Vastgezet",
+    "superseded": "Vervangen",
+    "usedTimes": "{{count}} keer gebruikt",
+    "updatedAt": "Bijgewerkt {{time}}",
+    "source": "Bron bericht",
+    "noSource": "Handmatig toegevoegd",
+    "sourceMissing": "Bronbericht verwijderd",
+    "pin": "Vastzetten",
+    "unpin": "Losmaken",
+    "edit": "Bewerken",
+    "delete": "Verwijderen",
+    "save": "Opslaan",
+    "cancel": "Annuleer"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "Sluiten",
+    "clearAll": "Wis alle herinneringen"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "Alle herinneringen aan \"{{name}}\" wissen?",
+    "description": "Hiermee wordt elk werknemersgeheugen van dit lid verwijderd (inclusief vastgezette en vervangen vermeldingen) en kan dit niet ongedaan worden gemaakt; chatgeschiedenis blijft onaangeroerd.",
+    "confirm": "Wis alle herinneringen",
+    "cleared": "Alle herinneringen van dit lid gewist"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "Geheugen bijgewerkt",
+    "removed": "Geheugen verwijderd",
+    "pinned": "Vastgezet",
+    "unpinned": "Losgemaakt",
+    "added": "Geheugen toegevoegd"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "Kan herinneringen niet laden",
+    "notFound": "Geheugen of lid niet gevonden.",
+    "empty": "De geheugeninhoud mag niet leeg zijn.",
+    "tooLong": "De geheugeninhoud mag maximaal 200 tekens lang zijn.",
+    "control": "De geheugeninhoud bevat niet-toegestane controletekens.",
+    "invalidKind": "Ongeldig geheugentype.",
+    "failed": "Actie mislukt: {{message}}"
   },
   "page": {
-    "subtitle": "Review and manage memories per member — edit, pin or delete them directly.",
-    "memberLabel": "Member",
-    "searchPlaceholder": "Search memory content…",
-    "filterKind": "Kind filter",
-    "allKinds": "All kinds",
-    "showSuperseded": "Show superseded",
-    "noMembers": "No members yet. Add one under Members & Roles first.",
-    "filteredEmpty": "No memories match these filters.",
-    "addPinned": "Pin after adding"
+    "subtitle": "Bekijk en beheer herinneringen per lid – bewerk, zet ze vast of verwijder ze rechtstreeks.",
+    "memberLabel": "Lid",
+    "searchPlaceholder": "Geheugeninhoud zoeken...",
+    "filterKind": "Soort filter",
+    "allKinds": "Alle soorten",
+    "showSuperseded": "Toon vervangen",
+    "noMembers": "Nog geen leden. Voeg er eerst een toe onder Leden en rollen.",
+    "filteredEmpty": "Er zijn geen herinneringen die overeenkomen met deze filters.",
+    "addPinned": "Vastzetten na toevoegen"
   }
 }

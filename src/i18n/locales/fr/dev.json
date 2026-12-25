@@ -1,144 +1,144 @@
 {
-  "subtitle": "S07 preview of every component state, for development acceptance only.",
+  "subtitle": "Aperçu S07 de chaque état de composant, pour acceptation du développement uniquement.",
   "typography": {
-    "section": "Typography",
-    "sample": "Multiple AI models. One team. One answer.",
-    "largeTitle": "Large Title",
-    "title1": "Title 1",
-    "title2": "Title 2",
-    "title3": "Title 3",
-    "headline": "Headline",
-    "body": "Body",
-    "callout": "Callout",
-    "subheadline": "Subheadline",
-    "footnote": "Footnote",
-    "caption": "Caption"
+    "section": "Typographie",
+    "sample": "Plusieurs modèles d'IA. Une équipe. Une réponse.",
+    "largeTitle": "Grand titre",
+    "title1": "Titre 1",
+    "title2": "Titre 2",
+    "title3": "Titre 3",
+    "headline": "Titre",
+    "body": "Corps",
+    "callout": "Légende",
+    "subheadline": "Sous-titre",
+    "footnote": "Note de bas de page",
+    "caption": "Légende"
   },
   "button": {
-    "section": "Button",
-    "prominent": "Prominent",
-    "glass": "Glass",
-    "plain": "Plain",
-    "destructive": "Destructive",
-    "loading": "Loading",
-    "disabled": "Disabled",
-    "icon": "Icon button",
-    "small": "Small",
-    "medium": "Medium",
-    "large": "Large"
+    "section": "Bouton",
+    "prominent": "Proéminent",
+    "glass": "Verre",
+    "plain": "Plaine",
+    "destructive": "Destructeur",
+    "loading": "Chargement",
+    "disabled": "Désactivé",
+    "icon": "Bouton icône",
+    "small": "Petit",
+    "medium": "Moyen",
+    "large": "Grand"
   },
   "input": {
-    "section": "Input",
-    "label": "Model name",
-    "placeholder": "e.g. gpt-4o-mini",
-    "disabledPlaceholder": "Disabled",
-    "invalidLabel": "Invalid example",
-    "invalidPlaceholder": "deepseek-v3",
-    "hint": "Invalid value, please check and try again."
+    "section": "Entrée",
+    "label": "Nom du modèle",
+    "placeholder": "par ex. gpt-4o-mini",
+    "disabledPlaceholder": "Désactivé",
+    "invalidLabel": "Exemple invalide",
+    "invalidPlaceholder": "recherche profonde-v3",
+    "hint": "Valeur non valide, veuillez vérifier et réessayer."
   },
   "textarea": {
-    "section": "Textarea",
-    "label": "System prompt",
-    "placeholder": "Enter prompt content",
-    "disabledPlaceholder": "Disabled"
+    "section": "Zone de texte",
+    "label": "Invite système",
+    "placeholder": "Saisir le contenu de l'invite",
+    "disabledPlaceholder": "Désactivé"
   },
   "select": {
-    "section": "Select",
-    "label": "Role",
-    "placeholder": "Select a role",
-    "frontend": "Frontend Engineer",
-    "backend": "Backend Engineer",
-    "designer": "UI Designer",
-    "disabled": "Disabled select",
-    "disabledOption": "Disabled option"
+    "section": "Sélectionnez",
+    "label": "Rôle",
+    "placeholder": "Sélectionnez un rôle",
+    "frontend": "Ingénieur front-end",
+    "backend": "Ingénieur back-end",
+    "designer": "Concepteur d'interface utilisateur",
+    "disabled": "Sélection désactivée",
+    "disabledOption": "Option désactivée"
   },
   "switch": {
-    "section": "Switch",
-    "label": "Follow system theme",
-    "disabled": "Disabled switch"
+    "section": "Changer",
+    "label": "Suivre le thème du système",
+    "disabled": "Commutateur désactivé"
   },
   "checkbox": {
-    "section": "Checkbox",
-    "label": "I understand the risk and still want to import",
-    "checked": "Checked by default",
-    "disabled": "Disabled",
-    "indeterminate": "Indeterminate"
+    "section": "Case à cocher",
+    "label": "Je comprends le risque et je souhaite quand même importer",
+    "checked": "Coché par défaut",
+    "disabled": "Désactivé",
+    "indeterminate": "Indéterminé"
   },
   "dialog": {
-    "section": "Dialog",
-    "open": "Open dialog",
-    "title": "Edit member",
-    "description": "Changes take effect after saving. Press Esc or click the overlay to close.",
-    "nameLabel": "Member name",
-    "namePlaceholder": "e.g. Lin",
-    "cancel": "Cancel",
-    "confirm": "Save changes"
+    "section": "Boîte de dialogue",
+    "open": "Ouvrir la boîte de dialogue",
+    "title": "Modifier le membre",
+    "description": "Les modifications prennent effet après l'enregistrement. Appuyez sur Échap ou cliquez sur la superposition pour fermer.",
+    "nameLabel": "Nom du membre",
+    "namePlaceholder": "par ex. Lin",
+    "cancel": "Annuler",
+    "confirm": "Enregistrer les modifications"
   },
   "confirm": {
-    "section": "ConfirmDialog",
-    "open": "Open confirm dialog",
-    "title": "Delete this member?",
-    "description": "The member will be removed from the roster. Historical messages are kept.",
-    "cancel": "Cancel",
-    "confirm": "Delete"
+    "section": "Boîte de dialogue Confirmer",
+    "open": "Ouvrir la boîte de dialogue de confirmation",
+    "title": "Supprimer ce membre ?",
+    "description": "Le membre sera retiré de la liste. Les messages historiques sont conservés.",
+    "cancel": "Annuler",
+    "confirm": "Supprimer"
   },
   "toast": {
     "section": "Toast",
-    "default": "Notice",
-    "success": "Saved successfully",
-    "error": "Operation failed",
-    "warning": "Usage limit approaching",
-    "body": "This is a sample notification."
+    "default": "Avis",
+    "success": "Enregistré avec succès",
+    "error": "L'opération a échoué",
+    "warning": "La limite d'utilisation approche",
+    "body": "Ceci est un exemple de notification."
   },
   "tooltip": {
-    "section": "Tooltip",
-    "trigger": "Hover for tooltip",
-    "content": "Additional information goes here"
+    "section": "Info-bulle",
+    "trigger": "Survolez l'info-bulle",
+    "content": "Des informations supplémentaires vont ici"
   },
   "popover": {
     "section": "Popover",
-    "trigger": "Open popover",
-    "title": "Popover title",
-    "body": "Put any content inside. Press Esc or click outside to close."
+    "trigger": "Ouvrir le popover",
+    "title": "Titre du pop-over",
+    "body": "Mettez n’importe quel contenu à l’intérieur. Appuyez sur Échap ou cliquez à l'extérieur pour fermer."
   },
   "dropdown": {
-    "section": "Dropdown",
-    "trigger": "More actions",
+    "section": "Liste déroulante",
+    "trigger": "Plus de propositions",
     "label": "Actions",
-    "edit": "Edit",
-    "duplicate": "Duplicate",
-    "disabled": "Unavailable",
-    "delete": "Delete"
+    "edit": "Modifier",
+    "duplicate": "Dupliquer",
+    "disabled": "Indisponible",
+    "delete": "Supprimer"
   },
   "tabs": {
-    "section": "Tabs",
-    "overview": "Overview",
-    "members": "Members",
-    "usage": "Usage",
-    "overviewContent": "Overview panel content.",
-    "membersContent": "Members panel content.",
-    "usageContent": "Usage panel content."
+    "section": "Onglets",
+    "overview": "Aperçu",
+    "members": "Membres",
+    "usage": "Utilisation",
+    "overviewContent": "Contenu du panneau de présentation.",
+    "membersContent": "Contenu du panneau des membres.",
+    "usageContent": "Contenu du panneau d'utilisation."
   },
   "badge": {
-    "section": "Badge",
-    "default": "Default",
-    "secondary": "Secondary",
-    "outline": "Outline",
-    "success": "Success",
-    "warning": "Warning",
+    "section": "Insigne",
+    "default": "Par défaut",
+    "secondary": "Secondaire",
+    "outline": "Aperçu",
+    "success": "Succès",
+    "warning": "Avertissement",
     "destructive": "Danger"
   },
   "avatar": {
-    "section": "Avatar",
-    "note": "CJK names use the first character, Latin names the first letter, with colours from a fixed palette."
+    "section": "avatar",
+    "note": "Les noms CJK utilisent le premier caractère, les noms latins la première lettre, avec les couleurs d'une palette fixe."
   },
   "empty": {
-    "section": "EmptyState",
-    "title": "No conversations yet",
-    "description": "Connect a model to start chatting with AI employees.",
-    "action": "New chat"
+    "section": "État vide",
+    "title": "Aucune conversation pour l'instant",
+    "description": "Connectez un modèle pour commencer à discuter avec les employés d'IA.",
+    "action": "Nouvelle discussion"
   },
   "skeleton": {
-    "section": "Skeleton"
+    "section": "Squelette"
   }
 }

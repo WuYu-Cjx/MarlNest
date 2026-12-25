@@ -1,76 +1,76 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "Pamięć pracownika",
+  "dialogTitle": "{{name}} · Pamięć pracownika",
+  "description": "Wspomnienia należą do tego członka, są udostępniane w bezpośrednich czatach i wszystkich grupach, i przechowują tylko to, co użytkownik powiedział, oraz wyprowadzone fakty, preferencje i instrukcje.",
+  "irreversibleHint": "Wspomnienia pozostają na tym urządzeniu; ich usunięcie lub wyczyszczenie jest nieodwracalne i nie są usuwane razem z historią czatu.",
+  "count": "{{count}} wspomnienia",
+  "loading": "Ładowanie…",
+  "empty": "Brak wspomnień. Dodaj jedno poniżej lub powiedz członkowi „zapamiętaj…” w czacie grupowym.",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "Dodaj wspomnienie ręcznie",
+    "contentLabel": "Zawartość wspomnienia",
+    "contentPlaceholder": "domyślnie: Użytkownik woli zwięzłe odpowiedzi w języku chińskim",
+    "kindLabel": "Rodzaj",
+    "submit": "Dodaj wspomnienie",
+    "submitting": "Dodawanie…",
+    "emptyError": "Wprowadź zawartość wspomnienia.",
+    "tooLongError": "Zawartość wspomnienia musi mieć maksymalnie 200 znaków."
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "Fakt",
+    "preference": "Preferencja",
+    "instruction": "Instrukcja"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
-    "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "pinned": "Przypięte",
+    "superseded": "Zastąpione",
+    "usedTimes": "Użyto {{count}} razy",
+    "updatedAt": "Zaktualizowano {{time}}",
+    "source": "Źródłowa wiadomość",
+    "noSource": "Dodano ręcznie",
+    "sourceMissing": "Wiadomość źródłowa usunięta",
+    "pin": "Przypnij",
+    "unpin": "Odepnij",
+    "edit": "Edytuj",
+    "delete": "Usuń",
+    "save": "Zapisz",
+    "cancel": "Anuluj"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "Zamknij",
+    "clearAll": "Wyczyść wszystkie wspomnienia"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "Wyczyścić wszystkie wspomnienia o „{{name}}”?",
+    "description": "To usuwa każde wspomnienie tego członka przez pracowników (w tym przypięte i zastąpione wpisy) i nie można tego cofnąć; historia czatu pozostaje nietknięta.",
+    "confirm": "Wyczyść wszystkie wspomnienia",
+    "cleared": "Wszystkie wspomnienia o tym członku zostały wyczyszczone"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "Pamięć zaktualizowana",
+    "removed": "Pamięć usunięta",
+    "pinned": "Przypięte",
+    "unpinned": "Odpięte",
+    "added": "Dodano pamięć"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "Nie udało się załadować wspomnień",
+    "notFound": "Nie znaleziono pamięci ani członka.",
+    "empty": "Zawartość pamięci nie może być pusta.",
+    "tooLong": "Zawartość pamięci może mieć maksymalnie 200 znaków.",
+    "control": "Zawartość pamięci zawiera niedozwolone znaki sterujące.",
+    "invalidKind": "Nieprawidłowy rodzaj pamięci.",
+    "failed": "Niepowodzenie akcji: {{message}}"
   },
   "page": {
-    "subtitle": "Review and manage memories per member — edit, pin or delete them directly.",
-    "memberLabel": "Member",
-    "searchPlaceholder": "Search memory content…",
-    "filterKind": "Kind filter",
-    "allKinds": "All kinds",
-    "showSuperseded": "Show superseded",
-    "noMembers": "No members yet. Add one under Members & Roles first.",
-    "filteredEmpty": "No memories match these filters.",
-    "addPinned": "Pin after adding"
+    "subtitle": "Przeglądaj i zarządzaj wspomnieniami według członka — edytuj, przypinaj lub usuwaj je bezpośrednio.",
+    "memberLabel": "Członek",
+    "searchPlaceholder": "Szukaj w treści wspomnień…",
+    "filterKind": "Filtr rodzaju",
+    "allKinds": "Wszystkie rodzaje",
+    "showSuperseded": "Pokaż zastąpione",
+    "noMembers": "Brak jeszcze członków. Najpierw dodaj jednego w sekcji Członkowie i role.",
+    "filteredEmpty": "Żadne wspomnienia nie pasują do tych filtrów.",
+    "addPinned": "Przypnij po dodaniu"
   }
 }

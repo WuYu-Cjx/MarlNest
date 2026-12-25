@@ -1,40 +1,40 @@
 {
   "appName": "Marl Nest",
   "actions": {
-    "close": "Close",
-    "cancel": "Cancel",
-    "confirm": "Confirm",
-    "save": "Save"
+    "close": "Chiudi",
+    "cancel": "Annulla",
+    "confirm": "Conferma",
+    "save": "Salva"
   },
   "page": {
-    "placeholderTitle": "Module in progress",
-    "placeholderDescription": "\"{{module}}\" will be available in a later phase. This is a placeholder page."
+    "placeholderTitle": "Modulo in corso",
+    "placeholderDescription": "«{{module}}» sarà disponibile in una fase successiva. Questa è una pagina segnaposto."
   },
   "appearance": {
-    "title": "Appearance",
-    "themeTitle": "Theme",
-    "fontTitle": "Text Size",
+    "title": "Aspetto",
+    "themeTitle": "Tema",
+    "fontTitle": "Dimensione del testo",
     "theme": {
-      "light": "Light",
-      "dark": "Dark",
-      "system": "System"
+      "light": "Chiaro",
+      "dark": "Scuro",
+      "system": "Sistema"
     },
     "font": {
-      "sm": "Small",
-      "md": "Default",
-      "lg": "Large",
-      "xl": "Extra Large"
+      "sm": "Piccolo",
+      "md": "Predefinito",
+      "lg": "Grande",
+      "xl": "Molto grande"
     }
   },
   "errors": {
-    "requestFailed": "Request failed"
+    "requestFailed": "Richiesta fallita"
   },
-  "devPreview": "Component preview",
+  "devPreview": "Anteprima del componente",
   "window": {
-    "minimize": "Minimize",
-    "maximize": "Maximize",
-    "restore": "Restore",
-    "close": "Close"
+    "minimize": "Ridurre al minimo",
+    "maximize": "Massimizzare",
+    "restore": "Ripristina",
+    "close": "Chiudi"
   },
   "firstRun": {
     "title": "Scegli la lingua",

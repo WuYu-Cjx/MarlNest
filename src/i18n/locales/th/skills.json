@@ -1,52 +1,52 @@
 {
-  "title": "Skills",
-  "subtitle": "Built-in skills are ready to use; imported skills require risk acknowledgement and manual enablement.",
-  "import": "Import skill",
-  "importHint": "Accepts .zip, .skill or a folder. Imported skills stay disabled.",
-  "builtin": "Built-in",
-  "imported": "Imported",
-  "unreviewed": "Imported skill · content unreviewed",
-  "enabled": "Enabled",
-  "disabled": "Disabled",
-  "attachedCount": "Attached to {{count}} members",
-  "files": "{{count}} files",
-  "openDetail": "View details",
+  "title": "ทักษะ",
+  "subtitle": "ทักษะที่ติดตั้งมาแล้วพร้อมใช้งาน; ทักษะที่นำเข้า จำเป็นต้องยอมรับความเสี่ยงและเปิดใช้งานด้วยตนเอง",
+  "import": "นำเข้าทักษะ",
+  "importHint": "รองรับ .zip, .skill หรือโฟลเดอร์ ทักษะที่นำเข้าจะยังไม่ถูกเปิดใช้งาน",
+  "builtin": "ติดตั้งมาแล้ว",
+  "imported": "นำเข้า",
+  "unreviewed": "ทักษะที่นำเข้า · เนื้อหายังไม่ได้รับการตรวจสอบ",
+  "enabled": "เปิดใช้งาน",
+  "disabled": "ปิดใช้งาน",
+  "attachedCount": "แนบกับสมาชิก {{count}} คน",
+  "files": "{{count}} ไฟล์",
+  "openDetail": "ดูรายละเอียด",
   "risk": {
-    "title": "Import risk acknowledgement",
-    "intro": "This package comes from outside Marl Nest. Confirm the following before continuing.",
+    "title": "การยอมรับความเสี่ยงจากการนำเข้า",
+    "intro": "แพ็กเกจนี้มาจากภายนอก Marl Nest ยืนยันสิ่งต่อไปนี้ก่อนดำเนินการต่อ",
     "points": [
-      "Skill content is not executed, but the model may read it as reference text.",
-      "Skills may contain incorrect, outdated or biased instructions.",
-      "Script files are displayed only and are never executed by Marl Nest.",
-      "Imported skills stay disabled until you attach them to a member and enable them.",
-      "Do not import packages from unknown sources or containing sensitive information."
+      "เนื้อหาของทักษะจะไม่ถูกประมวลผล แต่โมเดลอาจอ่านเป็นข้อความอ้างอิง",
+      "ทักษะอาจมีคำสั่งที่ไม่ถูกต้อง ล้าสมัย หรือมีอคติ",
+      "ไฟล์สคริปต์จะแสดงเฉพาะและจะไม่ถูกประมวลผลโดย Marl Nest",
+      "ทักษะที่นำเข้าจะยังปิดอยู่จนกว่าคุณจะแนบเข้ากับสมาชิกและเปิดใช้งาน",
+      "ไม่ควรนำเข้าแพ็กเกจจากแหล่งที่ไม่รู้จักหรือมีข้อมูลที่ละเอียดอ่อน"
     ],
-    "checkbox": "I understand and accept these risks",
-    "continue": "Continue import",
-    "cancel": "Cancel"
+    "checkbox": "ฉันเข้าใจและยอมรับความเสี่ยงเหล่านี้",
+    "continue": "ดำเนินการนำเข้า",
+    "cancel": "ยกเลิก"
   },
-  "importDone": "Skill imported and currently disabled.",
+  "importDone": "ทักษะถูกนำเข้าแล้วและปัจจุบันปิดใช้งาน",
   "detail": {
-    "title": "Skill details",
-    "body": "SKILL.md body",
-    "files": "Files",
-    "scriptsNotRun": "Not executed",
-    "members": "Attached members",
-    "enable": "Enable skill",
-    "disable": "Disable skill",
-    "delete": "Delete skill",
-    "deleteConfirmTitle": "Delete skill",
-    "deleteConfirmBody": "Attached members will lose this skill immediately. This cannot be undone.",
-    "confirm": "Delete"
+    "title": "รายละเอียดทักษะ",
+    "body": "เนื้อหา SKILL.md",
+    "files": "ไฟล์",
+    "scriptsNotRun": "ไม่ได้ประมวลผล",
+    "members": "สมาชิกที่แนบ",
+    "enable": "เปิดใช้งานทักษะ",
+    "disable": "ปิดใช้งานทักษะ",
+    "delete": "ลบทักษะ",
+    "deleteConfirmTitle": "ลบทักษะ",
+    "deleteConfirmBody": "สมาชิกที่แนบมาจะสูญเสียทักษะนี้ทันที ไม่สามารถย้อนกลับได้",
+    "confirm": "ลบ"
   },
   "conflict": {
-    "title": "Duplicate skill name",
-    "body": "A skill with the same name already exists. Choose how to proceed.",
-    "rename": "Keep both",
-    "overwrite": "Overwrite existing"
+    "title": "ชื่อทักษะซ้ำ",
+    "body": "มีทักษะที่มีชื่อเดียวกันอยู่แล้ว เลือกวิธีดำเนินการต่อ",
+    "rename": "เก็บทั้งสอง",
+    "overwrite": "เขียนทับของเดิม"
   },
   "errors": {
-    "importFailed": "Import failed: {{message}}",
-    "missingPath": "No skill package selected"
+    "importFailed": "การนำเข้าไม่สำเร็จ: {{message}}",
+    "missingPath": "ไม่ได้เลือกแพ็กเกจทักษะ"
   }
 }

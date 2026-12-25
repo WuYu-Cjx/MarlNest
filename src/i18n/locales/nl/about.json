@@ -1,59 +1,59 @@
 {
-  "title": "About",
-  "subtitle": "Version, runtime, keyboard shortcuts and licenses.",
-  "version": "Version {{version}}",
+  "title": "Over",
+  "subtitle": "Versie, runtime, sneltoetsen en licenties.",
+  "version": "Versie {{version}}",
   "runtime": {
-    "title": "Runtime",
-    "electron": "Electron",
-    "chromium": "Chromium",
-    "node": "Node.js",
+    "title": "Looptijd",
+    "electron": "Elektron",
+    "chromium": "Chroom",
+    "node": "Knooppunt.js",
     "platform": "Platform",
-    "dataDir": "Data folder",
-    "openDataDir": "Open data folder",
-    "openLogsDir": "Open logs folder"
+    "dataDir": "Gegevensmap",
+    "openDataDir": "Gegevensmap openen",
+    "openLogsDir": "Open de map Logboeken"
   },
   "shortcuts": {
-    "title": "Keyboard shortcuts",
-    "description": "Every shortcut is listed below. Entries marked Coming soon take effect in a later version.",
-    "openSheet": "Open shortcut cheat sheet (Ctrl + /)",
+    "title": "Sneltoetsen",
+    "description": "Elke snelkoppeling wordt hieronder vermeld. Inzendingen gemarkeerd als Binnenkort worden van kracht in een latere versie.",
+    "openSheet": "Snelkoppelingspiekbriefje openen (Ctrl + /)",
     "scopes": {
-      "global": "Global",
-      "chat": "Chat",
+      "global": "Globaal",
+      "chat": "Chatten",
       "team": "Team",
-      "hint": "Help"
+      "hint": "Hulp"
     },
     "status": {
-      "unimplemented": "Coming soon"
+      "unimplemented": "Binnenkort beschikbaar"
     },
     "actions": {
-      "nav": "Switch to Dashboard / Solo Chat / Team Rooms / Tasks / Members & Roles / Model Providers / Skills / Floating Window / Settings",
-      "settings": "Open settings",
-      "about": "Open about (shortcut table)",
-      "toggleSidebar": "Collapse / expand sidebar",
-      "toggleFloating": "Show / hide floating window",
-      "toggleTheme": "Quick switch between day and night theme",
-      "quickSwitch": "Quick switch conversations",
-      "send": "Send message",
-      "newline": "Insert line break",
-      "pauseResume": "Pause / resume the current task",
-      "cancelRun": "Cancel the current task",
-      "newChat": "New solo chat",
-      "newTeam": "New team room",
-      "newTask": "New task",
-      "summarizeNow": "End this round now and let the secretary summarize",
-      "shortcutSheet": "Open / close shortcut cheat sheet"
+      "nav": "Schakel over naar Dashboard / Solo Chat / Teamkamers / Taken / Leden en rollen / Modelaanbieders / Vaardigheden / Zwevend venster / Instellingen",
+      "settings": "Instellingen openen",
+      "about": "Open over (snelkoppelingstabel)",
+      "toggleSidebar": "Zijbalk samenvouwen/uitvouwen",
+      "toggleFloating": "Zwevend venster tonen/verbergen",
+      "toggleTheme": "Snel schakelen tussen dag- en nachtthema",
+      "quickSwitch": "Snel wisselen van gesprekken",
+      "send": "Bericht verzenden",
+      "newline": "Regeleinde invoegen",
+      "pauseResume": "Pauzeer/hervat de huidige taak",
+      "cancelRun": "Annuleer de huidige taak",
+      "newChat": "Nieuwe solo-chat",
+      "newTeam": "Nieuwe teamkamer",
+      "newTask": "Nieuwe taak",
+      "summarizeNow": "Beëindig deze ronde nu en laat de secretaris samenvatten",
+      "shortcutSheet": "Snelkoppelingspiekbriefje openen/sluiten"
     }
   },
   "shortcutSheet": {
-    "open": "Shortcut cheat sheet",
-    "title": "Keyboard shortcuts",
-    "description": "Press Esc or Ctrl + / again to close."
+    "open": "Snelkoppeling spiekbriefje",
+    "title": "Sneltoetsen",
+    "description": "Druk nogmaals op Esc of Ctrl + / om te sluiten."
   },
   "license": {
-    "title": "License and third-party components",
-    "body": "Marl Nest Community Edition is open source under AGPL-3.0-only; the Enterprise Edition is offered under a separate commercial license. The interface and features use open-source components such as Electron, React, better-sqlite3, i18next, lucide-react and Tailwind CSS, each under its original license.",
-    "electron": "Visit the Electron website"
+    "title": "Licentie en componenten van derden",
+    "body": "Marl Nest Community Edition is alleen open source onder AGPL-3.0; de Enterprise Edition wordt aangeboden onder een afzonderlijke commerciële licentie. De interface en functies maken gebruik van open-sourcecomponenten zoals Electron, React, better-sqlite3, i18next, lucide-react en Tailwind CSS, elk onder de oorspronkelijke licentie.",
+    "electron": "Bezoek de Electron-website"
   },
-  "openFailed": "Could not open the link",
-  "openDirFailed": "Could not open the folder"
+  "openFailed": "Kon de link niet openen",
+  "openDirFailed": "Kan de map niet openen"
 }

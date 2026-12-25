@@ -69,19 +69,19 @@
     "sendFailed": "送信できませんでした",
     "deepThink": "深く考える",
     "deepThinkOn": "深い思考がオン：推論モードを強制します。もう一度クリックでオフ",
-    "workspace": "Task folder",
-    "workspaceDefault": "Whole computer",
-    "workspaceTitle": "Task folder: {{path}} (click to change folder)",
-    "workspaceDefaultTitle": "Task folder: whole computer (default; click to choose a folder)",
-    "workspaceClear": "Use whole computer",
-    "thinkingTitle": "Thinking strength",
-    "thinkingHint": "Higher values favour deeper reasoning. 0 leaves the choice to the system.",
-    "thinkingStrength": "Strength",
+    "workspace": "タスクフォルダ",
+    "workspaceDefault": "コンピュータ全体",
+    "workspaceTitle": "タスクフォルダ: {{path}}（フォルダを変更するにはクリック）",
+    "workspaceDefaultTitle": "タスクフォルダ: コンピュータ全体（デフォルト; フォルダを選択するにはクリック）",
+    "workspaceClear": "コンピュータ全体を使用",
+    "thinkingTitle": "思考の強さ",
+    "thinkingHint": "値が高いほど深い推論を優先します。0はシステムに選択を任せます。",
+    "thinkingStrength": "強さ",
     "thinkingLevels": {
-      "0": "Automatic",
-      "1": "Low",
-      "2": "Medium",
-      "3": "High"
+      "0": "自動",
+      "1": "低",
+      "2": "中",
+      "3": "高"
     }
   },
   "message": {
@@ -272,15 +272,15 @@
     "alwaysAllowedToast": "この会話は完全権限に切り替わりました"
   },
   "usage": {
-    "label": "Usage",
-    "loading": "Loading…",
-    "unknown": "Unknown",
-    "tokensIn": "In {{value}}",
-    "tokensOut": "Out {{value}}",
-    "requests": "{{value}} requests",
+    "label": "使用状況",
+    "loading": "読み込み中…",
+    "unknown": "不明",
+    "tokensIn": "入力 {{value}}",
+    "tokensOut": "出力 {{value}}",
+    "requests": "{{value}} リクエスト",
     "cost": "{{value}}",
-    "contextRemaining": "Context left {{value}}",
-    "quotaRemaining": "Quota left {{value}}",
-    "quotaUnlimited": "Unlimited"
+    "contextRemaining": "残りのコンテキスト {{value}}",
+    "quotaRemaining": "残りのクォータ {{value}}",
+    "quotaUnlimited": "無制限"
   }
 }

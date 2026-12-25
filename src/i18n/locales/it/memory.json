@@ -1,76 +1,76 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "Memoria del dipendente",
+  "dialogTitle": "{{name}} · Memoria del dipendente",
+  "description": "I ricordi appartengono a questo membro, sono condivisi tra chat dirette e tutti i gruppi, e catturano solo ciò che l'utente ha detto più fatti derivati, preferenze e istruzioni.",
+  "irreversibleHint": "I ricordi rimangono su questo dispositivo; cancellarli o eliminarli non può essere annullato e non vengono rimossi insieme alla cronologia delle chat.",
+  "count": "{{count}} ricordi",
+  "loading": "Caricamento…",
+  "empty": "Nessun ricordo ancora. Aggiungine uno qui sotto, oppure dì al membro \"ricorda…\" in una chat di gruppo.",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "Aggiungi un ricordo manualmente",
+    "contentLabel": "Contenuto del ricordo",
+    "contentPlaceholder": "es. L'utente preferisce risposte cinesi concise",
+    "kindLabel": "Tipo",
+    "submit": "Aggiungi ricordo",
+    "submitting": "Aggiunta in corso…",
+    "emptyError": "Inserisci il contenuto del ricordo.",
+    "tooLongError": "Il contenuto del ricordo deve essere al massimo di 200 caratteri."
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "Fatto",
+    "preference": "Preferenza",
+    "instruction": "Istruzione"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
-    "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "pinned": "Fissato",
+    "superseded": "Sostituito",
+    "usedTimes": "Utilizzato {{count}} volte",
+    "updatedAt": "Aggiornato {{time}}",
+    "source": "Messaggio originale",
+    "noSource": "Aggiunto manualmente",
+    "sourceMissing": "Messaggio originale eliminato",
+    "pin": "Fissa",
+    "unpin": "Rimuovi fissaggio",
+    "edit": "Modifica",
+    "delete": "Elimina",
+    "save": "Salva",
+    "cancel": "Annulla"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "Chiudi",
+    "clearAll": "Cancella tutte le memorie"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "Cancellare tutte le memorie di \"{{name}}\"?",
+    "description": "Questo elimina ogni memoria dei dipendenti su questo membro (incluse le voci fissate e sostituite) e non può essere annullato; la cronologia della chat rimane intatta.",
+    "confirm": "Cancella tutte le memorie",
+    "cleared": "Tutte le memorie di questo membro sono state cancellate"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "Memoria aggiornata",
+    "removed": "Memoria cancellata",
+    "pinned": "Fissato",
+    "unpinned": "Non fissato",
+    "added": "Memoria aggiunta"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "Impossibile caricare le memorie",
+    "notFound": "Memoria o membro non trovato.",
+    "empty": "Il contenuto della memoria non può essere vuoto.",
+    "tooLong": "Il contenuto della memoria deve essere al massimo di 200 caratteri.",
+    "control": "Il contenuto della memoria contiene caratteri di controllo non consentiti.",
+    "invalidKind": "Tipo di memoria non valido.",
+    "failed": "Azione fallita: {{message}}"
   },
   "page": {
-    "subtitle": "Review and manage memories per member — edit, pin or delete them directly.",
-    "memberLabel": "Member",
-    "searchPlaceholder": "Search memory content…",
-    "filterKind": "Kind filter",
-    "allKinds": "All kinds",
-    "showSuperseded": "Show superseded",
-    "noMembers": "No members yet. Add one under Members & Roles first.",
-    "filteredEmpty": "No memories match these filters.",
-    "addPinned": "Pin after adding"
+    "subtitle": "Revisiona e gestisci le memorie per membro — modifica, fissa o elimina direttamente.",
+    "memberLabel": "Membro",
+    "searchPlaceholder": "Cerca nel contenuto della memoria…",
+    "filterKind": "Filtro per tipo",
+    "allKinds": "Tutti i tipi",
+    "showSuperseded": "Mostra le sostituite",
+    "noMembers": "Nessun membro ancora. Aggiungine uno prima in Membri & Ruoli.",
+    "filteredEmpty": "Nessuna memoria corrisponde a questi filtri.",
+    "addPinned": "Fissa dopo l'aggiunta"
   }
 }

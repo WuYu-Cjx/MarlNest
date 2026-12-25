@@ -1,52 +1,52 @@
 {
-  "title": "Skills",
-  "subtitle": "Built-in skills are ready to use; imported skills require risk acknowledgement and manual enablement.",
-  "import": "Import skill",
-  "importHint": "Accepts .zip, .skill or a folder. Imported skills stay disabled.",
-  "builtin": "Built-in",
-  "imported": "Imported",
-  "unreviewed": "Imported skill · content unreviewed",
-  "enabled": "Enabled",
-  "disabled": "Disabled",
-  "attachedCount": "Attached to {{count}} members",
-  "files": "{{count}} files",
-  "openDetail": "View details",
+  "title": "기술",
+  "subtitle": "내장 기술은 바로 사용할 수 있으며, 가져온 기술은 위험 인식과 수동 활성화가 필요합니다.",
+  "import": "기술 가져오기",
+  "importHint": ".zip, .skill 또는 폴더를 허용합니다. 가져온 기술은 비활성 상태로 유지됩니다.",
+  "builtin": "내장",
+  "imported": "가져온",
+  "unreviewed": "가져온 기술 · 내용 검토되지 않음",
+  "enabled": "활성화됨",
+  "disabled": "비활성화됨",
+  "attachedCount": "{{count}}명에게 첨부됨",
+  "files": "{{count}}개의 파일",
+  "openDetail": "세부정보 보기",
   "risk": {
-    "title": "Import risk acknowledgement",
-    "intro": "This package comes from outside Marl Nest. Confirm the following before continuing.",
+    "title": "가져오기 위험 인식",
+    "intro": "이 패키지는 Marl Nest 외부에서 가져온 것입니다. 계속하기 전에 다음 사항을 확인하세요.",
     "points": [
-      "Skill content is not executed, but the model may read it as reference text.",
-      "Skills may contain incorrect, outdated or biased instructions.",
-      "Script files are displayed only and are never executed by Marl Nest.",
-      "Imported skills stay disabled until you attach them to a member and enable them.",
-      "Do not import packages from unknown sources or containing sensitive information."
+      "기술 내용은 실행되지 않지만 모델이 참조 텍스트로 읽을 수 있습니다.",
+      "기술에는 잘못되거나 오래되었거나 편향된 지침이 포함될 수 있습니다.",
+      "스크립트 파일은 보여지기만 하며 Marl Nest에 의해 실행되지 않습니다.",
+      "가져온 기술은 멤버에게 첨부하고 활성화할 때까지 비활성 상태로 유지됩니다.",
+      "알 수 없는 출처나 민감한 정보를 포함하는 패키지를 가져오지 마세요."
     ],
-    "checkbox": "I understand and accept these risks",
-    "continue": "Continue import",
-    "cancel": "Cancel"
+    "checkbox": "이러한 위험을 이해하고 수락합니다",
+    "continue": "가져오기 계속",
+    "cancel": "취소"
   },
-  "importDone": "Skill imported and currently disabled.",
+  "importDone": "기술이 가져와졌으며 현재 비활성화 상태입니다.",
   "detail": {
-    "title": "Skill details",
-    "body": "SKILL.md body",
-    "files": "Files",
-    "scriptsNotRun": "Not executed",
-    "members": "Attached members",
-    "enable": "Enable skill",
-    "disable": "Disable skill",
-    "delete": "Delete skill",
-    "deleteConfirmTitle": "Delete skill",
-    "deleteConfirmBody": "Attached members will lose this skill immediately. This cannot be undone.",
-    "confirm": "Delete"
+    "title": "기술 세부정보",
+    "body": "SKILL.md 본문",
+    "files": "파일",
+    "scriptsNotRun": "실행되지 않음",
+    "members": "첨부된 멤버",
+    "enable": "기술 활성화",
+    "disable": "기술 비활성화",
+    "delete": "스킬 삭제",
+    "deleteConfirmTitle": "스킬 삭제",
+    "deleteConfirmBody": "연결된 멤버는 즉시 이 스킬을 잃게 됩니다. 되돌릴 수 없습니다.",
+    "confirm": "삭제"
   },
   "conflict": {
-    "title": "Duplicate skill name",
-    "body": "A skill with the same name already exists. Choose how to proceed.",
-    "rename": "Keep both",
-    "overwrite": "Overwrite existing"
+    "title": "중복된 스킬 이름",
+    "body": "같은 이름의 스킬이 이미 존재합니다. 진행 방법을 선택하세요.",
+    "rename": "둘 다 유지",
+    "overwrite": "기존 덮어쓰기"
   },
   "errors": {
-    "importFailed": "Import failed: {{message}}",
-    "missingPath": "No skill package selected"
+    "importFailed": "가져오기 실패: {{message}}",
+    "missingPath": "선택된 스킬 패키지가 없습니다"
   }
 }

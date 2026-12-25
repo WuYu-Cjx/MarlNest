@@ -1,76 +1,76 @@
 {
-  "title": "Employee memory",
-  "dialogTitle": "{{name}} · Employee memory",
-  "description": "Memories belong to this member, are shared across direct chats and all groups, and only capture what the user said plus derived facts, preferences and instructions.",
-  "irreversibleHint": "Memories stay on this device; deleting or clearing them cannot be undone and they are not removed together with chat history.",
-  "count": "{{count}} memories",
-  "loading": "Loading…",
-  "empty": "No memories yet. Add one below, or tell the member \"remember…\" in a group chat.",
+  "title": "ذاكرة الموظف",
+  "dialogTitle": "{{name}} · ذاكرة الموظف",
+  "description": "الذكريات تخص هذا العضو، وتُشارك عبر الدردشات المباشرة وجميع المجموعات، وتلتقط فقط ما قاله المستخدم بالإضافة إلى الحقائق المشتقة والتفضيلات والتعليمات.",
+  "irreversibleHint": "تبقى الذكريات على هذا الجهاز؛ حذفها أو مسحها لا يمكن التراجع عنه ولا يتم إزالتها مع سجل الدردشة.",
+  "count": "{{count}} ذكريات",
+  "loading": "جار التحميل…",
+  "empty": "لا توجد ذكريات بعد. أضف واحدة أدناه، أو أخبر العضو بـ \"تذكر…\" في دردشة جماعية.",
   "add": {
-    "title": "Add a memory manually",
-    "contentLabel": "Memory content",
-    "contentPlaceholder": "e.g. The user prefers concise Chinese answers",
-    "kindLabel": "Kind",
-    "submit": "Add memory",
-    "submitting": "Adding…",
-    "emptyError": "Enter memory content.",
-    "tooLongError": "Memory content must be at most 200 characters."
+    "title": "إضافة ذاكرة يدوياً",
+    "contentLabel": "محتوى الذاكرة",
+    "contentPlaceholder": "مثال: يفضل المستخدم إجابات صينية مختصرة",
+    "kindLabel": "النوع",
+    "submit": "إضافة الذاكرة",
+    "submitting": "جارٍ الإضافة…",
+    "emptyError": "أدخل محتوى الذاكرة.",
+    "tooLongError": "يجب ألا يتجاوز محتوى الذاكرة 200 حرف."
   },
   "kind": {
-    "fact": "Fact",
-    "preference": "Preference",
-    "instruction": "Instruction"
+    "fact": "حقيقة",
+    "preference": "تفضيل",
+    "instruction": "تعليمات"
   },
   "item": {
-    "pinned": "Pinned",
-    "superseded": "Superseded",
-    "usedTimes": "Used {{count}} times",
-    "updatedAt": "Updated {{time}}",
-    "source": "Source message",
-    "noSource": "Added manually",
-    "sourceMissing": "Source message deleted",
-    "pin": "Pin",
-    "unpin": "Unpin",
-    "edit": "Edit",
-    "delete": "Delete",
-    "save": "Save",
-    "cancel": "Cancel"
+    "pinned": "مثبت",
+    "superseded": "تم استبداله",
+    "usedTimes": "تم الاستخدام {{count}} مرات",
+    "updatedAt": "تم التحديث {{time}}",
+    "source": "الرسالة الأصلية",
+    "noSource": "أُضيفت يدوياً",
+    "sourceMissing": "تم حذف الرسالة الأصلية",
+    "pin": "تثبيت",
+    "unpin": "إلغاء التثبيت",
+    "edit": "تحرير",
+    "delete": "حذف",
+    "save": "حفظ",
+    "cancel": "إلغاء"
   },
   "actions": {
-    "close": "Close",
-    "clearAll": "Clear all memories"
+    "close": "إغلاق",
+    "clearAll": "مسح كل الذكريات"
   },
   "clear": {
-    "title": "Clear all memories of \"{{name}}\"?",
-    "description": "This deletes every employee memory of this member (including pinned and superseded entries) and cannot be undone; chat history stays untouched.",
-    "confirm": "Clear all memories",
-    "cleared": "Cleared all memories of this member"
+    "title": "مسح كل ذكريات \"{{name}}\"؟",
+    "description": "هذا يحذف كل ذكريات الموظفين لهذا العضو (بما في ذلك الإدخالات المثبتة والمستبدلة) ولا يمكن التراجع عنه؛ سجل الدردشة يبقى كما هو.",
+    "confirm": "مسح كل الذكريات",
+    "cleared": "تم مسح كل ذكريات هذا العضو"
   },
   "toasts": {
-    "updated": "Memory updated",
-    "removed": "Memory deleted",
-    "pinned": "Pinned",
-    "unpinned": "Unpinned",
-    "added": "Memory added"
+    "updated": "تم تحديث الذاكرة",
+    "removed": "تم حذف الذاكرة",
+    "pinned": "مثبت",
+    "unpinned": "غير مثبت",
+    "added": "تمت إضافة الذاكرة"
   },
   "errors": {
-    "loadFailed": "Failed to load memories",
-    "notFound": "Memory or member not found.",
-    "empty": "Memory content cannot be empty.",
-    "tooLong": "Memory content must be at most 200 characters.",
-    "control": "Memory content contains disallowed control characters.",
-    "invalidKind": "Invalid memory kind.",
-    "failed": "Action failed: {{message}}"
+    "loadFailed": "فشل تحميل الذكريات",
+    "notFound": "لم يتم العثور على الذاكرة أو العضو.",
+    "empty": "لا يمكن أن يكون محتوى الذاكرة فارغًا.",
+    "tooLong": "يجب أن يكون محتوى الذاكرة 200 حرف بحد أقصى.",
+    "control": "يحتوي محتوى الذاكرة على أحرف تحكم غير مسموح بها.",
+    "invalidKind": "نوع الذاكرة غير صالح.",
+    "failed": "فشل الإجراء: {{message}}"
   },
   "page": {
-    "subtitle": "Review and manage memories per member — edit, pin or delete them directly.",
-    "memberLabel": "Member",
-    "searchPlaceholder": "Search memory content…",
-    "filterKind": "Kind filter",
-    "allKinds": "All kinds",
-    "showSuperseded": "Show superseded",
-    "noMembers": "No members yet. Add one under Members & Roles first.",
-    "filteredEmpty": "No memories match these filters.",
-    "addPinned": "Pin after adding"
+    "subtitle": "مراجعة وإدارة الذكريات لكل عضو — تعديل، تثبيت أو حذفها مباشرة.",
+    "memberLabel": "عضو",
+    "searchPlaceholder": "ابحث في محتوى الذاكرة…",
+    "filterKind": "فلتر النوع",
+    "allKinds": "كل الأنواع",
+    "showSuperseded": "عرض المستبدلة",
+    "noMembers": "لا يوجد أعضاء بعد. أضف واحدًا تحت الأعضاء والأدوار أولاً.",
+    "filteredEmpty": "لا تطابق أي ذكريات هذه الفلاتر.",
+    "addPinned": "تثبيت بعد الإضافة"
   }
 }
