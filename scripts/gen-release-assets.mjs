@@ -26,8 +26,8 @@ const REPO = 'WuYu-Cjx/MarlNest'
 const RAW = `https://raw.githubusercontent.com/${REPO}/main/assets/release`
 const README_RAW = `https://raw.githubusercontent.com/${REPO}/main/assets/readme`
 const DOWNLOAD = `https://github.com/${REPO}/releases/download/${TAG}/${EXE}`
-const SHA256 = '2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53'
-const SIZE_MB = '257'
+const SHA256 = '2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067'
+const SIZE_MB = '136'
 
 const FONT =
   "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans', 'Malgun Gothic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Leelawadee UI', 'Noto Sans Thai', 'Noto Sans', Arial, sans-serif"

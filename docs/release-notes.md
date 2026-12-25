@@ -8,7 +8,7 @@
 
 <p>
   <img src="https://raw.githubusercontent.com/WuYu-Cjx/MarlNest/main/assets/release/badge-version.svg" height="26" alt="VERSION: 1.0.0" />
-  <img src="https://raw.githubusercontent.com/WuYu-Cjx/MarlNest/main/assets/release/badge-size.svg" height="26" alt="SIZE: 257 MB" />
+  <img src="https://raw.githubusercontent.com/WuYu-Cjx/MarlNest/main/assets/release/badge-size.svg" height="26" alt="SIZE: 136 MB" />
   <img src="https://raw.githubusercontent.com/WuYu-Cjx/MarlNest/main/assets/release/badge-license.svg" height="26" alt="LICENSE: AGPL-3.0-only" />
   <img src="https://raw.githubusercontent.com/WuYu-Cjx/MarlNest/main/assets/release/badge-languages.svg" height="26" alt="LANGUAGES: 19 + RTL" />
 </p>
@@ -30,8 +30,8 @@
 
 - 无需账号；会话与用量保存在本机 SQLite，API Key 由系统加密、仅留主进程。
 - 双击安装包按提示完成安装，首次启动选择界面语言。
-- [下载 Windows 安装包](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [完整功能说明](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/zh-CN.md)
-- SHA-256 校验值: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · 开源许可: AGPL-3.0-only · 正式版发布
+- [下载 Windows 安装包](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [完整功能说明](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/zh-CN.md)
+- SHA-256 校验值: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · 开源许可: AGPL-3.0-only · 正式版发布
 
 <a id="lang-zh-TW"></a>
 ### 繁體中文 · 1.0.0
@@ -42,8 +42,8 @@
 
 - 無需帳號；對話與用量保存在本機 SQLite，API Key 由系統加密、僅留主程序。
 - 雙擊安裝包並依提示完成安裝，首次啟動時選擇介面語言。
-- [下載 Windows 安裝包](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [完整功能說明](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/zh-TW.md)
-- SHA-256 校驗值: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · 開源授權: AGPL-3.0-only · 正式版發布
+- [下載 Windows 安裝包](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [完整功能說明](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/zh-TW.md)
+- SHA-256 校驗值: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · 開源授權: AGPL-3.0-only · 正式版發布
 
 <a id="lang-en"></a>
 ### English · 1.0.0
@@ -54,8 +54,8 @@ A single Windows installer with 19 built-in interface languages, including right
 
 - No account required. Chats and usage stay in local SQLite; API keys are encrypted by the OS and kept in the main process only.
 - Run the installer and follow the prompts, then pick your language on first launch.
-- [Download Windows installer](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [Full feature guide](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/en.md)
-- SHA-256 checksum: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · Open-source license: AGPL-3.0-only · Stable release
+- [Download Windows installer](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [Full feature guide](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/en.md)
+- SHA-256 checksum: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · Open-source license: AGPL-3.0-only · Stable release
 
 <a id="lang-ja"></a>
 ### 日本語 · 1.0.0
@@ -66,8 +66,8 @@ A single Windows installer with 19 built-in interface languages, including right
 
 - アカウント不要。会話と利用量はローカル SQLite に保存され、API キーは OS の暗号化で保護されメインプロセスのみに保持されます。
 - インストーラーを実行して画面の指示に従い、初回起動時に言語を選択してください。
-- [Windows インストーラーをダウンロード](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [機能の詳細](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/ja.md)
-- SHA-256 チェックサム: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · オープンソースライセンス: AGPL-3.0-only · 正式リリース
+- [Windows インストーラーをダウンロード](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [機能の詳細](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/ja.md)
+- SHA-256 チェックサム: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · オープンソースライセンス: AGPL-3.0-only · 正式リリース
 
 <a id="lang-ko"></a>
 ### 한국어 · 1.0.0
@@ -78,8 +78,8 @@ A single Windows installer with 19 built-in interface languages, including right
 
 - 계정이 필요 없습니다. 대화와 사용량은 로컬 SQLite에 저장되며 API 키는 운영 체제로 암호화되어 메인 프로세스에만 유지됩니다.
 - 설치 파일을 실행하고 안내에 따라 설치한 뒤 첫 실행 시 언어를 선택하세요.
-- [Windows 설치 파일 다운로드](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [전체 기능 안내](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/ko.md)
-- SHA-256 체크섬: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · 오픈 소스 라이선스: AGPL-3.0-only · 정식 릴리스
+- [Windows 설치 파일 다운로드](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [전체 기능 안내](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/ko.md)
+- SHA-256 체크섬: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · 오픈 소스 라이선스: AGPL-3.0-only · 정식 릴리스
 
 <a id="lang-de"></a>
 ### Deutsch · 1.0.0
@@ -90,8 +90,8 @@ Ein einzelnes Windows-Installationsprogramm mit 19 integrierten Oberflächenspra
 
 - Kein Konto nötig. Unterhaltungen und Nutzungsdaten bleiben in lokaler SQLite; API-Schlüssel werden vom Betriebssystem verschlüsselt und nur im Hauptprozess gehalten.
 - Installer starten, den Anweisungen folgen und beim ersten Start die Sprache wählen.
-- [Windows-Installer herunterladen](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [Vollständige Funktionsübersicht](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/de.md)
-- SHA-256-Prüfsumme: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · Open-Source-Lizenz: AGPL-3.0-only · Stabile Veröffentlichung
+- [Windows-Installer herunterladen](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [Vollständige Funktionsübersicht](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/de.md)
+- SHA-256-Prüfsumme: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · Open-Source-Lizenz: AGPL-3.0-only · Stabile Veröffentlichung
 
 <a id="lang-fr"></a>
 ### Français · 1.0.0
@@ -102,8 +102,8 @@ Un seul installateur Windows intègre 19 langues d'interface, dont l'arabe en di
 
 - Aucun compte requis. Les conversations et l'usage restent dans une base SQLite locale ; les clés API sont chiffrées par le système et conservées uniquement dans le processus principal.
 - Lancez l'installateur, suivez les instructions, puis choisissez la langue au premier démarrage.
-- [Télécharger l'installateur Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [Guide complet des fonctionnalités](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/fr.md)
-- Somme de contrôle SHA-256: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · Licence open source: AGPL-3.0-only · Version stable
+- [Télécharger l'installateur Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [Guide complet des fonctionnalités](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/fr.md)
+- Somme de contrôle SHA-256: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · Licence open source: AGPL-3.0-only · Version stable
 
 <a id="lang-es"></a>
 ### Español · 1.0.0
@@ -114,8 +114,8 @@ Un único instalador de Windows con 19 idiomas de interfaz integrados, incluido 
 
 - Sin cuenta. Las conversaciones y el uso se guardan en SQLite local; las claves API se cifran con el sistema y permanecen solo en el proceso principal.
 - Ejecuta el instalador, sigue las instrucciones y selecciona el idioma en el primer inicio.
-- [Descargar instalador de Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [Guía completa de funciones](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/es.md)
-- Suma de comprobación SHA-256: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · Licencia de código abierto: AGPL-3.0-only · Versión estable
+- [Descargar instalador de Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [Guía completa de funciones](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/es.md)
+- Suma de comprobación SHA-256: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · Licencia de código abierto: AGPL-3.0-only · Versión estable
 
 <a id="lang-pt-BR"></a>
 ### Português (Brasil) · 1.0.0
@@ -126,8 +126,8 @@ Um único instalador para Windows com 19 idiomas de interface embutidos, incluin
 
 - Sem conta. Conversas e uso ficam em SQLite local; as chaves de API são criptografadas pelo sistema e permanecem apenas no processo principal.
 - Execute o instalador, siga as instruções e escolha o idioma na primeira inicialização.
-- [Baixar instalador do Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [Guia completo de recursos](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/pt-BR.md)
-- Soma de verificação SHA-256: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · Licença de código aberto: AGPL-3.0-only · Versão estável
+- [Baixar instalador do Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [Guia completo de recursos](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/pt-BR.md)
+- Soma de verificação SHA-256: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · Licença de código aberto: AGPL-3.0-only · Versão estável
 
 <a id="lang-it"></a>
 ### Italiano · 1.0.0
@@ -138,8 +138,8 @@ Un solo programma di installazione Windows con 19 lingue dell'interfaccia integr
 
 - Nessun account. Chat e utilizzo restano in SQLite locale; le chiavi API sono cifrate dal sistema e restano solo nel processo principale.
 - Avvia l'installatore, segui le istruzioni e scegli la lingua al primo avvio.
-- [Scarica l'installatore Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [Guida completa alle funzioni](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/it.md)
-- Checksum SHA-256: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · Licenza open source: AGPL-3.0-only · Versione stabile
+- [Scarica l'installatore Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [Guida completa alle funzioni](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/it.md)
+- Checksum SHA-256: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · Licenza open source: AGPL-3.0-only · Versione stabile
 
 <a id="lang-ru"></a>
 ### Русский · 1.0.0
@@ -150,8 +150,8 @@ Un solo programma di installazione Windows con 19 lingue dell'interfaccia integr
 
 - Аккаунт не нужен. Диалоги и статистика хранятся в локальной SQLite; ключи API шифруются системой и остаются только в основном процессе.
 - Запустите установщик, следуйте инструкциям и выберите язык при первом запуске.
-- [Скачать установщик Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [Полное описание возможностей](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/ru.md)
-- Контрольная сумма SHA-256: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · Лицензия с открытым кодом: AGPL-3.0-only · Стабильный выпуск
+- [Скачать установщик Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [Полное описание возможностей](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/ru.md)
+- Контрольная сумма SHA-256: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · Лицензия с открытым кодом: AGPL-3.0-only · Стабильный выпуск
 
 <a id="lang-ar"></a>
 <div dir="rtl">
@@ -164,8 +164,8 @@ Un solo programma di installazione Windows con 19 lingue dell'interfaccia integr
 
 - لا حاجة إلى حساب. تبقى المحادثات وبيانات الاستخدام في قاعدة SQLite محلية، وتُشفّر مفاتيح API بواسطة النظام ولا تُحفظ إلا في العملية الرئيسية.
 - شغّل المثبّت واتبع التعليمات، ثم اختر اللغة عند التشغيل الأول.
-- <a href="https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe">تنزيل مثبّت Windows</a> (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · <a href="https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/ar.md">دليل الميزات الكامل</a>
-- مجموع التحقق SHA-256: <code>2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53</code> · ترخيص مفتوح المصدر: AGPL-3.0-only · إصدار مستقر
+- <a href="https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe">تنزيل مثبّت Windows</a> (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · <a href="https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/ar.md">دليل الميزات الكامل</a>
+- مجموع التحقق SHA-256: <code>2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067</code> · ترخيص مفتوح المصدر: AGPL-3.0-only · إصدار مستقر
 
 </div>
 
@@ -178,8 +178,8 @@ Un solo programma di installazione Windows con 19 lingue dell'interfaccia integr
 
 - खाते की आवश्यकता नहीं। बातचीत और उपयोग स्थानीय SQLite में रहते हैं; API कुंजियाँ सिस्टम द्वारा एन्क्रिप्ट की जाती हैं और केवल मुख्य प्रक्रिया में रहती हैं।
 - इंस्टॉलर चलाएँ, निर्देशों का पालन करें और पहले लॉन्च पर भाषा चुनें।
-- [Windows इंस्टॉलर डाउनलोड करें](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [पूर्ण सुविधा गाइड](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/hi.md)
-- SHA-256 चेकसम: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · ओपन सोर्स लाइसेंस: AGPL-3.0-only · स्थिर संस्करण
+- [Windows इंस्टॉलर डाउनलोड करें](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [पूर्ण सुविधा गाइड](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/hi.md)
+- SHA-256 चेकसम: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · ओपन सोर्स लाइसेंस: AGPL-3.0-only · स्थिर संस्करण
 
 <a id="lang-id"></a>
 ### Bahasa Indonesia · 1.0.0
@@ -190,8 +190,8 @@ Satu installer Windows dengan 19 bahasa antarmuka bawaan, termasuk Arab dengan t
 
 - Tidak perlu akun. Percakapan dan penggunaan tersimpan di SQLite lokal; kunci API dienkripsi oleh sistem dan hanya berada di proses utama.
 - Jalankan installer, ikuti petunjuk, lalu pilih bahasa saat peluncuran pertama.
-- [Unduh installer Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [Panduan fitur lengkap](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/id.md)
-- Checksum SHA-256: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · Lisensi sumber terbuka: AGPL-3.0-only · Rilis stabil
+- [Unduh installer Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [Panduan fitur lengkap](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/id.md)
+- Checksum SHA-256: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · Lisensi sumber terbuka: AGPL-3.0-only · Rilis stabil
 
 <a id="lang-tr"></a>
 ### Türkçe · 1.0.0
@@ -202,8 +202,8 @@ Arapçanın sağdan sola düzeni dahil 19 arayüz diliyle tek bir Windows kurulu
 
 - Hesap gerekmez. Sohbetler ve kullanım verileri yerel SQLite’da kalır; API anahtarları işletim sistemi tarafından şifrelenir ve yalnızca ana süreçte tutulur.
 - Kurulum dosyasını çalıştırın, yönergeleri izleyin ve ilk açılışta dili seçin.
-- [Windows kurulum dosyasını indir](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [Tam özellik kılavuzu](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/tr.md)
-- SHA-256 sağlama toplamı: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · Açık kaynak lisansı: AGPL-3.0-only · Kararlı sürüm
+- [Windows kurulum dosyasını indir](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [Tam özellik kılavuzu](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/tr.md)
+- SHA-256 sağlama toplamı: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · Açık kaynak lisansı: AGPL-3.0-only · Kararlı sürüm
 
 <a id="lang-vi"></a>
 ### Tiếng Việt · 1.0.0
@@ -214,8 +214,8 @@ Một tệp cài đặt Windows duy nhất với 19 ngôn ngữ giao diện, g�
 
 - Không cần tài khoản. Hội thoại và mức sử dụng lưu trong SQLite cục bộ; khóa API được hệ thống mã hóa và chỉ giữ ở tiến trình chính.
 - Chạy tệp cài đặt, làm theo hướng dẫn rồi chọn ngôn ngữ ở lần khởi chạy đầu tiên.
-- [Tải xuống tệp cài đặt Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [Hướng dẫn đầy đủ tính năng](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/vi.md)
-- Mã kiểm tra SHA-256: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · Giấy phép mã nguồn mở: AGPL-3.0-only · Bản phát hành ổn định
+- [Tải xuống tệp cài đặt Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [Hướng dẫn đầy đủ tính năng](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/vi.md)
+- Mã kiểm tra SHA-256: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · Giấy phép mã nguồn mở: AGPL-3.0-only · Bản phát hành ổn định
 
 <a id="lang-th"></a>
 ### ไทย · 1.0.0
@@ -226,8 +226,8 @@ Một tệp cài đặt Windows duy nhất với 19 ngôn ngữ giao diện, g�
 
 - ไม่ต้องมีบัญชี บทสนทนาและการใช้งานอยู่ใน SQLite บนเครื่อง คีย์ API ถูกเข้ารหัสโดยระบบและเก็บไว้ในโปรเซสหลักเท่านั้น
 - รันไฟล์ติดตั้ง ทำตามขั้นตอน แล้วเลือกภาษาเมื่อเปิดครั้งแรก
-- [ดาวน์โหลดตัวติดตั้ง Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [คู่มือฟีเจอร์ทั้งหมด](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/th.md)
-- ค่าตรวจสอบ SHA-256: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · สัญญาอนุญาตโอเพนซอร์ส: AGPL-3.0-only · เวอร์ชันที่เสถียร
+- [ดาวน์โหลดตัวติดตั้ง Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [คู่มือฟีเจอร์ทั้งหมด](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/th.md)
+- ค่าตรวจสอบ SHA-256: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · สัญญาอนุญาตโอเพนซอร์ส: AGPL-3.0-only · เวอร์ชันที่เสถียร
 
 <a id="lang-pl"></a>
 ### Polski · 1.0.0
@@ -238,8 +238,8 @@ Jeden instalator Windows z 19 wbudowanymi językami interfejsu, w tym arabskim u
 
 - Bez konta. Rozmowy i zużycie pozostają w lokalnej bazie SQLite; klucze API są szyfrowane przez system i przechowywane wyłącznie w procesie głównym.
 - Uruchom instalator, postępuj według instrukcji i wybierz język przy pierwszym uruchomieniu.
-- [Pobierz instalator Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [Pełny przewodnik funkcji](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/pl.md)
-- Suma kontrolna SHA-256: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · Licencja open source: AGPL-3.0-only · Wydanie stabilne
+- [Pobierz instalator Windows](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [Pełny przewodnik funkcji](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/pl.md)
+- Suma kontrolna SHA-256: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · Licencja open source: AGPL-3.0-only · Wydanie stabilne
 
 <a id="lang-nl"></a>
 ### Nederlands · 1.0.0
@@ -250,8 +250,8 @@ Eén Windows-installatiebestand met 19 ingebouwde interfacetalen, waaronder Arab
 
 - Geen account nodig. Gesprekken en gebruik blijven in lokale SQLite; API-sleutels worden door het besturingssysteem versleuteld en alleen in het hoofdproces bewaard.
 - Start het installatiebestand, volg de aanwijzingen en kies bij de eerste start een taal.
-- [Windows-installatiebestand downloaden](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 257 MB) · [Volledige functiegids](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/nl.md)
-- SHA-256-controlesom: `2acdfdad3ea4bbeed32b6dc974a2fe86b109bd2dcdf55a47c5fed2fbf01a8a53` · Open-sourcelicentie: AGPL-3.0-only · Stabiele uitgave
+- [Windows-installatiebestand downloaden](https://github.com/WuYu-Cjx/MarlNest/releases/download/v1.0.0/Marl-Nest-Setup-v1.0.0.exe) (Marl-Nest-Setup-v1.0.0.exe, 136 MB) · [Volledige functiegids](https://github.com/WuYu-Cjx/MarlNest/blob/main/docs/readme/nl.md)
+- SHA-256-controlesom: `2ed8ce381c526b94d3a5d8f64a3b0b91ff5139c4e1dbd04cb5782ecf78bbe067` · Open-sourcelicentie: AGPL-3.0-only · Stabiele uitgave
 
 <div align="center">
 
